@@ -18,21 +18,21 @@
 
 ---
 
-## Bug Numbering Specification (`BBH-YYYY-S-NNNN`)
+## Bug Numbering Specification (`BBH-YYYY-S-NNNNNN`)
 
 Every confirmed and offline-verified finding is assigned an immutable identifier:
 
 ```text
-BBH-<YYYY>-<S>-<NNNN>
- │     │    │    └── Globally unique 4-digit sequence ID across all severities (0001, 0002, ...)
+BBH-<YYYY>-<S>-<NNNNNN>
+ │     │    │    └── Globally unique 6-digit sequence ID across all severities (000001, 000002, ...)
  │     │    └─────── 0-indexed severity code (0 = most severe)
  │     └──────────── Discovery year (UTC)
  └────────────────── Blockchain-Bug-Hunter prefix
 ```
 
-Example: **`BBH-2026-0-0001`** = First globally verified finding in 2026, Severity `0` (Critical).
+Example: **`BBH-2026-0-000001`** = First globally verified finding in 2026, Severity `0` (Critical).
 
-> **Anti-Churn Rule**: Pre-confirmation audit candidates use temporary local draft IDs (`DRAFT-<project>-<NN>`). Formal `BBH-YYYY-S-NNNN` IDs are minted **only after** human review, first-hand source verification, defense-in-depth checks, and offline reproduction.
+> **Anti-Churn Rule**: Pre-confirmation audit candidates use temporary local draft IDs (`DRAFT-<project>-<NN>`). Formal `BBH-YYYY-S-NNNNNN` IDs are minted **only after** human review, first-hand source verification, defense-in-depth checks, and offline reproduction.
 
 ### Severity Scale (`0` = Most Severe)
 
@@ -67,7 +67,7 @@ Blockchain-Bug-Hunter/
 ├── docs/                      # GitHub Pages interactive visualization site
 ├── registry/                  # Single source of truth (counter.json, projects.json, findings.json)
 ├── audits/                    # Full 10-layer protocol audit reports by <org>__<repo>/<date>_<sha>/
-├── findings/                  # Individual verified finding dossiers by <BBH-YYYY-S-NNNN>/
+├── findings/                  # Individual verified finding dossiers by <BBH-YYYY-S-NNNNNN>/
 ├── templates/                 # JSON schema, report, upstream issue, and redacted advisory templates
 └── tools/                     # Automation CLI (allocate_id, validate_repo, render_site, submit_upstream)
 ```

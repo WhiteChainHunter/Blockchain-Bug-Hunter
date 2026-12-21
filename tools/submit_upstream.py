@@ -53,7 +53,7 @@ def gh_api(method: str, url: str, token: str, payload: dict | None = None) -> di
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Submit upstream GitHub Issue for a verified finding.")
-    parser.add_argument("--id", required=True, help="Finding ID, e.g. BBH-2026-2-0001")
+    parser.add_argument("--id", required=True, help="Finding ID, e.g. BBH-2026-2-000001")
     parser.add_argument("--execute", action="store_true", help="Actually create the GitHub Issue (default is dry-run)")
     parser.add_argument("--labels", default="", help="Optional comma-separated issue labels")
     args = parser.parse_args()

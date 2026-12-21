@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ID_RE = re.compile(r"^BBH-(\d{4})-([0-4])-(\d{4})$")
+ID_RE = re.compile(r"^BBH-(\d{4})-([0-4])-(\d{6})$")
 
 SECRET_PATTERNS = [
     ("GitHub classic PAT", re.compile(r"ghp_[A-Za-z0-9]{20,}")),

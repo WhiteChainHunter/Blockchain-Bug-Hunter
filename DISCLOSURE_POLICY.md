@@ -29,4 +29,4 @@ Findings are routed by severity (`S0`–`S4`) and **live mainnet reachability**:
 
 ## Contact
 
-For protocol maintainers wishing to coordinate remediation, verify a report, or request an embargo extension, please open an issue in this repository referencing the `BBH-YYYY-S-NNNN` identifier.
+For protocol maintainers wishing to coordinate remediation, verify a report, or request an embargo extension, please open an issue in this repository referencing the `BBH-YYYY-S-NNNNNN` identifier.

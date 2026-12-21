@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Allocate a new BBH-YYYY-S-NNNN identifier and scaffold findings/<BUG-ID>/."""
+"""Allocate a new BBH-YYYY-S-NNNNNN identifier and scaffold findings/<BUG-ID>/."""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ def render_template(template_text: str, mapping: dict[str, str]) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Mint a formal BBH-YYYY-S-NNNN ID.")
+    parser = argparse.ArgumentParser(description="Mint a formal BBH-YYYY-S-NNNNNN ID.")
     parser.add_argument("--severity", type=int, required=True, choices=[0, 1, 2, 3, 4])
     parser.add_argument("--title", required=True)
     parser.add_argument("--org", required=True)
@@ -62,7 +62,7 @@ def main() -> None:
     counter_path = REGISTRY_DIR / "counter.json"
     counter = json.loads(counter_path.read_text(encoding="utf-8"))
     seq = int(counter["next_id"])
-    bug_id = f"BBH-{args.year}-{args.severity}-{seq:04d}"
+    bug_id = f"BBH-{args.year}-{args.severity}-{seq:06d}"
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 
     target_dir = FINDINGS_DIR / bug_id

@@ -16,7 +16,7 @@
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^BBH-[0-9]{4}-[0-4]-[0-9]{4}$"
+      "pattern": "^BBH-[0-9]{4}-[0-4]-[0-9]{6}$"
     },
     "severity": {
       "type": "integer",
