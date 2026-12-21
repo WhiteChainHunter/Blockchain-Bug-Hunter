@@ -91,10 +91,10 @@ Blockchain-Bug-Hunter/
 
 | ID | Severity | Protocol | Layer(s) | Mainnet | Disclosure | Status | Upstream |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | No | Public | `verified` | Pending |
-| [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `verified` | Pending |
-| [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | No | Public | `verified` | Pending |
-| [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | No | Public | `verified` | Pending |
-| [`BBH-2026-3-000005`](./findings/BBH-2026-3-000005/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/72) |
+| [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/73) |
+| [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/74) |
+| [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/75) |
+| [`BBH-2026-3-000005`](./findings/BBH-2026-3-000005/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/76) |
 
 <!-- END_AUTO_DASHBOARD -->
