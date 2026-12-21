@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-21T15:45:05Z",
+  "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
+  "stats": {
+    "total_projects": 0,
+    "total_findings": 0,
+    "by_severity": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "by_layer": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "L4": 0,
+      "L5": 0,
+      "L6": 0,
+      "L7": 0,
+      "L8": 0,
+      "L9": 0,
+      "L10": 0
+    },
+    "fixed_or_disclosed": 0,
+    "embargoed_private": 0
+  },
+  "projects": [],
+  "findings": []
+}

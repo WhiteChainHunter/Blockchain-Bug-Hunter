@@ -1,0 +1,23 @@
+# Security & Secrets (NEVER commit)
+.env
+.env.*
+*.token
+*.key
+*.pem
+*gh_token*
+secrets/
+
+# Local Audit Workspace (keep outside public repo)
+targets/
+workspace/
+drafts/
+private-embargo/
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

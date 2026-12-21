@@ -1,0 +1,4 @@
+{
+  "format": "BBH-{year}-{severity}-{seq:04d}",
+  "next_id": 1
+}

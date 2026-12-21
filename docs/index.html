@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blockchain-Bug-Hunter</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">BBH</div>
+        <div>
+          <div class="brand-title">Blockchain-Bug-Hunter</div>
+          <div class="brand-sub">WhiteChainHunter</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#protocols">Projects</a>
+        <a href="#findings">Findings</a>
+        <a class="btn-primary" href="https://github.com/WhiteChainHunter/Blockchain-Bug-Hunter" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <h1>Audit Status</h1>
+      <div class="status-badge">
+        <span class="dot"></span>
+        <span id="last-updated">Syncing...</span>
+      </div>
+    </section>
+
+    <section class="kpi-grid" aria-label="Audit Summary">
+      <div class="kpi-card">
+        <div class="kpi-label">Projects</div>
+        <div class="kpi-value" id="kpi-projects">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Findings</div>
+        <div class="kpi-value" id="kpi-findings">0</div>
+      </div>
+      <div class="kpi-card accent-s0">
+        <div class="kpi-label">S0 · Critical</div>
+        <div class="kpi-value" id="kpi-s0">0</div>
+      </div>
+      <div class="kpi-card accent-s1">
+        <div class="kpi-label">S1 · High</div>
+        <div class="kpi-value" id="kpi-s1">0</div>
+      </div>
+      <div class="kpi-card accent-ok">
+        <div class="kpi-label">Fixed / Disclosed</div>
+        <div class="kpi-value" id="kpi-fixed">0</div>
+      </div>
+      <div class="kpi-card accent-priv">
+        <div class="kpi-label">Private</div>
+        <div class="kpi-value" id="kpi-embargo">0</div>
+      </div>
+    </section>
+
+    <section class="analytics-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Severity</h2>
+          <span class="hint">Click to filter</span>
+        </div>
+        <div id="severity-bars" class="sev-bars"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Status</h2>
+          <span class="hint">Click to filter</span>
+        </div>
+        <div id="status-grid" class="status-grid"></div>
+      </div>
+    </section>
+
+    <section id="protocols" class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+      </div>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <section id="findings" class="section">
+      <div class="section-head">
+        <h2>Findings</h2>
+        <div class="filters">
+          <input id="search-input" type="search" placeholder="Search ID, project, summary..." aria-label="Search findings" />
+          <select id="severity-filter" aria-label="Filter by severity">
+            <option value="">All Severities</option>
+            <option value="0">S0 · Critical</option>
+            <option value="1">S1 · High</option>
+            <option value="2">S2 · Medium</option>
+            <option value="3">S3 · Low</option>
+            <option value="4">S4 · Info</option>
+          </select>
+          <select id="status-filter" aria-label="Filter by status">
+            <option value="">All Statuses</option>
+            <option value="verified">Verified</option>
+            <option value="reported_private">Private</option>
+            <option value="issue_opened">Issue Opened</option>
+            <option value="acknowledged">Acknowledged</option>
+            <option value="fixed">Fixed</option>
+            <option value="disclosed">Disclosed</option>
+          </select>
+          <button id="clear-filters" class="btn-outline" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div id="active-filter-banner" class="filter-banner hidden"></div>
+
+      <div class="table-wrap">
+        <table class="findings-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Severity</th>
+              <th>Project</th>
+              <th>Summary</th>
+              <th>Mainnet</th>
+              <th>Status</th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody id="findings-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Blockchain-Bug-Hunter</span>
+      <a href="https://github.com/WhiteChainHunter/Blockchain-Bug-Hunter" target="_blank" rel="noopener">WhiteChainHunter</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

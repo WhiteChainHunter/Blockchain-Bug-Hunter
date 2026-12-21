@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Blockchain-Bug-Hunter Finding Metadata",
+  "type": "object",
+  "required": [
+    "id",
+    "severity",
+    "severity_label",
+    "title",
+    "target",
+    "audit",
+    "lifecycle",
+    "upstream",
+    "redacted"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^BBH-[0-9]{4}-[0-4]-[0-9]{4}$"
+    },
+    "severity": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
+    },
+    "severity_label": {
+      "type": "string",
+      "enum": ["Critical", "High", "Medium", "Low", "Info"]
+    },
+    "title": { "type": "string", "minLength": 5 },
+    "redacted": { "type": "boolean" },
+    "target": {
+      "type": "object",
+      "required": ["org", "repo", "url", "commit", "chain_type"],
+      "properties": {
+        "org": { "type": "string" },
+        "repo": { "type": "string" },
+        "url": { "type": "string" },
+        "commit": { "type": "string" },
+        "chain_type": { "type": "string" }
+      }
+    },
+    "audit": {
+      "type": "object",
+      "required": [
+        "layers",
+        "economic_tier",
+        "economic_category",
+        "mainnet_reachable",
+        "trigger_threshold",
+        "estimated_exposure",
+        "fix_phase"
+      ],
+      "properties": {
+        "layers": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^L([1-9]|10)$" }
+        },
+        "economic_tier": {
+          "type": "string",
+          "enum": ["High-Direct", "Medium-Indirect", "None-Hardening"]
+        },
+        "economic_category": { "type": "string" },
+        "mainnet_reachable": { "type": "boolean" },
+        "trigger_threshold": { "type": "string" },
+        "estimated_exposure": { "type": "string" },
+        "fix_phase": { "type": "string" }
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "required": ["status", "disclosure_mode", "found_at", "confirmed_at", "verified_at"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["verified", "reported_private", "issue_opened", "acknowledged", "fixed", "disclosed", "wontfix"]
+        },
+        "disclosure_mode": {
+          "type": "string",
+          "enum": ["public_issue", "private_advisory"]
+        },
+        "found_at": { "type": "string" },
+        "confirmed_at": { "type": "string" },
+        "verified_at": { "type": "string" },
+        "reported_at": { "type": ["string", "null"] },
+        "fixed_at": { "type": ["string", "null"] },
+        "disclosed_at": { "type": ["string", "null"] }
+      }
+    },
+    "upstream": {
+      "type": "object",
+      "required": ["channel", "url", "fix_pr", "fix_commit"],
+      "properties": {
+        "channel": {
+          "type": "string",
+          "enum": ["github_issue", "github_private_advisory", "security_email", "bounty_platform", "none"]
+        },
+        "url": { "type": ["string", "null"] },
+        "fix_pr": { "type": ["string", "null"] },
+        "fix_commit": { "type": ["string", "null"] }
+      }
+    },
+    "related_kill_chains": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
