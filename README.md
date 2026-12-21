@@ -91,17 +91,17 @@ Blockchain-Bug-Hunter/
 
 | ID | Severity | Protocol | Layer(s) | Mainnet | Disclosure | Status | Upstream |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| [`BBH-2026-0-000006`](./findings/BBH-2026-0-000006/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L1 | No | Public | `verified` | Pending |
-| [`BBH-2026-0-000007`](./findings/BBH-2026-0-000007/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L1, L4 | No | Public | `verified` | Pending |
-| [`BBH-2026-0-000008`](./findings/BBH-2026-0-000008/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L4 | No | Public | `verified` | Pending |
-| [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `verified` | Pending |
-| [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `verified` | Pending |
-| [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | No | Public | `verified` | Pending |
-| [`BBH-2026-1-000012`](./findings/BBH-2026-1-000012/REPORT.md) | `S1` High | `lunfardo314/proxima` | L5 | No | Public | `verified` | Pending |
-| [`BBH-2026-1-000013`](./findings/BBH-2026-1-000013/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2, L4, L5 | No | Public | `verified` | Pending |
-| [`BBH-2026-1-000014`](./findings/BBH-2026-1-000014/REPORT.md) | `S1` High | `lunfardo314/proxima` | L1, L5 | No | Public | `verified` | Pending |
+| [`BBH-2026-0-000006`](./findings/BBH-2026-0-000006/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-0-000007`](./findings/BBH-2026-0-000007/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L1, L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-0-000008`](./findings/BBH-2026-0-000008/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000012`](./findings/BBH-2026-1-000012/REPORT.md) | `S1` High | `lunfardo314/proxima` | L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000013`](./findings/BBH-2026-1-000013/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2, L4, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000014`](./findings/BBH-2026-1-000014/REPORT.md) | `S1` High | `lunfardo314/proxima` | L1, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/72) |
-| [`BBH-2026-2-000015`](./findings/BBH-2026-2-000015/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L3, L5 | No | Public | `verified` | Pending |
+| [`BBH-2026-2-000015`](./findings/BBH-2026-2-000015/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L3, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/73) |
 | [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/74) |
 | [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/75) |

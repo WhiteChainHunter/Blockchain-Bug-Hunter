@@ -237,18 +237,18 @@
         "fix_phase": "P0-Hotfix + Consensus-Upgrade"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -280,18 +280,18 @@
         "fix_phase": "P0-Hotfix + Consensus-Upgrade"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -322,18 +322,18 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -364,18 +364,18 @@
         "fix_phase": "P0-Hotfix + Consensus-Upgrade"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -406,18 +406,18 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -448,18 +448,18 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -490,18 +490,18 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -534,18 +534,18 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -577,18 +577,18 @@
         "fix_phase": "P0-Hotfix + Consensus-Upgrade"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -620,18 +620,18 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-21",
         "verified_at": "2026-12-21",
-        "reported_at": null,
+        "reported_at": "2026-12-21",
         "fixed_at": null,
         "disclosed_at": "2026-12-21"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/lunfardo314/proxima/issues/77",
         "fix_pr": null,
         "fix_commit": null
       },
