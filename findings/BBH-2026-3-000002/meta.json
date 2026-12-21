@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000002",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "multistate: Readable.ScanState unconditionally self-deadlocks inside IterateUTXOs; FetchSummarySupply panics on discontinued sequencers",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L4"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Local CLI diagnostic deadlock / panic",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Local proxi db scandb or Readable.ScanState() on any non-empty state",
+    "estimated_exposure": "None (local diagnostic hang / CLI panic)",
+    "fix_phase": "Local-Patch"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

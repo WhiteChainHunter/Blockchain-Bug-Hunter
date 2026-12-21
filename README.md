@@ -79,14 +79,22 @@ Blockchain-Bug-Hunter/
 
 | Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed / Disclosed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** |
+| **1** | **5** | **0** | **0** | **1** | **4** | **0** | **0** |
 
 ### Audited Protocols
 
-*No protocols published yet. Audits are added after human review and offline verification.*
+| Protocol | Chain Type | Audited Commit | Audit Date | Status | Report |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| [lunfardo314/proxima](https://github.com/lunfardo314/proxima) | UTXO-DAG / PoS | `a5ef8c4b92` | 2026-12-21 | `audited` | [Audit Report](./audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md) |
 
 ### Verified Findings Index
 
-*No findings published yet.*
+| ID | Severity | Protocol | Layer(s) | Mainnet | Disclosure | Status | Upstream |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000005`](./findings/BBH-2026-3-000005/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `verified` | Pending |
 
 <!-- END_AUTO_DASHBOARD -->

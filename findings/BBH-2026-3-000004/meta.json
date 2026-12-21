@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000004",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "ledger: off-by-one signed underflow check in Amounts.AddToVector, NewOutputID bounds, and TxSequencerDataBytes length mismatch",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L4"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Arithmetic and canonical encoding hardening",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Edge-case negative signed vector sums, boundary OutputID index, or >2-byte TxSequencerDataBytes",
+    "estimated_exposure": "None direct (defense-in-depth hardening / wallet library proof mismatch)",
+    "fix_phase": "Local-Patch"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

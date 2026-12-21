@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000005",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "core: unprotected uint32 slot subtraction underflows on clock step-back (memdag, forward_sync) and tippool LastBranchTxID overwrite",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L4"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Clock-skew resilience and metadata correctness",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Local NTP backward clock step >= 1 slot or non-branch milestone arrival in tippool",
+    "estimated_exposure": "Local false sync refusal / memdag eviction / stale LastBranchTxID",
+    "fix_phase": "Local-Patch"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

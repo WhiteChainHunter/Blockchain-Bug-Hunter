@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000001",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "proxi: post-confirmation DustChange silently diverts change or overpays fees, plus uint64 underflow in max-balance mode",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L1"
+    ],
+    "economic_tier": "Medium-Indirect",
+    "economic_category": "Local wallet unintended transfer / fee overpayment",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Local CLI wallet operation when change is below storage deposit or totalInputs < feeAmount",
+    "estimated_exposure": "Up to ~9 PROX unintended transfer or fee overpayment per tx",
+    "fix_phase": "Wallet-CLI-Patch"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-21T15:45:05Z",
+  "generated_at": "2026-12-21T16:15:16Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 0,
-    "total_findings": 0,
+    "total_projects": 1,
+    "total_findings": 5,
     "by_severity": {
       "0": 0,
       "1": 0,
-      "2": 0,
-      "3": 0,
+      "2": 1,
+      "3": 4,
       "4": 0
     },
     "by_layer": {
-      "L1": 0,
+      "L1": 3,
       "L2": 0,
       "L3": 0,
-      "L4": 0,
+      "L4": 3,
       "L5": 0,
       "L6": 0,
       "L7": 0,
@@ -26,6 +26,230 @@
     "fixed_or_disclosed": 0,
     "embargoed_private": 0
   },
-  "projects": [],
-  "findings": []
+  "projects": [
+    {
+      "org": "lunfardo314",
+      "repo": "proxima",
+      "url": "https://github.com/lunfardo314/proxima",
+      "chain_type": "UTXO-DAG / PoS",
+      "audited_commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+      "release_tag": "v1.9.6",
+      "audited_at": "2026-12-21",
+      "status": "audited",
+      "audit_report_path": "audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md"
+    }
+  ],
+  "findings": [
+    {
+      "id": "BBH-2026-2-000001",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "proxi: post-confirmation DustChange silently diverts change or overpays fees, plus uint64 underflow in max-balance mode",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Local wallet unintended transfer / fee overpayment",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Local CLI wallet operation when change is below storage deposit or totalInputs < feeAmount",
+        "estimated_exposure": "Up to ~9 PROX unintended transfer or fee overpayment per tx",
+        "fix_phase": "Wallet-CLI-Patch"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000002",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "multistate: Readable.ScanState unconditionally self-deadlocks inside IterateUTXOs; FetchSummarySupply panics on discontinued sequencers",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Local CLI diagnostic deadlock / panic",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Local proxi db scandb or Readable.ScanState() on any non-empty state",
+        "estimated_exposure": "None (local diagnostic hang / CLI panic)",
+        "fix_phase": "Local-Patch"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000003",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "api & proxi: unclamped profit_cut > 1000 underflows uint16 ShareLeft and seqTolerance to 65535",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Integer underflow in sequencer rating and delegation estimation",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Sequencer metadata with profit_cut > 1000 via JSON",
+        "estimated_exposure": "Distorted advance estimation (~65.5x) and pinned-target share check bypass",
+        "fix_phase": "Local-Patch"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000004",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "ledger: off-by-one signed underflow check in Amounts.AddToVector, NewOutputID bounds, and TxSequencerDataBytes length mismatch",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Arithmetic and canonical encoding hardening",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Edge-case negative signed vector sums, boundary OutputID index, or >2-byte TxSequencerDataBytes",
+        "estimated_exposure": "None direct (defense-in-depth hardening / wallet library proof mismatch)",
+        "fix_phase": "Local-Patch"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000005",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "core: unprotected uint32 slot subtraction underflows on clock step-back (memdag, forward_sync) and tippool LastBranchTxID overwrite",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Clock-skew resilience and metadata correctness",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Local NTP backward clock step >= 1 slot or non-branch milestone arrival in tippool",
+        "estimated_exposure": "Local false sync refusal / memdag eviction / stale LastBranchTxID",
+        "fix_phase": "Local-Patch"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    }
+  ]
 }

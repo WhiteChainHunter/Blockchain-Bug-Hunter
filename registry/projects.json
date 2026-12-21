@@ -1,4 +1,16 @@
 {
   "updated_at": "2026-12-21",
-  "projects": []
+  "projects": [
+    {
+      "org": "lunfardo314",
+      "repo": "proxima",
+      "url": "https://github.com/lunfardo314/proxima",
+      "chain_type": "UTXO-DAG / PoS",
+      "audited_commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+      "release_tag": "v1.9.6",
+      "audited_at": "2026-12-21",
+      "status": "audited",
+      "audit_report_path": "audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md"
+    }
+  ]
 }
