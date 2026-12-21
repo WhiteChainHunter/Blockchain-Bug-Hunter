@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000009",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "core/vertex: PastCone.sharedPart and DAGDeltaValues do not check unspent status of latest[seqID], allowing same-slot capital amplification",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L3"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Shared coverage & oracle capital conservation violation (pre-launch testnet)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Same-slot chain discontinue/originate transitions or ownFinal fallback",
+    "estimated_exposure": "Up to 16x same-slot capital amplification in sharedPart and oracle ranking",
+    "fix_phase": "P0-Hotfix + Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

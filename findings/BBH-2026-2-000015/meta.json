@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000015",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "peering, api & sequencer: per-stream rate limiting, TopUpDelegationRequest reserve check, /dashboard & /peers escaping, and query/WS bounds",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L3",
+      "L5"
+    ],
+    "economic_tier": "Medium-Indirect",
+    "economic_category": "P2P/HTTP/WS resource bounds, sequencer backlog reserve, and UI XSS hardening (pre-launch testnet)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Multi-stream peer, top-up near reserve, unbounded API params, or multiaddr HTML chars",
+    "estimated_exposure": "Per-stream rate amplification, un-blameable sequencer stall, stored XSS on operator pages",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

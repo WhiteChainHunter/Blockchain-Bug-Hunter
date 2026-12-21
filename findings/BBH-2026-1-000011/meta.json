@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000011",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "multistate & snapshot_restore: unlisted past upgrade library acceptance, unverified slot-0 library, non-atomic DeleteDatabase, and single-source snapshot trust",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L2"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Upgrade library commitment bypass & snapshot restore trust-chain gaps (pre-launch testnet)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Compromised 1-of-N snapshot source or tampered snapshot file",
+    "estimated_exposure": "Arbitrary EasyFL library activation or destructive DB deletion before verification",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T16:15:46Z",
+  "generated_at": "2026-12-21T16:30:44Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 1,
-    "total_findings": 5,
+    "total_findings": 15,
     "by_severity": {
-      "0": 0,
-      "1": 0,
-      "2": 1,
+      "0": 3,
+      "1": 6,
+      "2": 2,
       "3": 4,
       "4": 0
     },
     "by_layer": {
-      "L1": 3,
-      "L2": 0,
-      "L3": 0,
-      "L4": 3,
-      "L5": 0,
+      "L1": 6,
+      "L2": 2,
+      "L3": 3,
+      "L4": 6,
+      "L5": 4,
       "L6": 0,
       "L7": 0,
       "L8": 0,
@@ -246,6 +246,431 @@
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lunfardo314/proxima/issues/76",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000006",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "ledger: signed int64 vs unsigned EasyFL FrozenCoverageBound differential bypasses CheckFrozenCoverageBound and inflation bounds",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Host-VM semantic split / inflation & eligibility bound bypass (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Sequencer output carrying FrozenCoverageBound >= 2^63",
+        "estimated_exposure": "Arbitrary EasyFL frozen coverage read vs Go 0; bypasses CheckFrozenCoverageBound and inflates issuance/lottery bounds",
+        "fix_phase": "P0-Hotfix + Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000007",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "ledger: missing StemAccountID (0x00) validation on produced stem outputs causes GetStemOutput() panic and DB crash-loop",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L4"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Committed state invariant panic / node crash-loop (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Branch stem output produced with empty IndexValues",
+        "estimated_exposure": "Any node committing the branch panics in GetStemOutput() and crash-loops on restart",
+        "fix_phase": "P0-Hotfix + Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000008",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "multistate: mutationDelChain.timestamp() calls base.T(0xffffffff, 0xff) causing unconditional panic in Mutations.Lines()",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Diagnostic logging panic terminating node process (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Branch BaselineRoot mismatch with >= 2 DELCH or DELCH+DELTX mutations",
+        "estimated_exposure": "Triggers log.Fatalf / os.Exit(1) in enforceStemValues diagnostic path",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000009",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "core/vertex: PastCone.sharedPart and DAGDeltaValues do not check unspent status of latest[seqID], allowing same-slot capital amplification",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L3"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Shared coverage & oracle capital conservation violation (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Same-slot chain discontinue/originate transitions or ownFinal fallback",
+        "estimated_exposure": "Up to 16x same-slot capital amplification in sharedPart and oracle ranking",
+        "fix_phase": "P0-Hotfix + Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000010",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "sequencer/v3: holdback / lateBranches policy bypassed by Move #2 RanksAtLeast override, 2-branch threshold, non-seq wrapper, and tippool shadowing",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L3"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Delayed publication / holdback defense bypass (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "2-branch slot, Move #2 re-anchor, non-sequencer wrapper, or same-slot milestone shadowing",
+        "estimated_exposure": "Neutralizes lateBranches withholding defense across sequencer v3 nodes",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000011",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "multistate & snapshot_restore: unlisted past upgrade library acceptance, unverified slot-0 library, non-atomic DeleteDatabase, and single-source snapshot trust",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Upgrade library commitment bypass & snapshot restore trust-chain gaps (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Compromised 1-of-N snapshot source or tampered snapshot file",
+        "estimated_exposure": "Arbitrary EasyFL library activation or destructive DB deletion before verification",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000012",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "api: uint32 wraparound infinite loop in dag_explorer/slot and checkSourceShape comment/batch bypasses in /api/v1/eval",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Public HTTP API CPU/memory exhaustion (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Single HTTP request to /api/v1/dag_explorer/slot or /api/v1/eval",
+        "estimated_exposure": "Permanent CPU core spin on slot=MaxUint32; bypassed nesting cap and high heap amplification on /eval",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000013",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "core & api: concurrency panics/deadlocks (IsConsumedInThePastPath, recursive RLock, OnExitOnce, Branches) and Oracle API prefix resolution failures",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L2",
+          "L4",
+          "L5"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Node stability deadlocks/panics & Oracle API availability/attribution errors (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "LRB re-anchor / GC races / ephemeral 1-slot sequencer oracle declaration",
+        "estimated_exposure": "Sequencer crash on nil map write, RWMutex deadlocks, branch Oracle API failures",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000014",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "ledger, txinput_queue & txstore: historical DayStores fan-out, txinput_queue admission/pace/mineSolutions gaps, and deposit-exempt output bounds",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L5"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Resource exhaustion (FD/RAM/state bloat) & admission funnel hardening (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Past-slot non-sequencer txs, 5-timestamp pace cycle, or 0-mote unspendable deposit-exempt outputs",
+        "estimated_exposure": "Simultaneous historical BadgerDB opening, unbounded mineSolutions map, permanent 0-deposit dust",
+        "fix_phase": "P0-Hotfix + Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000015",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "peering, api & sequencer: per-stream rate limiting, TopUpDelegationRequest reserve check, /dashboard & /peers escaping, and query/WS bounds",
+      "redacted": false,
+      "target": {
+        "org": "lunfardo314",
+        "repo": "proxima",
+        "url": "https://github.com/lunfardo314/proxima",
+        "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+        "chain_type": "UTXO-DAG / PoS"
+      },
+      "audit": {
+        "layers": [
+          "L3",
+          "L5"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "P2P/HTTP/WS resource bounds, sequencer backlog reserve, and UI XSS hardening (pre-launch testnet)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Multi-stream peer, top-up near reserve, unbounded API params, or multiaddr HTML chars",
+        "estimated_exposure": "Per-stream rate amplification, un-blameable sequencer stall, stored XSS on operator pages",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-21",
+        "verified_at": "2026-12-21",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-21"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },

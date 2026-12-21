@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000014",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "ledger, txinput_queue & txstore: historical DayStores fan-out, txinput_queue admission/pace/mineSolutions gaps, and deposit-exempt output bounds",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L5"
+    ],
+    "economic_tier": "Medium-Indirect",
+    "economic_category": "Resource exhaustion (FD/RAM/state bloat) & admission funnel hardening (pre-launch testnet)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Past-slot non-sequencer txs, 5-timestamp pace cycle, or 0-mote unspendable deposit-exempt outputs",
+    "estimated_exposure": "Simultaneous historical BadgerDB opening, unbounded mineSolutions map, permanent 0-deposit dust",
+    "fix_phase": "P0-Hotfix + Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

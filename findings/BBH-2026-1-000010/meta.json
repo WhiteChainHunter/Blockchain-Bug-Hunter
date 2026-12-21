@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000010",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "sequencer/v3: holdback / lateBranches policy bypassed by Move #2 RanksAtLeast override, 2-branch threshold, non-seq wrapper, and tippool shadowing",
+  "redacted": false,
+  "target": {
+    "org": "lunfardo314",
+    "repo": "proxima",
+    "url": "https://github.com/lunfardo314/proxima",
+    "commit": "a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945",
+    "chain_type": "UTXO-DAG / PoS"
+  },
+  "audit": {
+    "layers": [
+      "L3"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Delayed publication / holdback defense bypass (pre-launch testnet)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "2-branch slot, Move #2 re-anchor, non-sequencer wrapper, or same-slot milestone shadowing",
+    "estimated_exposure": "Neutralizes lateBranches withholding defense across sequencer v3 nodes",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-21"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
