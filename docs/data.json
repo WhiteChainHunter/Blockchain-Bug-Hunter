@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:11:05Z",
+  "generated_at": "2026-12-22T03:12:11Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 2,
@@ -995,18 +995,18 @@
         "fix_phase": "Next Release"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
-        "reported_at": null,
+        "reported_at": "2026-12-22",
         "fixed_at": null,
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1008",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -1038,18 +1038,18 @@
         "fix_phase": "Next Release"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
-        "reported_at": null,
+        "reported_at": "2026-12-22",
         "fixed_at": null,
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1008",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -1080,18 +1080,18 @@
         "fix_phase": "Next Release"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
-        "reported_at": null,
+        "reported_at": "2026-12-22",
         "fixed_at": null,
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1008",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -1123,18 +1123,18 @@
         "fix_phase": "Next Release"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
-        "reported_at": null,
+        "reported_at": "2026-12-22",
         "fixed_at": null,
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1008",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -1166,18 +1166,18 @@
         "fix_phase": "Next Release"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
-        "reported_at": null,
+        "reported_at": "2026-12-22",
         "fixed_at": null,
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1008",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -1209,18 +1209,18 @@
         "fix_phase": "Backlog / Hardening"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "issue_opened",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-21",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
-        "reported_at": null,
+        "reported_at": "2026-12-22",
         "fixed_at": null,
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
-        "url": null,
+        "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1009",
         "fix_pr": null,
         "fix_commit": null
       },
