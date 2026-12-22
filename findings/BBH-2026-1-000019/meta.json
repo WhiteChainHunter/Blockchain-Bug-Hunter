@@ -1,0 +1,57 @@
+{
+  "id": "BBH-2026-1-000019",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "Encrypted S1 High Advisory \u2014 Recursive Proof & Monetary Policy (NEP-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "NEP-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "430749063cbfdf5e8af032f56590cdea9a92e6da47e5d2830331e6023c7522c2",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T03:08:26Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "e6b3cd3a97505f599bdb956bcef904e50521f61f8421e57fd1b3fbf6c5772e6c",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "Neptune-Crypto",
+    "repo": "neptune-core",
+    "url": "https://github.com/Neptune-Crypto/neptune-core",
+    "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+    "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+  },
+  "audit": {
+    "layers": [
+      "L6",
+      "L9"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Recursive Proof / Monetary Policy",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "Protocol Hardfork / Proof-Rule Patch"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-c83h-rg6h-vpcg",
+    "url": "https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-c83h-rg6h-vpcg",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

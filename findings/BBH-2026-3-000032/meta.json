@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000032",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "Off-by-one hardfork/lustration mempool checks, LinkTx orphan retention & txid collision, BigRational::new_raw unreduced fractions, RustyUtxoIndex reorg overwrite & rejected-tx broadcast",
+  "redacted": false,
+  "target": {
+    "org": "Neptune-Crypto",
+    "repo": "neptune-core",
+    "url": "https://github.com/Neptune-Crypto/neptune-core",
+    "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+    "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L4"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Boundary Correctness, Mempool Hygiene & Index Integrity",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Exact hardfork/lustration activation height boundary, chained LinkTx edge cases, reorg-back with UTXO index enabled, or duplicate/rejected mempool tx",
+    "estimated_exposure": "1-block transition edge mismatches, non-canonical BigRational fractions, stale UTXO index spend height after reorg, and wasted peer relay traffic",
+    "fix_phase": "Next Release"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

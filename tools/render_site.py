@@ -78,7 +78,13 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
             proto = f"{f['target']['org']}/{f['target']['repo']}"
             layers = ", ".join(f["audit"]["layers"])
             mainnet = "Yes" if f["audit"]["mainnet_reachable"] else "No"
-            disc = "Redacted (Private)" if f.get("redacted") else "Public"
+            enc = f.get("encryption") or {}
+            if enc.get("sealed"):
+                disc = f"Encrypted (`{enc.get('key_id', 'SEALED')}` · {enc.get('unlock_after', '7d')})"
+            elif f.get("redacted"):
+                disc = "Redacted (Private)"
+            else:
+                disc = "Public"
             status = f"`{f['lifecycle']['status']}`"
             up_url = f["upstream"].get("url")
             upstream = f"[Link]({up_url})" if up_url else "Pending"

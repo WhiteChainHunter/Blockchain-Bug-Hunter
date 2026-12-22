@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-21T16:31:26Z",
+  "generated_at": "2026-12-22T03:11:05Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 1,
-    "total_findings": 15,
+    "total_projects": 2,
+    "total_findings": 26,
     "by_severity": {
-      "0": 3,
-      "1": 6,
+      "0": 5,
+      "1": 9,
       "2": 2,
-      "3": 4,
-      "4": 0
+      "3": 9,
+      "4": 1
     },
     "by_layer": {
-      "L1": 6,
+      "L1": 11,
       "L2": 2,
       "L3": 3,
-      "L4": 6,
-      "L5": 4,
-      "L6": 0,
+      "L4": 12,
+      "L5": 8,
+      "L6": 1,
       "L7": 0,
       "L8": 0,
-      "L9": 0,
+      "L9": 2,
       "L10": 0
     },
     "fixed_or_disclosed": 0,
-    "embargoed_private": 0
+    "embargoed_private": 5
   },
   "projects": [
     {
@@ -37,6 +37,17 @@
       "audited_at": "2026-12-21",
       "status": "audited",
       "audit_report_path": "audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md"
+    },
+    {
+      "org": "Neptune-Crypto",
+      "repo": "neptune-core",
+      "url": "https://github.com/Neptune-Crypto/neptune-core",
+      "chain_type": "Privacy L1 PoW / STARK / Mutator Set",
+      "audited_commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+      "release_tag": "v0.21.0+",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md"
     }
   ],
   "findings": [
@@ -671,6 +682,545 @@
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lunfardo314/proxima/issues/77",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000016",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus & Primitive Layer (NEP-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEP-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "430749063cbfdf5e8af032f56590cdea9a92e6da47e5d2830331e6023c7522c2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T03:08:26Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "660ccfd152259df0a645e8b7c9957c552a13dac244276f0517c5383065d24517",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L4"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Node Availability / Consensus Primitive",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "Immediate Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-5v9g-5w86-mv4h",
+        "url": "https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-5v9g-5w86-mv4h",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000017",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Mutator Set & Block Validation (NEP-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEP-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "430749063cbfdf5e8af032f56590cdea9a92e6da47e5d2830331e6023c7522c2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T03:08:26Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "530a3d786a87fb4140cc872baf3235ce79e036a3ed931958d730f8810a6cdf00",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Pre-Proof Resource Exhaustion",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "Immediate Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-8vgc-xcm3-77pv",
+        "url": "https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-8vgc-xcm3-77pv",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000018",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 P2P Transport & Peer Management (NEP-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEP-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "430749063cbfdf5e8af032f56590cdea9a92e6da47e5d2830331e6023c7522c2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T03:08:26Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "4909a3a24894391d7e824a9bb0c417839c321d1902b1da667bd417d98744707a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Network Liveness & Peer Sanctioning",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "Immediate Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-vhpw-4pc5-m9m9",
+        "url": "https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-vhpw-4pc5-m9m9",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000019",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 Recursive Proof & Monetary Policy (NEP-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEP-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "430749063cbfdf5e8af032f56590cdea9a92e6da47e5d2830331e6023c7522c2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T03:08:26Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "e6b3cd3a97505f599bdb956bcef904e50521f61f8421e57fd1b3fbf6c5772e6c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L6",
+          "L9"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Recursive Proof / Monetary Policy",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "Protocol Hardfork / Proof-Rule Patch"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-c83h-rg6h-vpcg",
+        "url": "https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-c83h-rg6h-vpcg",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000020",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 RPC Transport & Node State Handling (NEP-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEP-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "430749063cbfdf5e8af032f56590cdea9a92e6da47e5d2830331e6023c7522c2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T03:08:26Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "99fbe3eb1c0149dc94f9fb8f823a02270024ff4d9d66e8f37be5223946435385",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "RPC Security & Node Stability",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "Immediate Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-rhpv-r8gh-rjf7",
+        "url": "https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-rhpv-r8gh-rjf7",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000028",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "DbtMap::clear() unconditionally panics on persisted non-empty maps after reopen",
+      "redacted": false,
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Local Database Persistence Crash / Operational Reliability",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Reopening any persisted non-empty DbtMap and calling clear()",
+        "estimated_exposure": "Local node panic / storage crash on map reset",
+        "fix_phase": "Next Release"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000029",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "AbsoluteIndexSet::aocl_range() unchecked u128 overflow, history pagination overflow & unbounded RPC batch arrays",
+      "redacted": false,
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L5"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Arithmetic Wraparound & Local/RPC Input Bounding",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Deserialized AbsoluteIndexSet near u128::MAX, high page index on history RPC, or oversized RPC batch query arrays",
+        "estimated_exposure": "Silent wrong AOCL range Ok((0, 7)) in release (panic in debug) and avoidable RPC CPU/memory load",
+        "fix_phase": "Next Release"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000030",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "Archival blk{N}.dat crash-recovery brick, FileRecord::add min/max typos, unchecked store_block .unwrap() & RPC get_aocl_leaf excludes index 0",
+      "redacted": false,
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Local Archival Persistence Integrity & RPC Off-by-One",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Process crash/power loss between mmap.flush() and block_index_db.batch_write(), adding 3+ blocks to a block file, or calling get_aocl_leaf(0)",
+        "estimated_exposure": "Permanent archival write panic loop after crash, corrupted FileRecord metadata, and inaccessible AOCL leaf index 0 via RPC",
+        "fix_phase": "Next Release"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000031",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "neptune-cli off-chain filename collision, concurrent personal_send race, consolidate() panic, PrimitiveWitness::validate gaps & Coin::fmt panic",
+      "redacted": false,
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Local Wallet UX / Concurrency & Display Safety",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Multi-output off-chain CLI send to the same recipient, concurrent personal_send RPC calls, consolidation race, or formatting a malformed TimeLock Coin",
+        "estimated_exposure": "Missing recipient transfer JSON files after broadcast, wallet change-key collision / double-spend attempt, or local task panic",
+        "fix_phase": "Next Release"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000032",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "Off-by-one hardfork/lustration mempool checks, LinkTx orphan retention & txid collision, BigRational::new_raw unreduced fractions, RustyUtxoIndex reorg overwrite & rejected-tx broadcast",
+      "redacted": false,
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Boundary Correctness, Mempool Hygiene & Index Integrity",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Exact hardfork/lustration activation height boundary, chained LinkTx edge cases, reorg-back with UTXO index enabled, or duplicate/rejected mempool tx",
+        "estimated_exposure": "1-block transition edge mismatches, non-canonical BigRational fractions, stale UTXO index spend height after reorg, and wasted peer relay traffic",
+        "fix_phase": "Next Release"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000033",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "Defense-in-depth hardening bundle (AMS batch_remove intra-batch duplicates, BFE release-date addition, 64-bit AES-GCM nonces, non-constant-time RPC cookie, Identify observed_addr & source_limits growth)",
+      "redacted": false,
+      "target": {
+        "org": "Neptune-Crypto",
+        "repo": "neptune-core",
+        "url": "https://github.com/Neptune-Crypto/neptune-core",
+        "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+        "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+      },
+      "audit": {
+        "layers": [
+          "L4",
+          "L9"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Cryptographic & Protocol Hygiene / Defense-in-Depth",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Not directly exploitable on live mainnet today; latent edge cases or cryptographic hygiene improvements",
+        "estimated_exposure": "Informational / defense-in-depth hardening",
+        "fix_phase": "Backlog / Hardening"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-21",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },

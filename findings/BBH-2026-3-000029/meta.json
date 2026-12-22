@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000029",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "AbsoluteIndexSet::aocl_range() unchecked u128 overflow, history pagination overflow & unbounded RPC batch arrays",
+  "redacted": false,
+  "target": {
+    "org": "Neptune-Crypto",
+    "repo": "neptune-core",
+    "url": "https://github.com/Neptune-Crypto/neptune-core",
+    "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+    "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L5"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Arithmetic Wraparound & Local/RPC Input Bounding",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Deserialized AbsoluteIndexSet near u128::MAX, high page index on history RPC, or oversized RPC batch query arrays",
+    "estimated_exposure": "Silent wrong AOCL range Ok((0, 7)) in release (panic in debug) and avoidable RPC CPU/memory load",
+    "fix_phase": "Next Release"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

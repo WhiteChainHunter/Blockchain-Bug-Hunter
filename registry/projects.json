@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "projects": [
     {
       "org": "lunfardo314",
@@ -11,6 +11,17 @@
       "audited_at": "2026-12-21",
       "status": "audited",
       "audit_report_path": "audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md"
+    },
+    {
+      "org": "Neptune-Crypto",
+      "repo": "neptune-core",
+      "url": "https://github.com/Neptune-Crypto/neptune-core",
+      "chain_type": "Privacy L1 PoW / STARK / Mutator Set",
+      "audited_commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+      "release_tag": "v0.21.0+",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md"
     }
   ]
 }

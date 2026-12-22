@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-4-000033",
+  "severity": 4,
+  "severity_label": "Info",
+  "title": "Defense-in-depth hardening bundle (AMS batch_remove intra-batch duplicates, BFE release-date addition, 64-bit AES-GCM nonces, non-constant-time RPC cookie, Identify observed_addr & source_limits growth)",
+  "redacted": false,
+  "target": {
+    "org": "Neptune-Crypto",
+    "repo": "neptune-core",
+    "url": "https://github.com/Neptune-Crypto/neptune-core",
+    "commit": "ebfeacf388ebaae1b48bf5e71dc26595e70de749",
+    "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
+  },
+  "audit": {
+    "layers": [
+      "L4",
+      "L9"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Cryptographic & Protocol Hygiene / Defense-in-Depth",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Not directly exploitable on live mainnet today; latent edge cases or cryptographic hygiene improvements",
+    "estimated_exposure": "Informational / defense-in-depth hardening",
+    "fix_phase": "Backlog / Hardening"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-21",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

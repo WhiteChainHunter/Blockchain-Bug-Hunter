@@ -79,13 +79,14 @@ Blockchain-Bug-Hunter/
 
 | Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed / Disclosed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1** | **15** | **3** | **6** | **2** | **4** | **0** | **0** |
+| **2** | **26** | **5** | **9** | **2** | **9** | **1** | **0** |
 
 ### Audited Protocols
 
 | Protocol | Chain Type | Audited Commit | Audit Date | Status | Report |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) | UTXO-DAG / PoS | `a5ef8c4b92` | 2026-12-21 | `audited` | [Audit Report](./audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md) |
+| [Neptune-Crypto/neptune-core](https://github.com/Neptune-Crypto/neptune-core) | Privacy L1 PoW / STARK / Mutator Set | `ebfeacf388` | 2026-12-22 | `audited` | [Audit Report](./audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md) |
 
 ### Verified Findings Index
 
@@ -94,17 +95,28 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-0-000006`](./findings/BBH-2026-0-000006/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-0-000007`](./findings/BBH-2026-0-000007/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L1, L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-0-000008`](./findings/BBH-2026-0-000008/REPORT.md) | `S0` Critical | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-0-000016`](./findings/BBH-2026-0-000016/REPORT.md) | `S0` Critical | `Neptune-Crypto/neptune-core` | L1, L4 | Yes | Encrypted (`NEP-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-5v9g-5w86-mv4h) |
+| [`BBH-2026-0-000017`](./findings/BBH-2026-0-000017/REPORT.md) | `S0` Critical | `Neptune-Crypto/neptune-core` | L1, L5 | Yes | Encrypted (`NEP-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-8vgc-xcm3-77pv) |
 | [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000012`](./findings/BBH-2026-1-000012/REPORT.md) | `S1` High | `lunfardo314/proxima` | L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000013`](./findings/BBH-2026-1-000013/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2, L4, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000014`](./findings/BBH-2026-1-000014/REPORT.md) | `S1` High | `lunfardo314/proxima` | L1, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
+| [`BBH-2026-1-000018`](./findings/BBH-2026-1-000018/REPORT.md) | `S1` High | `Neptune-Crypto/neptune-core` | L5 | Yes | Encrypted (`NEP-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-vhpw-4pc5-m9m9) |
+| [`BBH-2026-1-000019`](./findings/BBH-2026-1-000019/REPORT.md) | `S1` High | `Neptune-Crypto/neptune-core` | L6, L9 | Yes | Encrypted (`NEP-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-c83h-rg6h-vpcg) |
+| [`BBH-2026-1-000020`](./findings/BBH-2026-1-000020/REPORT.md) | `S1` High | `Neptune-Crypto/neptune-core` | L5 | Yes | Encrypted (`NEP-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-rhpv-r8gh-rjf7) |
 | [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/72) |
 | [`BBH-2026-2-000015`](./findings/BBH-2026-2-000015/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L3, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/73) |
 | [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/74) |
 | [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/75) |
 | [`BBH-2026-3-000005`](./findings/BBH-2026-3-000005/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/76) |
+| [`BBH-2026-3-000028`](./findings/BBH-2026-3-000028/REPORT.md) | `S3` Low | `Neptune-Crypto/neptune-core` | L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000029`](./findings/BBH-2026-3-000029/REPORT.md) | `S3` Low | `Neptune-Crypto/neptune-core` | L1, L5 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000030`](./findings/BBH-2026-3-000030/REPORT.md) | `S3` Low | `Neptune-Crypto/neptune-core` | L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000031`](./findings/BBH-2026-3-000031/REPORT.md) | `S3` Low | `Neptune-Crypto/neptune-core` | L1, L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-3-000032`](./findings/BBH-2026-3-000032/REPORT.md) | `S3` Low | `Neptune-Crypto/neptune-core` | L1, L4 | No | Public | `verified` | Pending |
+| [`BBH-2026-4-000033`](./findings/BBH-2026-4-000033/REPORT.md) | `S4` Info | `Neptune-Crypto/neptune-core` | L4, L9 | No | Public | `verified` | Pending |
 
 <!-- END_AUTO_DASHBOARD -->

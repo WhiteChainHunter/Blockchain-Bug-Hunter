@@ -49,6 +49,17 @@ def get_repo_files() -> list[Path]:
 
 def scan_public_hygiene(files: list[Path], errors: list[str]) -> None:
     self_path = Path(__file__).resolve()
+    local_keys: list[tuple[str, str]] = []
+    key_dir = Path.home() / ".config" / "whitechainhunter" / "keys"
+    if key_dir.is_dir():
+        for kf in key_dir.glob("*.key"):
+            try:
+                val = kf.read_text(encoding="utf-8").strip()
+                if len(val) >= 64:
+                    local_keys.append((kf.name, val))
+            except OSError:
+                pass
+
     for p in files:
         if p.resolve() == self_path:
             continue
@@ -57,6 +68,9 @@ def scan_public_hygiene(files: list[Path], errors: list[str]) -> None:
         except UnicodeDecodeError:
             continue
         rel = p.relative_to(REPO_ROOT)
+        for kname, kval in local_keys:
+            if kval in text or kval[:64] in text:
+                errors.append(f"[HYGIENE] {rel}: leaked local master key material ({kname})")
         for label, pat in SECRET_PATTERNS:
             if pat.search(text):
                 errors.append(f"[HYGIENE] {rel}: matched forbidden pattern '{label}'")
@@ -129,9 +143,34 @@ def validate_registry_and_findings(errors: list[str]) -> None:
 
         audit = meta.get("audit", {})
         lifecycle = meta.get("lifecycle", {})
+        encryption = meta.get("encryption") or {}
         status = lifecycle.get("status")
         mainnet = bool(audit.get("mainnet_reachable"))
         redacted = bool(meta.get("redacted"))
+        sealed = bool(encryption.get("sealed"))
+
+        # Validate sealed encrypted payload integrity when encryption.sealed=true.
+        if sealed:
+            enc_path = fdir / "REPORT.enc.json"
+            if not redacted:
+                errors.append(f"[SEAL] {fid}: sealed encrypted finding must have redacted=true")
+            if not enc_path.exists():
+                errors.append(f"[SEAL] {fid}: sealed finding missing REPORT.enc.json")
+            else:
+                try:
+                    enc_obj = json.loads(enc_path.read_text(encoding="utf-8"))
+                    if enc_obj.get("finding_id") != fid:
+                        errors.append(f"[SEAL] {fid}: REPORT.enc.json finding_id mismatch")
+                    if enc_obj.get("key_bytes") != 128:
+                        errors.append(f"[SEAL] {fid}: REPORT.enc.json must use 128-byte key")
+                    if not enc_obj.get("ciphertext_b64") or not enc_obj.get("plaintext_sha256"):
+                        errors.append(f"[SEAL] {fid}: REPORT.enc.json missing ciphertext or sha256")
+                except Exception as exc:
+                    errors.append(f"[SEAL] {fid}: invalid REPORT.enc.json ({exc})")
+            if (fdir / "verification").exists():
+                errors.append(
+                    f"[DISCLOSURE] {fid}: sealed embargoed finding must NOT publish plaintext verification/ before unlock"
+                )
 
         # Responsible disclosure gate: unfixed mainnet S0/S1 must remain redacted in public repo.
         if id_sev in (0, 1) and mainnet and status not in ("fixed", "disclosed"):

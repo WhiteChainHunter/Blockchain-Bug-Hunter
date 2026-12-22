@@ -244,15 +244,22 @@
       .sort((a, b) => a.id.localeCompare(b.id))
       .map((f) => {
         const sev = SEVERITIES[f.severity] || SEVERITIES[4];
-        const titleCell = f.redacted
-          ? `<span class="pill pill-priv">Redacted</span> ${esc(f.title)}`
-          : esc(f.title);
+        const isSealed = Boolean(f.encryption && f.encryption.sealed);
+        const titleCell = isSealed
+          ? `<span class="pill pill-priv">Encrypted · ${esc(f.encryption.unlock_after || "7d")}</span> ${esc(f.title)}`
+          : f.redacted
+            ? `<span class="pill pill-priv">Redacted</span> ${esc(f.title)}`
+            : esc(f.title);
         const mainnet = f.audit && f.audit.mainnet_reachable
           ? `<span class="pill pill-s0">Yes</span>`
           : `<span class="pill pill-neutral">No</span>`;
         const reportUrl = `${REPO_BLOB}/findings/${encodeURIComponent(f.id)}/REPORT.md`;
+        const encLink = isSealed
+          ? ` · <a href="${REPO_BLOB}/findings/${encodeURIComponent(f.id)}/REPORT.enc.json" target="_blank" rel="noopener">Ciphertext</a>`
+          : "";
+        const upLabel = (f.upstream && f.upstream.channel === "github_private_advisory") ? "Advisory ↗" : "Issue ↗";
         const upstreamLink = f.upstream && f.upstream.url
-          ? ` · <a href="${esc(f.upstream.url)}" target="_blank" rel="noopener">Issue ↗</a>`
+          ? ` · <a href="${esc(f.upstream.url)}" target="_blank" rel="noopener">${upLabel}</a>`
           : "";
 
         return `
@@ -264,7 +271,7 @@
             <td>${mainnet}</td>
             <td>${statusPill(f.lifecycle.status, f.redacted)}</td>
             <td style="white-space:nowrap;">
-              <a href="${reportUrl}" target="_blank" rel="noopener">Report</a>${upstreamLink}
+              <a href="${reportUrl}" target="_blank" rel="noopener">Report</a>${encLink}${upstreamLink}
             </td>
           </tr>
         `;
