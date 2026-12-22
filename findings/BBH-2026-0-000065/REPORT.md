@@ -15,7 +15,7 @@
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T05:22:22Z` -> Unlockable `2026-12-29`) |
 | **Current Status** | `reported_private` |
-| **Upstream Advisory** | Pending PVR sync |
+| **Upstream Advisory** | [`GHSA-hqgx-6w7m-8r68`](https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-hqgx-6w7m-8r68) |
 
 ## Cryptographic Commitment & Sealed Payload
 

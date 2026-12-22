@@ -47,8 +47,8 @@
   },
   "upstream": {
     "channel": "github_private_advisory",
-    "ghsa_id": null,
-    "url": null,
+    "ghsa_id": "GHSA-hqgx-6w7m-8r68",
+    "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-hqgx-6w7m-8r68",
     "fix_pr": null,
     "fix_commit": null
   },

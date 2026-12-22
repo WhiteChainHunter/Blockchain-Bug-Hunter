@@ -12,6 +12,7 @@
 | **Audit Date** | `2026-12-22` |
 | **Applicable Layers** | `L1`–`L10` (all 10 layers applicable) |
 | **Upstream PVR Status** | Enabled (`private-vulnerability-reporting: true`) |
+| **Upstream Advisories** | `S0`: [`GHSA-7gq4-6hwv-2ffv`](https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-7gq4-6hwv-2ffv) (`000064`), [`GHSA-hqgx-6w7m-8r68`](https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-hqgx-6w7m-8r68) (`000065`); `S1`–`S4`: [`GHSA-gpjh-25x7-6qxh`](https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh) (`000066`–`000091`) |
 | **Total Confirmed Findings** | **28** (`2 S0` sealed, `10 S1`, `6 S2`, `9 S3`, `1 S4`) |
 
 ## Confirmed Findings Summary (Sorted by Severity)

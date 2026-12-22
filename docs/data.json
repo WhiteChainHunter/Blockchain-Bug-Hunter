@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:22:22Z",
+  "generated_at": "2026-12-22T05:25:07Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 4,
@@ -2565,8 +2565,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-7gq4-6hwv-2ffv",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-7gq4-6hwv-2ffv",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2621,8 +2621,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-hqgx-6w7m-8r68",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-hqgx-6w7m-8r68",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2665,8 +2665,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2708,8 +2708,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2751,8 +2751,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2794,8 +2794,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2837,8 +2837,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2880,8 +2880,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2923,8 +2923,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -2966,8 +2966,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3010,8 +3010,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3054,8 +3054,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3098,8 +3098,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3141,8 +3141,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3184,8 +3184,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3227,8 +3227,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3271,8 +3271,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3314,8 +3314,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3357,8 +3357,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3400,8 +3400,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3443,8 +3443,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3486,8 +3486,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3529,8 +3529,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3573,8 +3573,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3616,8 +3616,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3659,8 +3659,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3703,8 +3703,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -3747,8 +3747,8 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": null,
-        "url": null,
+        "ghsa_id": "GHSA-gpjh-25x7-6qxh",
+        "url": "https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh",
         "fix_pr": null,
         "fix_commit": null
       },
