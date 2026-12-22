@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-3-000087",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "noid_poseidon2b / noid_core: unframed sponge padding ambiguity, guaranteed OOB panic in tensor_prod_eq_ind_prepend, wrong variable in fold_lowest_packed, non-x86_64/aarch64 Flat basis corruption, and missing caps.avx2 check",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L6",
+      "L7"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Core cryptographic library correctness, portability, and transcript hygiene",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Direct callers of Poseidon2bSponge/Channel, tensor_prod_eq_ind_prepend, fold_lowest_packed, sumcheck::verify_with_channel, or non-x86_64/aarch64 builds",
+    "estimated_exposure": "Transcript aliasing on unframed variable-length inputs; deterministic panic/wrong evaluations/corrupt GF(2^128) arithmetic in library helpers",
+    "fix_phase": "P2-Library-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

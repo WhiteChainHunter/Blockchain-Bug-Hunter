@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000083",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "noid_rpc: unbounded concurrent TCP connections on non-loopback RPC listener and missing Host header validation",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L9"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Remote FD exhaustion on exposed RPC and DNS-rebinding defense-in-depth",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Unauthenticated TCP flood against non-loopback --rpc-listen",
+    "estimated_exposure": "File-descriptor exhaustion blocking legitimate miners/operators",
+    "fix_phase": "P2-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

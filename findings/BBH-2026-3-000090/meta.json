@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-3-000090",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "noid_chain / noid_rpc: non-canonical trailing bytes in ParanoidReceipt::from_bytes, per-page RPC fee display mismatch, and suffix-apply linkage hardening",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L4",
+      "L9"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Receipt wire malleability, RPC display accuracy, and internal API defense-in-depth",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Trailing bytes appended to receipt_hex, or multi-page/native template queried via getBlockTemplate",
+    "estimated_exposure": "Non-canonical receipt persistence, over-reported claimable_fees_micronoid in getBlockTemplate, and missing internal parent-hash check in apply_verified_recursive_suffix_block",
+    "fix_phase": "P2-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

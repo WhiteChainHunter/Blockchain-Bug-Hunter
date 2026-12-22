@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-1-000075",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_mempool / noid_miner / noid_chain: pending v2.1 financial NativeIntent survives fee-step decrease or domain expansion and stalls block template production",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L8",
+      "L3"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Network-wide miner block template production stall under V2.1",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Any admitted financial NativeIntent (ops 48/64/65/66) remaining in mempool when occupancy drops below a pressure step (50%/75%/90%) or log_slots expands",
+    "estimated_exposure": "Indefinite abort of build_block_template_with_post_state across honest miners until manual restart or competing block without the intent",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-4-000091",
+  "severity": 4,
+  "severity_label": "Info",
+  "title": "noid_gui / noid_node / noid_fri / noid_ivc_core / noid_tx: photo-key spec mismatch & missing image limits/zeroize, WalletHandle unwrap panics, unnormalized OS URL launch, and dead unsound code",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L10",
+      "L7"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Wallet/GUI hygiene and dead-code hardening",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Local GUI / direct library misuse",
+    "estimated_exposure": "Photo-key recovery incompatibility with docs, decompression-bomb OOM on local image file, RPC panic on poisoned wallet lock, unnormalized URL argument to rundll32/xdg-open, and dead unsound noid_fri::verifier::verify",
+    "fix_phase": "P3-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

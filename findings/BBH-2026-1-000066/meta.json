@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-1-000066",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_poseidon2b: GF(2^16) invariant subfield breaks active mainnet FeedForward Merkle compression in 2^16 calls and contradicts noid_soundness",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L6",
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Cryptographic Merkle internal compression collision break (16-bit security)",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Active mainnet FeedForward compression with right input = capacity_iv_flat(tag) and left input in phi(GF(2^16))^2",
+    "estimated_exposure": "2^16 collision / 2^32 preimage break on active mainnet Merkle internal node compression (leaf non-subfield IVs mitigate direct leaf-subtree forgery)",
+    "fix_phase": "P0-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

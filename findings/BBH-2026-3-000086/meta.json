@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000086",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "noid_pruv: pruv verify omits committed ObjectRules policy from SMT feasibility query, marking permanently unspendable contracts as Verified",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L2"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Formal verification false-positive risk (trapped contract funds)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Developer running pruv verify on a contract whose policy flags or limits contradict its program",
+    "estimated_exposure": "False Verdict::Verified on contracts whose deposited funds are 100% permanently locked on-chain",
+    "fix_phase": "P2-Tooling-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

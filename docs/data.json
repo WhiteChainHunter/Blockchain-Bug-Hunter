@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-22T04:01:23Z",
+  "generated_at": "2026-12-22T05:22:22Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 3,
-    "total_findings": 56,
+    "total_projects": 4,
+    "total_findings": 84,
     "by_severity": {
-      "0": 10,
-      "1": 19,
-      "2": 10,
-      "3": 15,
-      "4": 2
+      "0": 12,
+      "1": 29,
+      "2": 16,
+      "3": 24,
+      "4": 3
     },
     "by_layer": {
-      "L1": 14,
-      "L2": 10,
-      "L3": 6,
-      "L4": 14,
-      "L5": 15,
-      "L6": 1,
-      "L7": 7,
-      "L8": 0,
-      "L9": 4,
-      "L10": 5
+      "L1": 16,
+      "L2": 12,
+      "L3": 10,
+      "L4": 16,
+      "L5": 21,
+      "L6": 3,
+      "L7": 16,
+      "L8": 4,
+      "L9": 8,
+      "L10": 7
     },
-    "fixed_or_disclosed": 30,
-    "embargoed_private": 5
+    "fixed_or_disclosed": 56,
+    "embargoed_private": 7
   },
   "projects": [
     {
@@ -59,6 +59,17 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md"
+    },
+    {
+      "org": "ignotusnemo",
+      "repo": "parano1d",
+      "url": "https://github.com/ignotusnemo/parano1d",
+      "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance",
+      "audited_commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+      "release_tag": "v2.1.1",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/ignotusnemo__parano1d/2026-12-22_6a483f5d/AUDIT_REPORT.md"
     }
   ],
   "findings": [
@@ -2499,6 +2510,1245 @@
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/z0-Network/z0/issues/10",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000064",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus & Difficulty Layer (NOID-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NOID-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "7b8fa2e3548207a0a43021d0351fefffdf7f2fdb496e1f52866d36c28d2f92f4",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T05:22:22Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "5f204bc8e209a30b5e14b4cfa86bf133e6f1b2bd15d99c0085d4244c7a4a12b1",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L3"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Consensus / Proof-of-Work Difficulty Adjustment",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "P0-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000065",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 State Storage & Reorg Layer (NOID-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NOID-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "7b8fa2e3548207a0a43021d0351fefffdf7f2fdb496e1f52866d36c28d2f92f4",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2026-12-22T05:22:22Z",
+        "unlock_after": "2026-12-29",
+        "plaintext_sha256": "f69ce0c5660f45c86298067e71a9fc00005c0f80e10857b8256edd2c71a8dc27",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Storage Integrity / Reorg Crash-Loop & MDBX Corruption",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+        "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000066",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_poseidon2b: GF(2^16) invariant subfield breaks active mainnet FeedForward Merkle compression in 2^16 calls and contradicts noid_soundness",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L6",
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Cryptographic Merkle internal compression collision break (16-bit security)",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Active mainnet FeedForward compression with right input = capacity_iv_flat(tag) and left input in phi(GF(2^16))^2",
+        "estimated_exposure": "2^16 collision / 2^32 preimage break on active mainnet Merkle internal node compression (leaf non-subfield IVs mitigate direct leaf-subtree forgery)",
+        "fix_phase": "P0-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000067",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_recursive: unconstrained trade payout output ordering in sequential_trade/kernel.rs::bind_payout_actions causes IVC soundness break and consensus split",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Recursive ZK circuit vs native consensus soundness split (op 80 ExecuteTrades)",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Any miner/prover permuting >=2 physical payout outputs of an ExecuteTrades (op 80) transaction under V2.1 Class::Native",
+        "estimated_exposure": "100% valid recursive HistoryStepTerminal proof accepted by O(1) snapshot/light verifiers with mutated creation_ids and state_root, unconditionally rejected by native full nodes",
+        "fix_phase": "P0-Circuit-Bank-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000068",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_recursive: unconstrained trade funding input ordering in sequential_trade/kernel.rs::project_funding causes IVC soundness break and consensus split",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Recursive ZK circuit vs native consensus soundness split (op 80 ExecuteTrades)",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Any miner/prover permuting >=2 physical funding inputs of an honest multi-input TradeIntent in TxBody under V2.1 Class::Native",
+        "estimated_exposure": "100% valid recursive HistoryStepTerminal proof preserving honest trader V4 ZK proofs, unconditionally rejected by native full nodes",
+        "fix_phase": "P0-Circuit-Bank-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000069",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_recursive: missing amount != 0 constraints on ordinary inputs and change outputs in mainnet financial R1CS circuits (ops 48, 64, 65)",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Recursive ZK circuit vs native consensus soundness split (CreateLaunch / CreateListing / Purchase)",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Prover including a 0-uNOID change output or non-funding ordinary input in op 48, 64, or 65 under V2.1 Class::Native",
+        "estimated_exposure": "Valid recursive HistoryStep ZK proof accepted by O(1) proof verifiers for blocks rejected natively with LaunchError::Funding / NftMarketError::Funding",
+        "fix_phase": "P1-Circuit-Bank-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000070",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_gkr / noid_recursive: missing inter-column batching challenge in verify_multi_batch_eval enables probability-1 forgery across all 8 exported killshot verifiers",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Deterministic probability-1 GKR soundness break in publicly exported verifier APIs",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Any caller invoking any of the 8 exported noid_gkr verify_*_killshot verifiers or 3 noid_recursive trace twins",
+        "estimated_exposure": "Deterministic probability-1 forgery of arbitrary Poseidon2b computations with zero grinding (active mainnet HistoryStep uses region_sidecar + deep_chain::c1, which is unaffected)",
+        "fix_phase": "P1-Library-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000071",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_node: permanent live-sync and mining livelock via forged TerminalObjectId pinning and unbounded Busy backoff",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Single-peer permanent remote sync freeze and mining halt",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1 P2P peer advertising a genuine canonical block header/body paired with a fabricated TerminalObjectId and replying Busy",
+        "estimated_exposure": "Permanent stall of live synchronization and block production until manual restart or attacker disconnect",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000072",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_node: zero-PoW remote permanent mining halt via unvalidated FinalizedDivergence setting blocks_mining = true",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Single unauthenticated inbound peer permanently halts block production on mainnet miners",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1 unauthenticated inbound peer with 0 PoW and 0 NOID replying with 1 bogus header at finalized_header_search_floor",
+        "estimated_exposure": "Permanent halt of proof_build_ready and nonce_search_ready across every publicly reachable mainnet miner",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000073",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_p2p: global 64 MiB INBOUND_RESPONSE_BUDGET_BYTES starvation and honest-peer mass eviction via MempoolSyncCodec slow-loris",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Single-IP pre-auth global network data-plane starvation and sync collapse",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1 IP (28 PeerIds x 8 streams) sending 12-byte MempoolSync::Push headers (~90 B/s) pre-auth",
+        "estimated_exposure": "100% starvation of global 64 MiB FIFO inbound semaphore, stalling all block/terminal/snapshot sync and causing self-inflicted disconnection of honest peers",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000074",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_node / noid_mempool: unbounded NewTx task spawning and zero-penalty CPU/heap/budget exhaustion via forged-proof spends of public UTXOs",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L5",
+          "L8"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Unauthenticated zero-cost remote OOM crash and verifier CPU starvation",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1 IP with 0 NOID flooding forged-proof spends of a public live UTXO at up to 160 tx/s",
+        "estimated_exposure": "~34 MiB/s unbounded heap task growth (OOM), 64 MiB inbound permit exhaustion, and saturation of shared proof Rayon pool with zero peer penalty",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000075",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "noid_mempool / noid_miner / noid_chain: pending v2.1 financial NativeIntent survives fee-step decrease or domain expansion and stalls block template production",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L8",
+          "L3"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Network-wide miner block template production stall under V2.1",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Any admitted financial NativeIntent (ops 48/64/65/66) remaining in mempool when occupancy drops below a pressure step (50%/75%/90%) or log_slots expands",
+        "estimated_exposure": "Indefinite abort of build_block_template_with_post_state across honest miners until manual restart or competing block without the intent",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000076",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "noid_gkr: historical mainnet V3 wallet authorization ZK leakage over GF(2^128) on reused pre-V2.1 addresses",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L7",
+          "L10"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Retroactive spend-secret leakage on pre-V2.1 reused addresses (fixed in V4 at H279,370)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Multiple historical V3 spends (height < 279,370) from the same reused wallet address",
+        "estimated_exposure": "5 exact GF(2^128)-linear equations on the Poseidon2b spend-secret trace (+110 round-poly projections) per V3 proof (~54 reused spends recover the 256-bit spending secret)",
+        "fix_phase": "P1-User-Key-Rotation-Advisory"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000077",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "noid_mempool: dynamic FeeFloor contradicts exact financial fee equality, locking out token launches and NFT ops (48, 64, 65, 66) under congestion",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L8"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Mempool liveness lockout for all fixed-fee Native Finance owner operations under congestion",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Mempool reaching 80% occupancy with recent median fees above fixed financial minimum (e.g., 26,500 uNOID for CancelListing)",
+        "estimated_exposure": "100% rejection of CreateLaunch, CreateListing, Purchase, and CancelListing intents until mempool occupancy drops below 50%",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000078",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "noid_mempool / noid_chain: zero-cost mempool exhaustion and transaction censorship via unmatchable TradeOwnerIntents (fee_rate = 0) and missing fee-based eviction",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L8"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Zero-fee transaction censorship for 144-block epochs (repeatable indefinitely)",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1,024 dust UTXOs submitting TradeOwnerIntents referencing a non-existent asset with valid_until = u64::MAX",
+        "estimated_exposure": "100% of MAX_MEMPOOL_TXS = 1024 slots filled at 0 uNOID fee cost, rejecting all honest high-fee transactions",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000079",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "noid_p2p: single-peer starvation of global 64 MiB OUTBOUND_RESPONSE_BUDGET_BYTES / ForkOriginTransfers and cross-topic GossipByteWindow block suppression",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Outbound sync serving DoS, header amplification, and block gossip suppression",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1 pre-auth peer stalling 4 MempoolSync::Pull or 2 ForkOrigin requests; 5 peers on 1 IP saturating shared gossip_accept_bytes via topics.txs",
+        "estimated_exposure": "Complete outbound block/snapshot serving starvation, ~50,000x HeaderSync amplification, and suppression of canonical HeaderAnnouncement gossip",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000080",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "noid_chain: equal-work smaller-hash tie-break enables zero-proving-cost block stealing and selfish reorg attacks",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L3"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Incentive-compatible equal-work selfish reorg / block stealing",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Any miner with a completed nonce-free HistoryStep proof observing a peer block at height H with high block_id while MAINNET_PROOF_HASH_ACTIVATION_HEIGHT = None",
+        "estimated_exposure": "Zero-proving-cost nonce grinding to force honest nodes to reorg away from incumbent blocks and steal block rewards",
+        "fix_phase": "P1-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000081",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "noid_rpc: external mining RPC predictable template_id, pre-PoW template destruction, and single-slot lockout enable griefing and prover CPU DoS",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L9"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "External miner work destruction and prover CPU exhaustion",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Authenticated mining worker on --mode extminer calling getBlockTemplate / submitBlock",
+        "estimated_exposure": "Prediction of future template_ids, destruction of active templates via invalid nonces before validate_pow, and tight-loop HistoryStep CPU DoS",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000082",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_gui: global 4-worker slow-loris and early 10 MiB pre-allocation in parano1d-media service",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L9"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Public media/price HTTP service DoS",
+        "mainnet_reachable": true,
+        "trigger_threshold": "4 concurrent idle TCP connections to parano1d-media",
+        "estimated_exposure": "Denial of service for asset metadata, images, uploads, and price-history charts",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000083",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_rpc: unbounded concurrent TCP connections on non-loopback RPC listener and missing Host header validation",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L9"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Remote FD exhaustion on exposed RPC and DNS-rebinding defense-in-depth",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Unauthenticated TCP flood against non-loopback --rpc-listen",
+        "estimated_exposure": "File-descriptor exhaustion blocking legitimate miners/operators",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000084",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_p2p: unauthenticated snapshot export lease pinning (MAX_ACTIVE_SNAPSHOT_EXPORT_GENERATIONS = 4)",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Snapshot serving disruption for bootstrapping peers",
+        "mainnet_reachable": true,
+        "trigger_threshold": "1 pre-auth peer requesting manifests across 4 distinct 6-block snapshot generations",
+        "estimated_exposure": "Empty manifest responses served to honest bootstrapping peers and extended body retention on disk",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000085",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_tx / noid_recursive: zero-value ordinary and ABI 3 contract outputs permitted everywhere, contradicting contract lifecycle specification",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "State bloat (unspendable zombie UTXOs) and spec mismatch",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Ordinary PagedSpend or ABI 3 contract call emitting an output with amount == 0",
+        "estimated_exposure": "Permanent zombie UTXOs occupying state slots (also supplies 0-uNOID inputs for BBH-2026-1-000069)",
+        "fix_phase": "P2-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000086",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_pruv: pruv verify omits committed ObjectRules policy from SMT feasibility query, marking permanently unspendable contracts as Verified",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Formal verification false-positive risk (trapped contract funds)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Developer running pruv verify on a contract whose policy flags or limits contradict its program",
+        "estimated_exposure": "False Verdict::Verified on contracts whose deposited funds are 100% permanently locked on-chain",
+        "fix_phase": "P2-Tooling-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000087",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_poseidon2b / noid_core: unframed sponge padding ambiguity, guaranteed OOB panic in tensor_prod_eq_ind_prepend, wrong variable in fold_lowest_packed, non-x86_64/aarch64 Flat basis corruption, and missing caps.avx2 check",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L6",
+          "L7"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Core cryptographic library correctness, portability, and transcript hygiene",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Direct callers of Poseidon2bSponge/Channel, tensor_prod_eq_ind_prepend, fold_lowest_packed, sumcheck::verify_with_channel, or non-x86_64/aarch64 builds",
+        "estimated_exposure": "Transcript aliasing on unframed variable-length inputs; deterministic panic/wrong evaluations/corrupt GF(2^128) arithmetic in library helpers",
+        "fix_phase": "P2-Library-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000088",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_soundness / noid_gkr: parameter ledger discrepancies (omits FeedForward break, conflicting QROM bit targets, missing V2.1 third native class)",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Formal soundness accounting drift",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Running noid_soundness certification against live V2.1 mainnet parameters",
+        "estimated_exposure": "Overstated automated soundness certificates that omit active FeedForward weakness and V2.1 Class::Native",
+        "fix_phase": "P2-Governance-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000089",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_extminer / noid_miner: 30-bit subsec_nanos() nonce start, post-reorg same-height stall, 29s unpolled PoW loop, and non-ASCII RPC slice panic",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L3"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Miner efficiency loss and post-orphan mining stall",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Multiple workers mining same height/template, or own solved block orphaned by a 1-block reorg",
+        "estimated_exposure": "Duplicate PoW work across miners, external miner stalling at orphaned height, stale hashrate waste",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000090",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "noid_chain / noid_rpc: non-canonical trailing bytes in ParanoidReceipt::from_bytes, per-page RPC fee display mismatch, and suffix-apply linkage hardening",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L4",
+          "L9"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Receipt wire malleability, RPC display accuracy, and internal API defense-in-depth",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Trailing bytes appended to receipt_hex, or multi-page/native template queried via getBlockTemplate",
+        "estimated_exposure": "Non-canonical receipt persistence, over-reported claimable_fees_micronoid in getBlockTemplate, and missing internal parent-hash check in apply_verified_recursive_suffix_block",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000091",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "noid_gui / noid_node / noid_fri / noid_ivc_core / noid_tx: photo-key spec mismatch & missing image limits/zeroize, WalletHandle unwrap panics, unnormalized OS URL launch, and dead unsound code",
+      "redacted": false,
+      "target": {
+        "org": "ignotusnemo",
+        "repo": "parano1d",
+        "url": "https://github.com/ignotusnemo/parano1d",
+        "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+        "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+      },
+      "audit": {
+        "layers": [
+          "L10",
+          "L7"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Wallet/GUI hygiene and dead-code hardening",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Local GUI / direct library misuse",
+        "estimated_exposure": "Photo-key recovery incompatibility with docs, decompression-bomb OOM on local image file, RPC panic on poisoned wallet lock, unnormalized URL argument to rundll32/xdg-open, and dead unsound noid_fri::verifier::verify",
+        "fix_phase": "P3-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },

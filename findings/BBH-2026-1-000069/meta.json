@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000069",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_recursive: missing amount != 0 constraints on ordinary inputs and change outputs in mainnet financial R1CS circuits (ops 48, 64, 65)",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Recursive ZK circuit vs native consensus soundness split (CreateLaunch / CreateListing / Purchase)",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Prover including a 0-uNOID change output or non-funding ordinary input in op 48, 64, or 65 under V2.1 Class::Native",
+    "estimated_exposure": "Valid recursive HistoryStep ZK proof accepted by O(1) proof verifiers for blocks rejected natively with LaunchError::Funding / NftMarketError::Funding",
+    "fix_phase": "P1-Circuit-Bank-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

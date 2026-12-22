@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000089",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "noid_extminer / noid_miner: 30-bit subsec_nanos() nonce start, post-reorg same-height stall, 29s unpolled PoW loop, and non-ASCII RPC slice panic",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L3"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Miner efficiency loss and post-orphan mining stall",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Multiple workers mining same height/template, or own solved block orphaned by a 1-block reorg",
+    "estimated_exposure": "Duplicate PoW work across miners, external miner stalling at orphaned height, stale hashrate waste",
+    "fix_phase": "P2-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

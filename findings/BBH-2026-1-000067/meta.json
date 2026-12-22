@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000067",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_recursive: unconstrained trade payout output ordering in sequential_trade/kernel.rs::bind_payout_actions causes IVC soundness break and consensus split",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Recursive ZK circuit vs native consensus soundness split (op 80 ExecuteTrades)",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Any miner/prover permuting >=2 physical payout outputs of an ExecuteTrades (op 80) transaction under V2.1 Class::Native",
+    "estimated_exposure": "100% valid recursive HistoryStepTerminal proof accepted by O(1) snapshot/light verifiers with mutated creation_ids and state_root, unconditionally rejected by native full nodes",
+    "fix_phase": "P0-Circuit-Bank-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

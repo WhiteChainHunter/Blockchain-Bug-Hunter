@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000082",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "noid_gui: global 4-worker slow-loris and early 10 MiB pre-allocation in parano1d-media service",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L9"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Public media/price HTTP service DoS",
+    "mainnet_reachable": true,
+    "trigger_threshold": "4 concurrent idle TCP connections to parano1d-media",
+    "estimated_exposure": "Denial of service for asset metadata, images, uploads, and price-history charts",
+    "fix_phase": "P2-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

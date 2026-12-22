@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000079",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "noid_p2p: single-peer starvation of global 64 MiB OUTBOUND_RESPONSE_BUDGET_BYTES / ForkOriginTransfers and cross-topic GossipByteWindow block suppression",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "Medium-Indirect",
+    "economic_category": "Outbound sync serving DoS, header amplification, and block gossip suppression",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1 pre-auth peer stalling 4 MempoolSync::Pull or 2 ForkOrigin requests; 5 peers on 1 IP saturating shared gossip_accept_bytes via topics.txs",
+    "estimated_exposure": "Complete outbound block/snapshot serving starvation, ~50,000x HeaderSync amplification, and suppression of canonical HeaderAnnouncement gossip",
+    "fix_phase": "P1-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -79,7 +79,7 @@ Blockchain-Bug-Hunter/
 
 | Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed / Disclosed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **3** | **56** | **10** | **19** | **10** | **15** | **2** | **30** |
+| **4** | **84** | **12** | **29** | **16** | **24** | **3** | **56** |
 
 ### Audited Protocols
 
@@ -88,6 +88,7 @@ Blockchain-Bug-Hunter/
 | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) | UTXO-DAG / PoS | `a5ef8c4b92` | 2026-12-21 | `audited` | [Audit Report](./audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md) |
 | [Neptune-Crypto/neptune-core](https://github.com/Neptune-Crypto/neptune-core) | Privacy L1 PoW / STARK / Mutator Set | `ebfeacf388` | 2026-12-22 | `audited` | [Audit Report](./audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md) |
 | [z0-Network/z0](https://github.com/z0-Network/z0) | Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality | `d3c5f2315e` | 2026-12-22 | `audited` | [Audit Report](./audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md) |
+| [ignotusnemo/parano1d](https://github.com/ignotusnemo/parano1d) | Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance | `6a483f5d95` | 2026-12-22 | `audited` | [Audit Report](./audits/ignotusnemo__parano1d/2026-12-22_6a483f5d/AUDIT_REPORT.md) |
 
 ### Verified Findings Index
 
@@ -103,6 +104,8 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-0-000036`](./findings/BBH-2026-0-000036/REPORT.md) | `S0` Critical | `z0-Network/z0` | L5, L7 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/7) |
 | [`BBH-2026-0-000037`](./findings/BBH-2026-0-000037/REPORT.md) | `S0` Critical | `z0-Network/z0` | L5 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/8) |
 | [`BBH-2026-0-000038`](./findings/BBH-2026-0-000038/REPORT.md) | `S0` Critical | `z0-Network/z0` | L2 | No | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/9) |
+| [`BBH-2026-0-000064`](./findings/BBH-2026-0-000064/REPORT.md) | `S0` Critical | `ignotusnemo/parano1d` | L1, L3 | Yes | Encrypted (`NOID-2026` · 2026-12-29) | `reported_private` | Pending |
+| [`BBH-2026-0-000065`](./findings/BBH-2026-0-000065/REPORT.md) | `S0` Critical | `ignotusnemo/parano1d` | L4 | Yes | Encrypted (`NOID-2026` · 2026-12-29) | `reported_private` | Pending |
 | [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
@@ -122,6 +125,16 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-1-000046`](./findings/BBH-2026-1-000046/REPORT.md) | `S1` High | `z0-Network/z0` | L5 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-1-000047`](./findings/BBH-2026-1-000047/REPORT.md) | `S1` High | `z0-Network/z0` | L2 | No | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-1-000048`](./findings/BBH-2026-1-000048/REPORT.md) | `S1` High | `z0-Network/z0` | L9 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
+| [`BBH-2026-1-000066`](./findings/BBH-2026-1-000066/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L6, L7 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000067`](./findings/BBH-2026-1-000067/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L7 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000068`](./findings/BBH-2026-1-000068/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L7 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000069`](./findings/BBH-2026-1-000069/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L7 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000070`](./findings/BBH-2026-1-000070/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L7 | No | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000071`](./findings/BBH-2026-1-000071/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L5 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000072`](./findings/BBH-2026-1-000072/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L5 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000073`](./findings/BBH-2026-1-000073/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L5 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000074`](./findings/BBH-2026-1-000074/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L5, L8 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-1-000075`](./findings/BBH-2026-1-000075/REPORT.md) | `S1` High | `ignotusnemo/parano1d` | L8, L3 | Yes | Public | `disclosed` | Pending |
 | [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/72) |
 | [`BBH-2026-2-000015`](./findings/BBH-2026-2-000015/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L3, L5 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-2-000049`](./findings/BBH-2026-2-000049/REPORT.md) | `S2` Medium | `z0-Network/z0` | L4 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
@@ -132,6 +145,12 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-2-000054`](./findings/BBH-2026-2-000054/REPORT.md) | `S2` Medium | `z0-Network/z0` | L10 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-2-000055`](./findings/BBH-2026-2-000055/REPORT.md) | `S2` Medium | `z0-Network/z0` | L7 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-2-000056`](./findings/BBH-2026-2-000056/REPORT.md) | `S2` Medium | `z0-Network/z0` | L9 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
+| [`BBH-2026-2-000076`](./findings/BBH-2026-2-000076/REPORT.md) | `S2` Medium | `ignotusnemo/parano1d` | L7, L10 | No | Public | `disclosed` | Pending |
+| [`BBH-2026-2-000077`](./findings/BBH-2026-2-000077/REPORT.md) | `S2` Medium | `ignotusnemo/parano1d` | L8 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-2-000078`](./findings/BBH-2026-2-000078/REPORT.md) | `S2` Medium | `ignotusnemo/parano1d` | L8 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-2-000079`](./findings/BBH-2026-2-000079/REPORT.md) | `S2` Medium | `ignotusnemo/parano1d` | L5 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-2-000080`](./findings/BBH-2026-2-000080/REPORT.md) | `S2` Medium | `ignotusnemo/parano1d` | L1, L3 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-2-000081`](./findings/BBH-2026-2-000081/REPORT.md) | `S2` Medium | `ignotusnemo/parano1d` | L9 | Yes | Public | `disclosed` | Pending |
 | [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/73) |
 | [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/74) |
 | [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | No | Public | `issue_opened` | [Link](https://github.com/lunfardo314/proxima/issues/75) |
@@ -147,7 +166,17 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-3-000060`](./findings/BBH-2026-3-000060/REPORT.md) | `S3` Low | `z0-Network/z0` | L5 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-3-000061`](./findings/BBH-2026-3-000061/REPORT.md) | `S3` Low | `z0-Network/z0` | L10 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-3-000062`](./findings/BBH-2026-3-000062/REPORT.md) | `S3` Low | `z0-Network/z0` | L1, L3, L5 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
+| [`BBH-2026-3-000082`](./findings/BBH-2026-3-000082/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L9 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000083`](./findings/BBH-2026-3-000083/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L9 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000084`](./findings/BBH-2026-3-000084/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L5 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000085`](./findings/BBH-2026-3-000085/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L2 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000086`](./findings/BBH-2026-3-000086/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L2 | No | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000087`](./findings/BBH-2026-3-000087/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L6, L7 | No | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000088`](./findings/BBH-2026-3-000088/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L7 | No | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000089`](./findings/BBH-2026-3-000089/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L3 | Yes | Public | `disclosed` | Pending |
+| [`BBH-2026-3-000090`](./findings/BBH-2026-3-000090/REPORT.md) | `S3` Low | `ignotusnemo/parano1d` | L4, L9 | Yes | Public | `disclosed` | Pending |
 | [`BBH-2026-4-000033`](./findings/BBH-2026-4-000033/REPORT.md) | `S4` Info | `Neptune-Crypto/neptune-core` | L4, L9 | No | Public | `issue_opened` | [Link](https://github.com/Neptune-Crypto/neptune-core/issues/1009) |
 | [`BBH-2026-4-000063`](./findings/BBH-2026-4-000063/REPORT.md) | `S4` Info | `z0-Network/z0` | L7 | No | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
+| [`BBH-2026-4-000091`](./findings/BBH-2026-4-000091/REPORT.md) | `S4` Info | `ignotusnemo/parano1d` | L10, L7 | No | Public | `disclosed` | Pending |
 
 <!-- END_AUTO_DASHBOARD -->

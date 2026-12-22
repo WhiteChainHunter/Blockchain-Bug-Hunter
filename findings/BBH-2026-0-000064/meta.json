@@ -1,0 +1,57 @@
+{
+  "id": "BBH-2026-0-000064",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "Encrypted S0 Critical Advisory \u2014 Consensus & Difficulty Layer (NOID-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "NOID-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "7b8fa2e3548207a0a43021d0351fefffdf7f2fdb496e1f52866d36c28d2f92f4",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T05:22:22Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "5f204bc8e209a30b5e14b4cfa86bf133e6f1b2bd15d99c0085d4244c7a4a12b1",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Consensus / Proof-of-Work Difficulty Adjustment",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P0-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

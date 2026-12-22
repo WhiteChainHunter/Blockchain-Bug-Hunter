@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000071",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_node: permanent live-sync and mining livelock via forged TerminalObjectId pinning and unbounded Busy backoff",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Single-peer permanent remote sync freeze and mining halt",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1 P2P peer advertising a genuine canonical block header/body paired with a fabricated TerminalObjectId and replying Busy",
+    "estimated_exposure": "Permanent stall of live synchronization and block production until manual restart or attacker disconnect",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

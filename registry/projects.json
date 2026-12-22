@@ -33,6 +33,17 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md"
+    },
+    {
+      "org": "ignotusnemo",
+      "repo": "parano1d",
+      "url": "https://github.com/ignotusnemo/parano1d",
+      "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance",
+      "audited_commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+      "release_tag": "v2.1.1",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/ignotusnemo__parano1d/2026-12-22_6a483f5d/AUDIT_REPORT.md"
     }
   ]
 }

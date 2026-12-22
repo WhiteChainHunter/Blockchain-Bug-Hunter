@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000073",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_p2p: global 64 MiB INBOUND_RESPONSE_BUDGET_BYTES starvation and honest-peer mass eviction via MempoolSyncCodec slow-loris",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Single-IP pre-auth global network data-plane starvation and sync collapse",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1 IP (28 PeerIds x 8 streams) sending 12-byte MempoolSync::Push headers (~90 B/s) pre-auth",
+    "estimated_exposure": "100% starvation of global 64 MiB FIFO inbound semaphore, stalling all block/terminal/snapshot sync and causing self-inflicted disconnection of honest peers",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

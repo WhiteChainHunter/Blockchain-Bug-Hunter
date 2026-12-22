@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-1-000074",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_node / noid_mempool: unbounded NewTx task spawning and zero-penalty CPU/heap/budget exhaustion via forged-proof spends of public UTXOs",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L5",
+      "L8"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Unauthenticated zero-cost remote OOM crash and verifier CPU starvation",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1 IP with 0 NOID flooding forged-proof spends of a public live UTXO at up to 160 tx/s",
+    "estimated_exposure": "~34 MiB/s unbounded heap task growth (OOM), 64 MiB inbound permit exhaustion, and saturation of shared proof Rayon pool with zero peer penalty",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000072",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "noid_node: zero-PoW remote permanent mining halt via unvalidated FinalizedDivergence setting blocks_mining = true",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Single unauthenticated inbound peer permanently halts block production on mainnet miners",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1 unauthenticated inbound peer with 0 PoW and 0 NOID replying with 1 bogus header at finalized_header_search_floor",
+    "estimated_exposure": "Permanent halt of proof_build_ready and nonce_search_ready across every publicly reachable mainnet miner",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

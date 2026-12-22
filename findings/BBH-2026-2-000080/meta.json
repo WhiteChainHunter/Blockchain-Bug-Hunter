@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-2-000080",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "noid_chain: equal-work smaller-hash tie-break enables zero-proving-cost block stealing and selfish reorg attacks",
+  "redacted": false,
+  "target": {
+    "org": "ignotusnemo",
+    "repo": "parano1d",
+    "url": "https://github.com/ignotusnemo/parano1d",
+    "commit": "6a483f5d9510a7cceec9dbc9df73793f5eda38d2",
+    "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3"
+    ],
+    "economic_tier": "Medium-Indirect",
+    "economic_category": "Incentive-compatible equal-work selfish reorg / block stealing",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Any miner with a completed nonce-free HistoryStep proof observing a peer block at height H with high block_id while MAINNET_PROOF_HASH_ACTIVATION_HEIGHT = None",
+    "estimated_exposure": "Zero-proving-cost nonce grinding to force honest nodes to reorg away from incumbent blocks and steal block rewards",
+    "fix_phase": "P1-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
