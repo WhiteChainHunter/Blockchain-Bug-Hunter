@@ -34,7 +34,7 @@
   },
   "upstream": {
     "channel": "github_issue",
-    "url": null,
+    "url": "https://github.com/z0-Network/z0/issues/10",
     "fix_pr": null,
     "fix_commit": null
   },
