@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000047",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "z0-ledger: non-deterministic local pruning vs bond_keys_from causes consensus split under bond_forfeit",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L2"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Consensus chain split on VoteEvidence forfeits (bond_forfeit activation blocker)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "VoteEvidence forfeit referencing a historical period across nodes with different pruning histories",
+    "estimated_exposure": "Permanent consensus partition between long-running and freshly synced/pruned nodes once bond_forfeit activates",
+    "fix_phase": "P1-Pre-Activation-Consensus-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

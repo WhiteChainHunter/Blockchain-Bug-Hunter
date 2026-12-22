@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000044",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "z0-node: ConflictWatch::watch_votes runs on zero-PoW rejected blocks under Mutex<Node> without floor/order/ejection checks",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L2",
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "False permanent finality halt, alarm blinding, and lock-held ML-DSA CPU DoS",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Unauthenticated zero-PoW block carrying crafted votes when finality checkpoints are active",
+    "estimated_exposure": "Permanent false finality-conflict halt, permanent blinding of real conflict detection via f.refused, and Mutex<Node> CPU freeze",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

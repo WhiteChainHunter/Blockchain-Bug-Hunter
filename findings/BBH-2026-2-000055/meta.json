@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000055",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "payment-air: P2CommitAir missing canonical < p check allows 2^32 to 3^32 non-canonical owner_binding digests per key",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "Medium-Indirect",
+    "economic_category": "AIR-vs-native specification divergence / non-canonical owner_binding multiplicity",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Prover encoding BabyBear words as y + p or y + 2p in P2CommitAir",
+    "estimated_exposure": "2^32 to 3^32 distinct consensus-valid non-canonical owner_binding digests per ML-DSA-87 key",
+    "fix_phase": "P2-Circuit-VK-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

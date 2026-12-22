@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-0-000037",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "z0-node: four unauthenticated P2P integer overflows under release overflow-checks = true poison global daemon locks",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Single-packet unauthenticated remote full-node crash via mutex poisoning",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Single unauthenticated P2P message containing a boundary u64 value (e.g. u64::MAX)",
+    "estimated_exposure": "Permanent poisoning of Mutex<Node>, peers, or book, halting/crashing every reachable z0d node on mainnet",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

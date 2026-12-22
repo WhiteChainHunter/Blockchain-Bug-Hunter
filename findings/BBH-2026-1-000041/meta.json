@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000041",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "z0-qpow / z0-mining: unbounded QPoW::CurrentDifficulty and unverified state_root enable Quantus relay hijack and QPoW lane stall",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L3"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Parent-chain relay hijack, QPoW lane halt, and QTC treasury bypass",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Single mined Quantus header carrying a forged state_root setting QPoW::CurrentDifficulty = 1",
+    "estimated_exposure": "Zero-work relay extension, immediate QPoW lane DoS (freshness_n = 25), QTC treasury bypass, and permanent eviction of real Quantus past RELAY_WINDOW = 2880",
+    "fix_phase": "P0-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

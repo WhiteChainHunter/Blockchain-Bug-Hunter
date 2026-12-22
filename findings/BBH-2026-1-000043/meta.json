@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-1-000043",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "z0-mining / z0-node: side_depth = 20 cap and PoW-only beats_tip discard stake-justified and finalized honest branches",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L2"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Finality fork-choice bypass under >50% PoW adversary or >10-minute partition",
+    "mainnet_reachable": true,
+    "trigger_threshold": ">50% PoW branch or network partition lasting >20 blocks (~10 min) once stake finality activates",
+    "estimated_exposure": "Nodes permanently reject or fail to converge onto the stake-finalized honest chain",
+    "fix_phase": "P1-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

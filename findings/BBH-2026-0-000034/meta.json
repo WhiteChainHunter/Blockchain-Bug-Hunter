@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-0-000034",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "z0-mining: non-conservative stretched-knee ASERT difficulty ratchet collapses target to easiest_target",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Difficulty adjustment collapse / near-zero-cost block reward capture",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Alternating silence (~20 min) and steady slightly-fast recovery (~78-80 s/block) on any PoW family",
+    "estimated_exposure": "Unbounded exponential difficulty drop (up to >10^15x to easiest_target = 2^255 within ~24-28 h) at normal 90 s average spacing",
+    "fix_phase": "P0-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

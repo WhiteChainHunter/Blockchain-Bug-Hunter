@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-22T03:12:11Z",
+  "generated_at": "2026-12-22T04:00:02Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 2,
-    "total_findings": 26,
+    "total_projects": 3,
+    "total_findings": 56,
     "by_severity": {
-      "0": 5,
-      "1": 9,
-      "2": 2,
-      "3": 9,
-      "4": 1
+      "0": 10,
+      "1": 19,
+      "2": 10,
+      "3": 15,
+      "4": 2
     },
     "by_layer": {
-      "L1": 11,
-      "L2": 2,
-      "L3": 3,
-      "L4": 12,
-      "L5": 8,
+      "L1": 14,
+      "L2": 10,
+      "L3": 6,
+      "L4": 14,
+      "L5": 15,
       "L6": 1,
-      "L7": 0,
+      "L7": 7,
       "L8": 0,
-      "L9": 2,
-      "L10": 0
+      "L9": 4,
+      "L10": 5
     },
-    "fixed_or_disclosed": 0,
+    "fixed_or_disclosed": 30,
     "embargoed_private": 5
   },
   "projects": [
@@ -48,6 +48,17 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md"
+    },
+    {
+      "org": "z0-Network",
+      "repo": "z0",
+      "url": "https://github.com/z0-Network/z0",
+      "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality",
+      "audited_commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+      "release_tag": "v1.1.3+",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md"
     }
   ],
   "findings": [
@@ -1221,6 +1232,1273 @@
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/Neptune-Crypto/neptune-core/issues/1009",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000034",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "z0-mining: non-conservative stretched-knee ASERT difficulty ratchet collapses target to easiest_target",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L3"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Difficulty adjustment collapse / near-zero-cost block reward capture",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Alternating silence (~20 min) and steady slightly-fast recovery (~78-80 s/block) on any PoW family",
+        "estimated_exposure": "Unbounded exponential difficulty drop (up to >10^15x to easiest_target = 2^255 within ~24-28 h) at normal 90 s average spacing",
+        "fix_phase": "P0-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000035",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "stark-backend: insufficient reserve_rows (+2 instead of +D_EF) permanently breaks zero-knowledge on mainnet proofs",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Permanent retroactive zero-knowledge privacy failure across all mainnet payment and stake proofs",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Passive chain observation of any mainnet payment or stake proof (pa2-d2-pqzk, pa2-d2g-pqzk, pa2-d2n-pqzk, sa2-pqzk)",
+        "estimated_exposure": "6 exact noiseless BabyBear linear equations (~185.4 bits) leaked per stacked trace column and per Keccak bit column on >95% of proofs (>=2 equations on >99.89%)",
+        "fix_phase": "P0-Consensus-Suite-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000036",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "stark-backend / payment-air: unbounded Proof::decode_with_links ignores VK ProofLimits, enabling pre-verification OOM abort",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L5",
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Unauthenticated remote full-node process abort (OOM crash)",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Single unauthenticated P2P payment/stake message or public RPC submitpayment carrying a <200-byte malformed proof",
+        "estimated_exposure": "Uncatchable >100 GiB heap OOM process abort of every reachable mainnet z0d node across all proof suites",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000037",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "z0-node: four unauthenticated P2P integer overflows under release overflow-checks = true poison global daemon locks",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Single-packet unauthenticated remote full-node crash via mutex poisoning",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Single unauthenticated P2P message containing a boundary u64 value (e.g. u64::MAX)",
+        "estimated_exposure": "Permanent poisoning of Mutex<Node>, peers, or book, halting/crashing every reachable z0d node on mainnet",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000038",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "z0-ledger: unverified denomination in Ledger::evidence_key corrupts W_elig and quorum accounting under bond_forfeit",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Consensus slashing / weight & reward-pool corruption (bond_forfeit activation blocker)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "VoteEvidence transaction referencing an on-branch session key registration once bond_forfeit activates",
+        "estimated_exposure": "Permanent W_elig = 0 finality brick, staking reward-pool drain, or 2/3 finality quorum hijack",
+        "fix_phase": "P0-Pre-Activation-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000039",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "payment-air: GcmCtrAir missing valid gating on BYTE_BUS multiplicity allows forging ciphertext bytes 0..16 and GCM tag bytes",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "In-circuit verifiable encryption soundness bypass / recipient fund trapping",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Malicious prover constructing a valid STARK proof for any payment output or bond exit",
+        "estimated_exposure": "Forged ciphertext bytes 0..16 (with cryptographically valid AES-GCM tag) and 14/16 forged GCM tag bytes (note v3) / 6/16 (note v2) on every output",
+        "fix_phase": "P1-Circuit-VK-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000040",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "payment-air: KeyExpAir missing real gating on KW_BUS multiplicity breaks AES-256 key word 0 binding for output 0 and bond exits",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "In-circuit AES-256 key binding bypass on output 0 and all bond exits",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Malicious prover constructing a valid STARK proof for any payment (output 0) or bond exit",
+        "estimated_exposure": "Arbitrary replacement of AES-256 key[0..4] for output 0 of every payment shape (1..=8) and every bond exit",
+        "fix_phase": "P1-Circuit-VK-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000041",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-qpow / z0-mining: unbounded QPoW::CurrentDifficulty and unverified state_root enable Quantus relay hijack and QPoW lane stall",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L3"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Parent-chain relay hijack, QPoW lane halt, and QTC treasury bypass",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Single mined Quantus header carrying a forged state_root setting QPoW::CurrentDifficulty = 1",
+        "estimated_exposure": "Zero-work relay extension, immediate QPoW lane DoS (freshness_n = 25), QTC treasury bypass, and permanent eviction of real Quantus past RELAY_WINDOW = 2880",
+        "fix_phase": "P0-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000042",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-wallet: receive_with and find_spends skip body_root verification of payment_statements, permitting zero-PoW fake deposit injection",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L10"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Light-wallet fake confirmed deposit injection and deposit suppression",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Malicious or MITM public RPC node serving crafted getblocks responses",
+        "estimated_exposure": "Zero-PoW arbitrary fake confirmed deposits (critical for watch-only exchange/merchant wallets) and silent hiding of real deposits",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000043",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-mining / z0-node: side_depth = 20 cap and PoW-only beats_tip discard stake-justified and finalized honest branches",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L2"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Finality fork-choice bypass under >50% PoW adversary or >10-minute partition",
+        "mainnet_reachable": true,
+        "trigger_threshold": ">50% PoW branch or network partition lasting >20 blocks (~10 min) once stake finality activates",
+        "estimated_exposure": "Nodes permanently reject or fail to converge onto the stake-finalized honest chain",
+        "fix_phase": "P1-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000044",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-node: ConflictWatch::watch_votes runs on zero-PoW rejected blocks under Mutex<Node> without floor/order/ejection checks",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2",
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "False permanent finality halt, alarm blinding, and lock-held ML-DSA CPU DoS",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Unauthenticated zero-PoW block carrying crafted votes when finality checkpoints are active",
+        "estimated_exposure": "Permanent false finality-conflict halt, permanent blinding of real conflict detection via f.refused, and Mutex<Node> CPU freeze",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000045",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "stark-backend / z0-node: pre-validation log_height shift overflow, assumed_valid overflow, and missing Drop guard leak zombie peers without banning",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L5",
+          "L7"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Unbanned unauthenticated P2P peer/FD/thread exhaustion and sync_lead wedge",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Unauthenticated P2P Msg::NewPayment (suite 3 pa2-d2g-pqzk) or Msg::Blocks (height = 1 << 59)",
+        "estimated_exposure": "Repeated unbanned thread panics permanently leaking Peer entries, FDs, writer threads, and wedging sync_lead",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000046",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-node: single-IP exhaustion of global SERVE_QUEUE_BYTES deadlocks block serving and compact-block relay",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Single-IP network-wide block sync & compact-block relay DoS",
+        "mainnet_reachable": true,
+        "trigger_threshold": "3 stalled TCP connections from a single IP requesting blocks",
+        "estimated_exposure": "Global deadlock of GetBlocks, GetBlock, and GetBlockTxs serving for all honest peers",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000047",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-ledger: non-deterministic local pruning vs bond_keys_from causes consensus split under bond_forfeit",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Consensus chain split on VoteEvidence forfeits (bond_forfeit activation blocker)",
+        "mainnet_reachable": false,
+        "trigger_threshold": "VoteEvidence forfeit referencing a historical period across nodes with different pruning histories",
+        "estimated_exposure": "Permanent consensus partition between long-running and freshly synced/pruned nodes once bond_forfeit activates",
+        "fix_phase": "P1-Pre-Activation-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000048",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "z0-explorer: GET /blocks?from=0 triggers 0u64 - 1u64 underflow panic on main HTTP thread",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L9"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Single-request unauthenticated remote crash of public block explorer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Single unauthenticated HTTP GET /blocks?from=0 or /api/page/blocks?from=0",
+        "estimated_exposure": "Immediate termination of the z0-explorer server process",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000049",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-node: relay_batches and submit_parent_headers read genesis chain.anchoring() instead of tip_registry()",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Governance DisableEntry bricks mining templates across all 3 PoW families; AddChain fails to relay",
+        "mainnet_reachable": true,
+        "trigger_threshold": "First on-chain governance DisableEntry or AddChain activation",
+        "estimated_exposure": "Mining block template generation failure across SHA256d, Scrypt, and QPoW on DisableEntry",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000050",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-stake / z0-ledger: session-key front-running neutralizes honest stakers' voting weight with 1000:1 leverage",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Staking finality voting weight suppression via mempool front-running",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Smallest-denomination bond observing and front-running a large bond's pending session-key registration",
+        "estimated_exposure": "1000:1 capital-leverage neutralization of honest voting stake during registration windows",
+        "fix_phase": "P1-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000051",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-stake: under-constrained leave_epoch and off-by-one leave_epoch_in_range inflate W_elig for an extra epoch",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Staking eligibility weight distortion",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Unbond request specifying boundary leave_epoch",
+        "estimated_exposure": "Unbonding bonds remain counted in W_elig and eligible_bonds for one extra epoch",
+        "fix_phase": "P1-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000052",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-wallet: premature prune_final in VoteDuty::step bypasses slashing-protection rollback detection",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L10"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Validator self-slashing risk on state rollback/restore",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Validator restart or chain-state rollback during VoteDuty::step",
+        "estimated_exposure": "Validator may double-vote or surround-vote and incur slashing",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000053",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-wallet: missing or 'dev-native' verifier field silently transmits plaintext staking witness over RPC",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L10"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Staking secret exfiltration to untrusted/misconfigured RPC node",
+        "mainnet_reachable": true,
+        "trigger_threshold": "RPC node omitting 'verifier' or returning 'dev-native' in getstakinginfo",
+        "estimated_exposure": "Silent transmission of raw plaintext staking witness containing private bond secrets over RPC",
+        "fix_phase": "P0-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000054",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-wallet: unchecked RPC arithmetic and pre-PoW unbounded follow_fork header buffering allow public-node crash/OOM",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L10"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Remote crash / OOM DoS of light wallets by malicious public RPC node",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Malicious public RPC response returned to light wallet",
+        "estimated_exposure": "Deterministic client panic (under release overflow-checks) or memory exhaustion in light wallets",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000055",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "payment-air: P2CommitAir missing canonical < p check allows 2^32 to 3^32 non-canonical owner_binding digests per key",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "AIR-vs-native specification divergence / non-canonical owner_binding multiplicity",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Prover encoding BabyBear words as y + p or y + 2p in P2CommitAir",
+        "estimated_exposure": "2^32 to 3^32 distinct consensus-valid non-canonical owner_binding digests per ML-DSA-87 key",
+        "fix_phase": "P2-Circuit-VK-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000056",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "z0-node: public RPC gettxstatus full-chain lock-held scan, unbounded CACHE, and 256 KiB connection thread stack risk",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L9"
+        ],
+        "economic_tier": "Medium-Indirect",
+        "economic_category": "Public RPC node lock contention, RAM exhaustion, and thread stack exhaustion",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Unauthenticated requests to --public-rpc (gettxstatus / submitpayment)",
+        "estimated_exposure": "Node stalls under Mutex<Node>, unbounded RAM growth, leaked connection counters on unwind, and stack-overflow abort risk",
+        "fix_phase": "P1-Hotfix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000057",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "z0-ledger: inverted !p.bond_forfeit guard skips session-key ejection on kind 4 slashing",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Slashing logic inversion when bond_forfeit activates",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Kind 4 slashing transaction when bond_forfeit is enabled",
+        "estimated_exposure": "Slashed validator's session key is not ejected when bond_forfeit is true",
+        "fix_phase": "P2-Pre-Activation-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000058",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "z0-ledger / z0-stake: claim == 0 rejection blocks session-key registrations once staking emission decays/ends",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Long-horizon finality liveness defect once emission reaches zero",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Epoch with zero staking reward budget or small bond with integer-truncated 0 claim",
+        "estimated_exposure": "Stakers cannot register session keys for future finality periods once claim rounds to 0",
+        "fix_phase": "P2-Consensus-Upgrade"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000059",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "z0-ledger: same-block Cancel not applied to earlier before validating subsequent governance updates",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L4"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Governance intra-block validation inconsistency",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Block containing a governance Cancel followed by another RegistryUpdate",
+        "estimated_exposure": "Spurious acceptance or rejection of intra-block governance updates following Cancel",
+        "fix_phase": "P2-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000060",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "z0-node: infinite zero-payload continuation records bypass transport message cap and pin reader threads",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "P2P transport slow-loris reader thread pinning",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Connected peer streaming continuation frames with flag = 0 and len = 17 (0 payload bytes)",
+        "estimated_exposure": "Indefinite pinning of peer reader loop bypassing max payload length enforcement",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000061",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "z0-wallet: HttpNode default ureq redirect policy permits HTTPS downgrade and SSRF",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L10"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "RPC HTTP redirect downgrade / SSRF",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Malicious/MITM RPC endpoint returning HTTP 30x redirect",
+        "estimated_exposure": "HTTPS-to-HTTP downgrade or redirection of RPC traffic (including bearer tokens on local RPC) to unintended hosts",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000062",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "z0-mining / z0-node: check_seal finality guard, MAX_DETACHED interior eviction, VotePool::batches prefix sizing, and U320 edge-case panics",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L3",
+          "L5"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "Correctness & defensive arithmetic hardening across mining/votes",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Post-finalization check_seal call, full detached header pool, boundary-sized vote batch, or U320 edge inputs",
+        "estimated_exposure": "Local panics, detached subtree orphaning, or oversized vote batch serialization",
+        "fix_phase": "P2-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000063",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "payment-air: ungated padding-row bus writes in RejNttDsaAir, SampleNttAir, and PublicBytesAir targeting reserved id 0",
+      "redacted": false,
+      "target": {
+        "org": "z0-Network",
+        "repo": "z0",
+        "url": "https://github.com/z0-Network/z0",
+        "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+        "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "None-Hardening",
+        "economic_category": "AIR defense-in-depth bus hygiene",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Padding rows in RejNttDsaAir, SampleNttAir, or unused tail/padding rows in PublicBytesAir",
+        "estimated_exposure": "Non-exploitable today because poly = 0 and ObjId = 0 are reserved and unconsumed, but fragile against future AIR additions",
+        "fix_phase": "P3-Hardening"
+      },
+      "lifecycle": {
+        "status": "disclosed",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-22",
+        "reported_at": "2026-12-22",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-22"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },

@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000058",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "z0-ledger / z0-stake: claim == 0 rejection blocks session-key registrations once staking emission decays/ends",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L2"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Long-horizon finality liveness defect once emission reaches zero",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Epoch with zero staking reward budget or small bond with integer-truncated 0 claim",
+    "estimated_exposure": "Stakers cannot register session keys for future finality periods once claim rounds to 0",
+    "fix_phase": "P2-Consensus-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

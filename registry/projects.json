@@ -22,6 +22,17 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md"
+    },
+    {
+      "org": "z0-Network",
+      "repo": "z0",
+      "url": "https://github.com/z0-Network/z0",
+      "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality",
+      "audited_commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+      "release_tag": "v1.1.3+",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md"
     }
   ]
 }

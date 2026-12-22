@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000061",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "z0-wallet: HttpNode default ureq redirect policy permits HTTPS downgrade and SSRF",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L10"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "RPC HTTP redirect downgrade / SSRF",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Malicious/MITM RPC endpoint returning HTTP 30x redirect",
+    "estimated_exposure": "HTTPS-to-HTTP downgrade or redirection of RPC traffic (including bearer tokens on local RPC) to unintended hosts",
+    "fix_phase": "P2-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

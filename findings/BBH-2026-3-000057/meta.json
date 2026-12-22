@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000057",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "z0-ledger: inverted !p.bond_forfeit guard skips session-key ejection on kind 4 slashing",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L2"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Slashing logic inversion when bond_forfeit activates",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Kind 4 slashing transaction when bond_forfeit is enabled",
+    "estimated_exposure": "Slashed validator's session key is not ejected when bond_forfeit is true",
+    "fix_phase": "P2-Pre-Activation-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

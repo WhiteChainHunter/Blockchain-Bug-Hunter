@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-0-000035",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "stark-backend: insufficient reserve_rows (+2 instead of +D_EF) permanently breaks zero-knowledge on mainnet proofs",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Permanent retroactive zero-knowledge privacy failure across all mainnet payment and stake proofs",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Passive chain observation of any mainnet payment or stake proof (pa2-d2-pqzk, pa2-d2g-pqzk, pa2-d2n-pqzk, sa2-pqzk)",
+    "estimated_exposure": "6 exact noiseless BabyBear linear equations (~185.4 bits) leaked per stacked trace column and per Keccak bit column on >95% of proofs (>=2 equations on >99.89%)",
+    "fix_phase": "P0-Consensus-Suite-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

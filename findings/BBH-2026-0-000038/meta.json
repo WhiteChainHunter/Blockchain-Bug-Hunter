@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-0-000038",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "z0-ledger: unverified denomination in Ledger::evidence_key corrupts W_elig and quorum accounting under bond_forfeit",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L2"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Consensus slashing / weight & reward-pool corruption (bond_forfeit activation blocker)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "VoteEvidence transaction referencing an on-branch session key registration once bond_forfeit activates",
+    "estimated_exposure": "Permanent W_elig = 0 finality brick, staking reward-pool drain, or 2/3 finality quorum hijack",
+    "fix_phase": "P0-Pre-Activation-Consensus-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

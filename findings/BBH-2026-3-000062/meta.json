@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-3-000062",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "z0-mining / z0-node: check_seal finality guard, MAX_DETACHED interior eviction, VotePool::batches prefix sizing, and U320 edge-case panics",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3",
+      "L5"
+    ],
+    "economic_tier": "None-Hardening",
+    "economic_category": "Correctness & defensive arithmetic hardening across mining/votes",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Post-finalization check_seal call, full detached header pool, boundary-sized vote batch, or U320 edge inputs",
+    "estimated_exposure": "Local panics, detached subtree orphaning, or oversized vote batch serialization",
+    "fix_phase": "P2-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

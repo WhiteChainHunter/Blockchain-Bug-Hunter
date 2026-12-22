@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000040",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "payment-air: KeyExpAir missing real gating on KW_BUS multiplicity breaks AES-256 key word 0 binding for output 0 and bond exits",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "In-circuit AES-256 key binding bypass on output 0 and all bond exits",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Malicious prover constructing a valid STARK proof for any payment (output 0) or bond exit",
+    "estimated_exposure": "Arbitrary replacement of AES-256 key[0..4] for output 0 of every payment shape (1..=8) and every bond exit",
+    "fix_phase": "P1-Circuit-VK-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

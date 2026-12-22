@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000039",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "payment-air: GcmCtrAir missing valid gating on BYTE_BUS multiplicity allows forging ciphertext bytes 0..16 and GCM tag bytes",
+  "redacted": false,
+  "target": {
+    "org": "z0-Network",
+    "repo": "z0",
+    "url": "https://github.com/z0-Network/z0",
+    "commit": "d3c5f2315ea9fce2138f55a9b8e92aa5362236ba",
+    "chain_type": "Privacy L1 Multi-PoW (SHA256d/Scrypt/QPoW) / STARK-WHIR / Staking Finality"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "In-circuit verifiable encryption soundness bypass / recipient fund trapping",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Malicious prover constructing a valid STARK proof for any payment output or bond exit",
+    "estimated_exposure": "Forged ciphertext bytes 0..16 (with cryptographically valid AES-GCM tag) and 14/16 forged GCM tag bytes (note v3) / 6/16 (note v2) on every output",
+    "fix_phase": "P1-Circuit-VK-Upgrade"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
