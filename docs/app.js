@@ -82,6 +82,7 @@
     "CrimsonLuckyLabs/Canary-Coin": { ticker: "CANARY", name: "Canary", icon: "./icons/canary.png" },
     "powmachina/powmachina": { ticker: "POWM", name: "PowMachina", icon: "./icons/powm.png" },
     "armaxcore/armaxcoin": { ticker: "ARMX", name: "ArmaxCore", icon: "./icons/armx.png" },
+    "Quantus-Network/chain": { ticker: "QTC", name: "Quantus", icon: "./icons/qtc.png" },
   };
 
   function getProjectMeta(org, repo) {

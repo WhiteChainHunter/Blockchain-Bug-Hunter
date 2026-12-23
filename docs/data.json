@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T13:30:33Z",
+  "generated_at": "2026-12-23T17:04:58Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 40,
-    "total_findings": 851,
+    "total_projects": 41,
+    "total_findings": 872,
     "by_severity": {
       "0": 94,
-      "1": 220,
-      "2": 292,
-      "3": 207,
+      "1": 226,
+      "2": 302,
+      "3": 212,
       "4": 38
     },
     "by_layer": {
@@ -25,10 +25,10 @@
     },
     "fixed": 33,
     "acknowledged": 33,
-    "pvr_submitted": 513,
+    "pvr_submitted": 534,
     "false_positive": 1,
     "fixed_or_disclosed": 157,
-    "embargoed_private": 670
+    "embargoed_private": 691
   },
   "projects": [
     {
@@ -635,6 +635,21 @@
       "repo_updated_at": "2026-12-13",
       "repo_pushed_at": "2026-12-13T19:42:31Z",
       "repo_default_commit_at": "2026-12-13",
+      "repo_archived": false
+    },
+    {
+      "org": "Quantus-Network",
+      "repo": "chain",
+      "url": "https://github.com/Quantus-Network/chain",
+      "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)",
+      "audited_commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+      "release_tag": "main",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/Quantus-Network__chain/2026-12-24_2415b81d/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-21",
+      "repo_pushed_at": "2026-12-21T14:13:17Z",
+      "repo_default_commit_at": "2026-12-17",
       "repo_archived": false
     }
   ],
@@ -44823,6 +44838,1140 @@
         "url": "https://github.com/armaxcore/armaxcoin/issues/3",
         "fix_pr": null,
         "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000915",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e782e060b97b1274a5fd3b44d05864dd408667fe204bf48754c7f60aa0d6bffd",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000916",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "d0823f543ea4a4cc08ea207937a9aa8b4b11cb3f99a06970db006334ca8ae1a7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000917",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "5dc18617eb21e11d005d0c102b5bd88aefd668d7d77480b9ee3125ccb3b776aa",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000918",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "f64ab624b241f08f6c9cc9a3bf80700664320979e911d14dc086800d72783dcb",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000919",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "df700c45039529a5e22dd911f5ac92ac958e804ea109f4bce500b824bfecfcc4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000920",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "6f35c8bdd043a57c23e18c3f2ae04da136d5dec461ae99029da846ac1eed6fcc",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000921",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "dd30ddd80897a316de779e082f114fbf514f049fd99212cdc53d8a6660496651",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000922",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "59f447e13e09835f68ecbecdd478c11ddd2545b84098cfd7e5d6d379c7ad5e81",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000923",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "50941bc10cabe4a0b90575f87db66f103aaaddc7154272e45fda6e453b835b3d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000924",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "c7d6eb9ff7ab1ea6f4b08c44564e6a56b75ec8a8c4c7838041a472c885d81e6f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000925",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "7f2a54da6426b625c031b026eca15f8cf9cf09bcf72db339821d158b8a7fc8a9",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000926",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "45b9d62bc661145b774fe80595510204c67411075e3fbb22fa6986b38da866c0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000927",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "9e5d07a1e2911c51e2425c272e01078233d1ecb65cbc584e7fe2b1f86b560f8e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000928",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e2e67e219305ca80eb06582642cfca434eb32e7861de55e9c1890f59913adcc6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000929",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "f510201451d7dd2d126cf37b05e71de0f583e5adee26b579f16a1e2a86bb4fd4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000930",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "9e5e19f5e20d845ee639e340e7d971b1f587814675e3c894b72bdba920e3ea94",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000931",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e5c71aecfdb69d35f098749d0c4df196c268f94e9bbaeb1389aad3ce5f97a176",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000932",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "4126ca09d169f21088730b7358670b31394b850bf62c7eda9fe996719c5c5092",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000933",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "09572d8e4a8508d998566b715b0bf2cba5e570f134001dbb68ea877f5bcc2e7c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000934",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "fc8ea0e4153b61d82b6f2abc7eb796c725ae6a1322933443f729c724683b5135",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000935",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QTC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QTC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c28b0ee1490436b36c48fa760b845a76561575275ee70f106431a023b17cf911",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T17:04:58Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "c76347903c557742da17343c460b0a5b04d60c4a4010705383b92336c505058f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "Quantus-Network",
+        "repo": "chain",
+        "url": "https://github.com/Quantus-Network/chain",
+        "commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+        "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     }

@@ -42,9 +42,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **40** | **851** | **94** | **220** | **292** | **207** | **38** | **33** | **33** | **670** |
+| **41** | **872** | **94** | **226** | **302** | **212** | **38** | **33** | **33** | **691** |
 
-> Browse, search, and filter all **851 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
+> Browse, search, and filter all **872 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
 ### Audited Protocols
 
@@ -90,6 +90,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [CrimsonLuckyLabs/Canary-Coin](https://github.com/CrimsonLuckyLabs/Canary-Coin) | `b42f5666` | **18** (`S0:4 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/CrimsonLuckyLabs__Canary-Coin/2026-12-23_b42f5666/AUDIT_REPORT.md) |
 | [powmachina/powmachina](https://github.com/powmachina/powmachina) | `0e37311c` | **25** (`S0:2 S1:7`) | Sealed (`2027-01-07`) | [Report](./audits/powmachina__powmachina/2026-12-23_0e37311c/AUDIT_REPORT.md) |
 | [armaxcore/armaxcoin](https://github.com/armaxcore/armaxcoin) | `926fc8cc` | **13** (`S0:1 S1:3`) | Sealed (`2027-01-07`) | [Report](./audits/armaxcore__armaxcoin/2026-12-23_926fc8cc/AUDIT_REPORT.md) |
+| [Quantus-Network/chain](https://github.com/Quantus-Network/chain) | `2415b81d` | **21** (`S1:6`) | Sealed (`2027-01-24`) | [Report](./audits/Quantus-Network__chain/2026-12-24_2415b81d/AUDIT_REPORT.md) |
 
 ### Full Findings Index
 

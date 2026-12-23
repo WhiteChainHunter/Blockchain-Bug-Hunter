@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "projects": [
     {
       "org": "lunfardo314",
@@ -605,6 +605,21 @@
       "repo_updated_at": "2026-12-13",
       "repo_pushed_at": "2026-12-13T19:42:31Z",
       "repo_default_commit_at": "2026-12-13",
+      "repo_archived": false
+    },
+    {
+      "org": "Quantus-Network",
+      "repo": "chain",
+      "url": "https://github.com/Quantus-Network/chain",
+      "chain_type": "Post-Quantum Substrate PoW L1 (Poseidon2 QPoW / ML-DSA-87 & ML-KEM-768 / Plonky2 Wormhole ZK, Rust)",
+      "audited_commit": "2415b81dff11033dbdaeef1a37e7a572cb58282c",
+      "release_tag": "main",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/Quantus-Network__chain/2026-12-24_2415b81d/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-21",
+      "repo_pushed_at": "2026-12-21T14:13:17Z",
+      "repo_default_commit_at": "2026-12-17",
       "repo_archived": false
     }
   ]
