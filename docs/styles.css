@@ -1522,47 +1522,80 @@ a.fix-link:hover { color: #14532d; text-decoration-color: var(--emerald); }
   box-shadow: 2px 2px 0 var(--ink);
 }
 
-/* Sponsors Leaderboard */
-.sponsors-section {
+/* Donors Wall */
+.donors-section {
   margin-bottom: 36px;
 }
-.sponsors-table .col-rank { width: 72px; white-space: nowrap; }
-.sponsors-table .col-sponsor { min-width: 200px; font-weight: 700; }
-.sponsors-table .col-amount { width: 180px; white-space: nowrap; font-family: var(--mono); font-weight: 700; }
-.sponsors-table .col-chain { width: 150px; white-space: nowrap; }
-.sponsors-table .col-date { width: 130px; white-space: nowrap; font-family: var(--mono); color: var(--muted); }
-.sponsors-table .col-proof { width: 130px; white-space: nowrap; text-align: right !important; font-family: var(--mono); font-size: 0.78rem; }
-.rank-pill {
+.donors-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px;
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-md);
+}
+.donor-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  background: var(--bg);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+a.donor-chip:hover {
+  background: #fefce8;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.donor-ico {
+  width: 22px;
+  height: 22px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 34px;
-  padding: 2px 6px;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  font-weight: 800;
-  border: 1px solid var(--ink);
-  background: var(--surface-2);
-  color: var(--ink);
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 1px solid rgba(17, 17, 17, 0.15);
+  background: var(--surface);
 }
-.rank-pill.rank-1 {
+.donor-ico img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.donor-ico-fallback {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 800;
   background: var(--ink);
   color: var(--yellow);
 }
-.rank-pill.rank-2 {
-  background: var(--yellow);
-  color: var(--ink);
+.donor-name {
+  letter-spacing: 0.01em;
 }
-.rank-pill.rank-3 {
-  background: #eceae2;
-  color: var(--ink);
+.donor-date {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding-left: 4px;
 }
-.sponsor-empty {
+.donor-empty {
+  width: 100%;
   text-align: center;
-  padding: 28px 16px !important;
+  padding: 14px 8px;
   font-family: var(--mono);
   font-size: 0.8rem;
-  color: var(--muted) !important;
+  color: var(--muted);
 }
 
 .footer {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:25:21Z",
+  "generated_at": "2026-12-23T13:30:33Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 40,
@@ -44827,16 +44827,12 @@
       "related_kill_chains": []
     }
   ],
-  "sponsors": [
+  "donors": [
     {
       "name": "TRAI OFFICIAL TEAM",
       "url": "https://github.com/Tenrai-Technologies-Official/tenrai",
-      "amount": "3,000 TRAI",
-      "asset": "trai",
       "icon": "./icons/trai.png",
-      "chain": "Tenrai",
-      "date": "2026-12-23",
-      "tx_url": "https://explorer.tenrai-technologies.org/#/tx/0676b320d660186bc47187757a804478f4c05eddec0040adbc5e9fd418166e7edd61aa0cf537113e3698a38f22cb5bae"
+      "date": "2026-12-23"
     }
   ]
 }

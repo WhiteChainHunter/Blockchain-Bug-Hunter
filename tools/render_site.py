@@ -168,11 +168,27 @@ def sanitize_finding_for_site(finding: dict) -> dict:
 def main() -> None:
     projects_data = json.loads((REGISTRY_DIR / "projects.json").read_text(encoding="utf-8"))
     findings_data = json.loads((REGISTRY_DIR / "findings.json").read_text(encoding="utf-8"))
-    sponsors_path = REGISTRY_DIR / "sponsors.json"
-    sponsors_data = json.loads(sponsors_path.read_text(encoding="utf-8")) if sponsors_path.exists() else {}
+    donors_path = REGISTRY_DIR / "donors.json"
+    legacy_sponsors_path = REGISTRY_DIR / "sponsors.json"
+    if donors_path.exists():
+        donors_data = json.loads(donors_path.read_text(encoding="utf-8"))
+        raw_donors = donors_data.get("donors", [])
+    elif legacy_sponsors_path.exists():
+        donors_data = json.loads(legacy_sponsors_path.read_text(encoding="utf-8"))
+        raw_donors = donors_data.get("donors", donors_data.get("sponsors", []))
+    else:
+        raw_donors = []
     projects = projects_data.get("projects", [])
     findings = findings_data.get("findings", [])
-    sponsors = sponsors_data.get("sponsors", [])
+    donors = [
+        {
+            k: d[k]
+            for k in ("name", "url", "icon", "date")
+            if d.get(k)
+        }
+        for d in raw_donors
+        if d.get("name")
+    ]
 
     # 1. Update README.md
     readme = README_PATH.read_text(encoding="utf-8")
@@ -185,13 +201,12 @@ def main() -> None:
 
     # 2. Generate docs/data.json for GitHub Pages interactive dashboard
     DOCS_DIR.mkdir(exist_ok=True)
-    layer_counts = {f"L{i}": 0 for i in range(1, 11)}
+    layer_counts = {f"L{i}": 0 for i in range(1, 9)}
     sev_counts = {str(i): 0 for i in range(5)}
     for f in findings:
         sev_counts[str(f["severity"])] += 1
         for layer in f["audit"]["layers"]:
-            if layer in layer_counts:
-                layer_counts[layer] += 1
+            layer_counts[layer] = layer_counts.get(layer, 0) + 1
 
     site_findings = [sanitize_finding_for_site(f) for f in findings]
 
@@ -225,10 +240,10 @@ def main() -> None:
         },
         "projects": projects,
         "findings": site_findings,
-        "sponsors": sponsors,
+        "donors": donors,
     }
     (DOCS_DIR / "data.json").write_text(json.dumps(site_payload, indent=2) + "\n", encoding="utf-8")
-    print(f"Rendered README.md and docs/data.json ({len(projects)} projects, {len(findings)} findings, {len(sponsors)} sponsors).")
+    print(f"Rendered README.md and docs/data.json ({len(projects)} projects, {len(findings)} findings, {len(donors)} donors).")
 
 
 if __name__ == "__main__":

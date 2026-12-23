@@ -1371,63 +1371,32 @@
     });
   }
 
-  function renderSponsors(data) {
-    const tbody = document.getElementById("sponsors-tbody");
-    const countEl = document.getElementById("sponsors-count");
-    if (!tbody) return;
-    const sponsors = (data && data.sponsors) || [];
-    if (countEl) countEl.textContent = `${sponsors.length}`;
+  function renderDonors(data) {
+    const list = document.getElementById("donors-list");
+    const countEl = document.getElementById("donors-count");
+    if (!list) return;
+    const donors = (data && (data.donors || data.sponsors)) || [];
+    if (countEl) countEl.textContent = `${donors.length}`;
 
-    if (sponsors.length === 0) {
-      tbody.innerHTML = `
-        <tr>
-          <td colspan="6" class="sponsor-empty">No sponsors yet.</td>
-        </tr>
-      `;
+    if (donors.length === 0) {
+      list.innerHTML = `<div class="donor-empty">No donors listed yet.</div>`;
       return;
     }
 
-    const hasUsd = sponsors.some((s) => s.amount_usd != null);
-    const sorted = hasUsd
-      ? sponsors.slice().sort((a, b) => {
-          const diff = (Number(b.amount_usd) || 0) - (Number(a.amount_usd) || 0);
-          if (diff !== 0) return diff;
-          return String(b.date || "").localeCompare(String(a.date || ""));
-        })
-      : sponsors.slice();
-
-    tbody.innerHTML = sorted
-      .map((s, idx) => {
-        const rank = idx + 1;
-        const rankCls = rank <= 3 ? `rank-${rank}` : "";
-        const nameCell = s.url
-          ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`
-          : esc(s.name);
-        const assetKey = String(s.asset || "").toLowerCase();
-        const ico = s.icon
-          ? `<img src="${esc(s.icon)}" alt="${esc(s.asset || s.chain || "")}" loading="lazy" decoding="async" />`
-          : coinIcon(assetKey);
-        const amountDisplay = s.amount
-          ? esc(s.amount)
-          : s.amount_usd != null
-            ? `$${Number(s.amount_usd).toLocaleString("en-US")}`
-            : "—";
-        const amountCell = ico
-          ? `<span class="token-pill">${ico}<span>${amountDisplay}</span></span>`
-          : amountDisplay;
-        const proofCell = s.tx_url
-          ? `<a href="${esc(s.tx_url)}" target="_blank" rel="noopener">Tx ↗</a>`
-          : `<span class="hint">—</span>`;
-        return `
-          <tr>
-            <td class="col-rank"><span class="rank-pill ${rankCls}">#${String(rank).padStart(2, "0")}</span></td>
-            <td class="col-sponsor">${nameCell}</td>
-            <td class="col-amount">${amountCell}</td>
-            <td class="col-chain"><span class="pill pill-neutral">${esc(s.chain || "On-Chain")}</span></td>
-            <td class="col-date">${esc(s.date || "—")}</td>
-            <td class="cell-right">${proofCell}</td>
-          </tr>
+    list.innerHTML = donors
+      .map((d) => {
+        const ico = d.icon
+          ? `<span class="donor-ico"><img src="${esc(d.icon)}" alt="${esc(d.name)}" loading="lazy" decoding="async" /></span>`
+          : `<span class="donor-ico donor-ico-fallback" aria-hidden="true">${esc(String(d.name || "?").slice(0, 2).toUpperCase())}</span>`;
+        const dateEl = d.date ? `<span class="donor-date">${esc(d.date)}</span>` : "";
+        const inner = `
+          ${ico}
+          <span class="donor-name">${esc(d.name)}</span>
+          ${dateEl}
         `;
+        return d.url
+          ? `<a class="donor-chip" href="${esc(d.url)}" target="_blank" rel="noopener">${inner}</a>`
+          : `<div class="donor-chip">${inner}</div>`;
       })
       .join("");
   }
@@ -1435,7 +1404,7 @@
   async function init() {
     wireControls();
     wireDonation();
-    renderSponsors(null);
+    renderDonors(null);
     try {
       const resp = await fetch("./data.json", { cache: "no-store" });
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -1449,7 +1418,7 @@
       renderProjects(state.data);
       renderQuickFilterBars(state.data);
       renderFindings();
-      renderSponsors(state.data);
+      renderDonors(state.data);
       if (hadUrlFilter && !window.location.hash) {
         const sec = document.getElementById("findings");
         if (sec) sec.scrollIntoView({ behavior: "smooth" });

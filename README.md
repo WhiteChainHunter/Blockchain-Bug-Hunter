@@ -1,6 +1,6 @@
 # Blockchain-Bug-Hunter
 
-> Independent, purely defensive **10-Layer Mathematical Soundness & Consensus Security Research** for open-source blockchain protocols.
+> Independent, purely defensive **8-Layer Mathematical Soundness & Consensus Security Research** for open-source blockchain protocols.
 
 [![Live Observatory](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-0ea5e9?style=for-the-badge)](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)
 [![Disclosure Policy](https://img.shields.io/badge/Policy-Responsible_Disclosure-10b981?style=for-the-badge)](./DISCLOSURE_POLICY.md)
@@ -8,15 +8,28 @@
 
 ## Mission & Defensive Boundary
 
-- **Strictly Defensive**: Purely defensive white-box soundness audits (`L1`–`L10`) against pinned commits; zero exploit scripts, arbitrage bots, or weaponized payloads.
+- **Strictly Defensive**: Purely defensive white-box soundness audits (`L1`–`L8`) against pinned commits; zero exploit scripts, arbitrage bots, or weaponized payloads.
 - **Public Information Only**: Every committed file contains strictly public technical data—no credentials, personal contact details, or unpatched mainnet 0-day details.
-- **Offline Verification Gate**: Formal `BBH-YYYY-S-NNNNNN` IDs (e.g., `BBH-2026-0-000001`, `0` = Critical → `4` = Info) are minted only after human review, first-hand source verification, and offline reproduction or mathematical proof.
+- **Offline Verification Gate**: Formal `BBH-YYYY-S-NNNNNN` IDs (e.g., `BBH-2026-0-000001`, `0` = Critical → `4` = Info) are minted only after first-hand source verification and offline unit-test reproduction or formal mathematical proof.
+
+## 8-Layer Audit Scope
+
+| Layer | Scope | Activation |
+| :---: | :--- | :---: |
+| **`L1`** | **Ledger, State Transition & Value Conservation** — transaction validity, supply/emission conservation, auth/script execution, and VM/host parity | Always |
+| **`L2`** | **Commitments, Canonical Encoding & Snapshot Binding** — header/body/state commitments, canonical serialization, AuxPoW, and snapshot/checkpoint integrity | Always |
+| **`L3`** | **DAA Difficulty Drift, Timestamps & Fork Choice** — difficulty adjustment stability, timestamp/time-warp resistance, chainwork accounting, and fork-choice/finality rules | Always |
+| **`L4`** | **PoW Work-to-Hash Formal Soundness (Lean 4)** — machine-checked verification that PoW computation strictly corresponds to final hash work with no hashrate amplification | PoW chains |
+| **`L5`** | **Node Runtime: Storage, P2P, Mempool, Mining & RPC** — persistence/reorg atomicity, crash/concurrency safety, P2P anti-DoS, mempool, mining/Stratum, and RPC/explorer surfaces | Always |
+| **`L6`** | **Full-Pipeline Computation Precision, Randomness & Entropy** — key/nonce/PRNG entropy, sampling uniformity, truncation/precision fidelity, and deterministic computation | Always |
+| **`L7`** | **Post-Quantum Cryptography (PQC) Quantum-Soundness** — verifying advertised PQC schemes are genuinely quantum-resistant without classical leakage, silent downgrade, or broken migration paths | PQC chains |
+| **`L8`** | **ZK / STARK Circuits & Proof Systems** — constraint systems (AIR/lookup/bus), circuit compiler fidelity, recursion, PCS/FRI, Fiat-Shamir, and nullifier soundness | ZK chains |
 
 ## Severity & Disclosure Policy
 
 | Code | Label | Risk Profile | Mainnet Disclosure Route |
 | :---: | :--- | :--- | :--- |
-| **`S0`** | **Critical** | Direct fund theft, infinite mint / inflation, low-cost double-spend or fork dominance, full-network halt | **Private Disclosure + AES-256-GCM Sealed Advisory** (**15-day default**, extended case-by-case) |
+| **`S0`** | **Critical** | Coin inflation / infinite mint, direct coin theft, PoW hashrate amplification, low-cost double-spend or fork dominance, full-network halt | **Private Disclosure + AES-256-GCM Sealed Advisory** (**15-day default**, extended case-by-case) |
 | **`S1`** | **High** | Hashrate/lottery arbitrage, conditional double-spend, snapshot hijack, high-impact consensus anomaly | **Private Disclosure + AES-256-GCM Sealed Advisory** (**15-day default**, extended case-by-case) |
 | **`S2`** | **Medium** | Thresholded DoS, state-machine boundary defects, non-mainnet / kill-chain components | **Public Report + Upstream Issue** *(sealed if bundled in a private disclosure)* |
 | **`S3`** | **Low** | Minor resource exhaustion, encoding edge cases, minor engineering weaknesses | **Public Report + Upstream Issue** |
@@ -28,7 +41,7 @@
 ## Repository Layout
 
 - `docs/` — Interactive [GitHub Pages Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/) (full search, severity/status filters, fix commits)
-- `audits/` — Per-protocol 10-layer audit reports (`<org>__<repo>/<date>_<sha>/AUDIT_REPORT.md`)
+- `audits/` — Per-protocol 8-layer audit reports (`<org>__<repo>/<date>_<sha>/AUDIT_REPORT.md`)
 - `findings/` — Individual verified finding dossiers (`BBH-YYYY-S-NNNNNN/REPORT.md` + `meta.json` / `REPORT.enc.json`)
 - `registry/` — Machine-readable single source of truth (`projects.json`, `findings.json`, `counter.json`)
 - `tools/` & `templates/` — ID allocation, `AES-256-GCM` sealing/unlocking, hygiene validation, and site rendering
