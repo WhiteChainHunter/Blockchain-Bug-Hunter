@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-2-000338",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "mining (CandidateGenerator): Crash & candidate wipe via unauthenticated /mining/solution, block-packing stall on invalid feeTx, and StorageRentClaimBuilder feeDust miscalculation",
+  "redacted": false,
+  "target": {
+    "org": "ergoplatform",
+    "repo": "ergo",
+    "url": "https://github.com/ergoplatform/ergo",
+    "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+    "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+  },
+  "audit": {
+    "layers": [
+      "L5",
+      "L9"
+    ],
+    "economic_tier": "Medium-Availability",
+    "economic_category": "Mining Candidate Disruption & Block-Packing Stall",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P2-Node-Hardening"
+  },
+  "lifecycle": {
+    "status": "issue_opened",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 3032,
+    "url": "https://github.com/ergoplatform/ergo/issues/3032",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

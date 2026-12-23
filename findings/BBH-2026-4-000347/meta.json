@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-4-000347",
+  "severity": 4,
+  "severity_label": "Info",
+  "title": "ergo-wallet (Storage Rent): 32-bit signed Int overflow in ErgoInterpreter.checkExpiredBox positive-wrap discount (3,436-4,096 byte boxes) & StorageRentClaimBuilder feeDust VLQ under-estimation",
+  "redacted": false,
+  "target": {
+    "org": "ergoplatform",
+    "repo": "ergo",
+    "url": "https://github.com/ergoplatform/ergo",
+    "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+    "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "Info-Protocol",
+    "economic_category": "Storage Rent Arithmetic Edge Case",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P4-Future-Fork"
+  },
+  "lifecycle": {
+    "status": "issue_opened",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 3033,
+    "url": "https://github.com/ergoplatform/ergo/issues/3033",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

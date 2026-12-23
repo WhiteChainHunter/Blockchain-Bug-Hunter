@@ -1,4 +1,5 @@
 {
   "format": "BBH-{year}-{severity}-{seq:06d}",
-  "next_id": 315
+  "next_id": 348,
+  "updated_at": "2026-12-23"
 }

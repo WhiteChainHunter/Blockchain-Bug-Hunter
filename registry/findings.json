@@ -12303,6 +12303,1683 @@
         "fix_commit": null
       },
       "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000315",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus / PoW Verification & Block Version Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "75d3fd64208365b9290328f87642db11dec402f12ee6030118d5ac9cc22abb93",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L3",
+          "L4"
+        ],
+        "economic_tier": "Critical-Consensus",
+        "economic_category": "Consensus / PoW Verification & Block Version Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000316",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus / System Parameters Validation Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "861acf738dd46f15eab5afa18560fedeb2f4ef733db1ab522f869fbb6f0b98de",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L5",
+          "L6"
+        ],
+        "economic_tier": "Critical-Consensus",
+        "economic_category": "Consensus / System Parameters Validation Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000317",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus / Witness Commitment & Block Validity Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "7139dbf07ca22deaacabef187442f8ce0562eaed190a24a5709f0ef13a0e7ca7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L2",
+          "L4"
+        ],
+        "economic_tier": "Critical-Consensus",
+        "economic_category": "Consensus / Witness Commitment & Block Validity Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000318",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus / Soft-Fork Activation Governance Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "0399e2df351d124677f935b9cbcf74fe4f4ab069d81edb702dfe4ab4faafc384",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L5",
+          "L6"
+        ],
+        "economic_tier": "Critical-Consensus",
+        "economic_category": "Consensus / Soft-Fork Activation Governance Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000319",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 Consensus / Light-Client & Superblock Proof Verification Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "b0751b323b3d4db2155b538abb11ee13a6dece6f6bd9a5bfe5fd27d3e97c307e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L2",
+          "L3",
+          "L7"
+        ],
+        "economic_tier": "Critical-Consensus",
+        "economic_category": "Consensus / Light-Client & Superblock Proof Verification Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000320",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 P2P Serialization / Snapshot Deserialization Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "09c26da9ca2074a15df3fa996f7da2648c01ef3799f9a021c0e77cad2a368d64",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L4",
+          "L7",
+          "L8"
+        ],
+        "economic_tier": "Critical-Availability",
+        "economic_category": "P2P Serialization / Snapshot Deserialization Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000321",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "Encrypted S0 Critical Advisory \u2014 P2P Framing / Inbound Buffer Resource Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "fc56ae0e51d468df703643ee446c7c8613f24bf3dd61920f9da21b2625cb25f7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L4",
+          "L7"
+        ],
+        "economic_tier": "Critical-Availability",
+        "economic_category": "P2P Framing / Inbound Buffer Resource Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P0-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000322",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 Consensus / Parameter Voting & Governance Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "e8876258d64d1bb4a731c05a7dc4361ed7bb019e5bcc4f5ed932a570a5796d0f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L6"
+        ],
+        "economic_tier": "High-Consensus",
+        "economic_category": "Consensus / Parameter Voting & Governance Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000323",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 Consensus / Monetary & Re-Emission Enforcement Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "b9dc7b2dcdc511f0f2e75e10acf80b84318b97147c9fefb54e4897e8aa7eb50e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L5"
+        ],
+        "economic_tier": "High-Economic",
+        "economic_category": "Consensus / Monetary & Re-Emission Enforcement Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000324",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 Consensus / Extension Deserialization & Size Accounting Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "019978f71ce3eb01c6e83e09c39df55db5d67654375a9e9b976a2f07ac2053cb",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L4"
+        ],
+        "economic_tier": "High-Consensus",
+        "economic_category": "Consensus / Extension Deserialization & Size Accounting Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Consensus-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000325",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 Consensus / Fork-Choice & Difficulty Retargeting Index Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "e3728a33568db43a9b53005495f726ad4278678c4c7e39c3ade7237324d5b37e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L3",
+          "L8"
+        ],
+        "economic_tier": "High-Consensus",
+        "economic_category": "Consensus / Fork-Choice & Difficulty Retargeting Index Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000326",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 State Bootstrap / Authenticated Data Structure Integrity Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "6dd0aa3297d48aa4722ac7bfa9d8af11889bb6b0a9391a1d1f7ae33adbde53fe",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L2",
+          "L7",
+          "L8"
+        ],
+        "economic_tier": "High-Integrity",
+        "economic_category": "State Bootstrap / Authenticated Data Structure Integrity Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Bootstrap-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000327",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 State Bootstrap / Epoch Context Reconstruction Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "b45896bffac523ab388ad14db77eb27123e28200c69c3f699e42a69ff33808e2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L8"
+        ],
+        "economic_tier": "High-Consensus",
+        "economic_category": "State Bootstrap / Epoch Context Reconstruction Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Bootstrap-Fix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000328",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 HTTP API / Unauthenticated Resource Bounds Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "90c0c555678fbd067b032e9ea163a81a90dda680dd6b44d13bb6414eb27410f0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7",
+          "L9"
+        ],
+        "economic_tier": "High-Availability",
+        "economic_category": "HTTP API / Unauthenticated Resource Bounds Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000329",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 P2P / Sync & Modifier Delivery Tracking Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "1088e209c9466347e98a0a1bdc0d4a5f602c998a2bf4ab919f13bf533ee59e83",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Availability",
+        "economic_category": "P2P / Sync & Modifier Delivery Tracking Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000330",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 P2P / Peer Reputation & Ban Enforcement Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "bb98eda895f8b1e1d1ed1b4108b94ff2b4ce2b53ecfeda6fa9fc02fcb8336193",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "High-Availability",
+        "economic_category": "P2P / Peer Reputation & Ban Enforcement Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000331",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "Encrypted S1 High Advisory \u2014 P2P / Peer Database Management & Handshake Layer (ERG-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ERG-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-23T06:59:38Z",
+        "unlock_after": "2027-01-23",
+        "plaintext_sha256": "646c97093b87511ac74c85fd5711ef31dfca076427e57e239bc443d6f0be6971",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7",
+          "L8"
+        ],
+        "economic_tier": "High-Availability",
+        "economic_category": "P2P / Peer Database Management & Handshake Layer",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+        "fix_phase": "P1-Node-Hotfix"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_email_disclosure",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "ghsa_id": null,
+        "url": "https://ergoblockchain.org",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000332",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "avldb/state: VersionedLDBAVLStorage.rollback silently discards LDBVersionedStore.rollbackTo failures via unit-widening & Array[Byte] identity check (DigestState.rollbackTo calls store.clean before require fails)",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L8"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "Conditional Rollback Error Suppression",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000333",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "http/api (ScriptApiRoute): Unauthenticated wallet public key disclosure (myPubKey_0..99) via /script/p2sAddress & /script/p2shAddress and caller-supplied costLimit in /script/executeWithContext",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L9",
+          "L10"
+        ],
+        "economic_tier": "Medium-Privacy",
+        "economic_category": "Unauthenticated Wallet Public Key Enumeration & RPC CPU DoS",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000334",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "nodeView/state (UtxoState): UtxoState.applyModifier commits state to disk before verifying ADProofsRoot while keepVersions == 0, causing node crash and invalid-block persistence on restart",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L8"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "Non-Atomic State Persistence During Initial Sync",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000335",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "nodeView/state (DigestState): DigestState.validateTransactions silently discards ADProofs, stateRoot, and double-spend validation below checkpointHeight",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L8"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "Digest-Mode Pre-Checkpoint Verification Bypass",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000336",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "nodeView/mempool: Mempool protocol logic defects (RBF Set.map weight collapse, stale double-spends retained, self-invalidating RBF, exponential updateFamily DFS, stats wipe on invalid tx)",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L5",
+          "L7"
+        ],
+        "economic_tier": "Medium-Availability",
+        "economic_category": "Mempool RBF, DAG DoS & Double-Spend Hygiene",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000337",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "local (MempoolAuditor): Permanent MempoolAuditor deadlock on any CleanupWorker Future failure",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7",
+          "L8"
+        ],
+        "economic_tier": "Medium-Availability",
+        "economic_category": "Actor State-Machine Deadlock",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000338",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "mining (CandidateGenerator): Crash & candidate wipe via unauthenticated /mining/solution, block-packing stall on invalid feeTx, and StorageRentClaimBuilder feeDust miscalculation",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L5",
+          "L9"
+        ],
+        "economic_tier": "Medium-Availability",
+        "economic_category": "Mining Candidate Disruption & Block-Packing Stall",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000339",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "nodeView/wallet: Broken minConfirmations filter (missing state.fullHeight), non-atomic mining reward resolution lost on reorg, and premature WalletRegistry.cache mutation",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L8",
+          "L10"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "Wallet Confirmation Filter & Reorg Tracking Defects",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000340",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "nodeView/history: reportModifierIsInvalid drops validityRow in header-only branch, leaves stale heightIdsKey, omits Extension, and HistoryStorage.remove swallows errors",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L1",
+          "L8"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "History Invalidation Index Inconsistency",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000341",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "http/api (Auth/CORS): corsAllowedOrigin ignored (* + Allow-Credentials: true), non-constant-time API key hash comparison, weak default mainnet apiKeyHash on 0.0.0.0:9053",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L9"
+        ],
+        "economic_tier": "Medium-Auth",
+        "economic_category": "HTTP API CORS & Authentication Hardening",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000342",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "network / state: Cross-thread data races on actor-owned mutable state (DeliveryTracker, ErgoSyncTracker, NetworkController.connections, UtxoSetSnapshotProcessor)",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7",
+          "L8",
+          "L9"
+        ],
+        "economic_tier": "Medium-Stability",
+        "economic_category": "Cross-Thread Mutable State Data Races",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000343",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "network (ModifiersReq): Response amplification in modifiersReq via duplicate IDs and unbounded availableManifests / nipopowProviders maps",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L7"
+        ],
+        "economic_tier": "Medium-Availability",
+        "economic_category": "P2P Bandwidth Amplification & Unbounded Peer Maps",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3032 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P2-Node-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3032,
+        "url": "https://github.com/ergoplatform/ergo/issues/3032",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000344",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "nodeView/state (SnapshotsDb): SnapshotsDb.pruneSnapshots deletes subtrees shared with non-latest retained snapshots",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L8"
+        ],
+        "economic_tier": "Low-Availability",
+        "economic_category": "Snapshot Subtree Pruning Defect",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P3-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3033,
+        "url": "https://github.com/ergoplatform/ergo/issues/3033",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000345",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "ergo-core / avldb: Parameters.MaxBlockSizeMax omitted from Parameters.maxValues & infinite recursion in ByteArrayUtils.BYTE_ARRAY_COMPARATOR.compare",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L4",
+          "L6"
+        ],
+        "economic_tier": "Low-Hardening",
+        "economic_category": "Parameter Bound Omission & Utility Recursion Bug",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P3-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3033,
+        "url": "https://github.com/ergoplatform/ergo/issues/3033",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000346",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "ergo-wallet / avldb: Wallet keystore hardening & storage resource defects (cipherParams, FD/iterator leaks, 0644 permissions, key zeroing, addScan Short wrap, processSnapshot unlock)",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L8",
+          "L10"
+        ],
+        "economic_tier": "Low-Hardening",
+        "economic_category": "Keystore Defense-in-Depth & Resource Cleanup",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P3-Hardening"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3033,
+        "url": "https://github.com/ergoplatform/ergo/issues/3033",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000347",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "ergo-wallet (Storage Rent): 32-bit signed Int overflow in ErgoInterpreter.checkExpiredBox positive-wrap discount (3,436-4,096 byte boxes) & StorageRentClaimBuilder feeDust VLQ under-estimation",
+      "redacted": false,
+      "target": {
+        "org": "ergoplatform",
+        "repo": "ergo",
+        "url": "https://github.com/ergoplatform/ergo",
+        "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+        "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+      },
+      "audit": {
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "Info-Protocol",
+        "economic_category": "Storage Rent Arithmetic Edge Case",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "estimated_exposure": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+        "fix_phase": "P4-Future-Fork"
+      },
+      "lifecycle": {
+        "status": "issue_opened",
+        "disclosure_mode": "public_issue",
+        "found_at": "2026-12-22",
+        "confirmed_at": "2026-12-22",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": "2026-12-23"
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "issue_number": 3033,
+        "url": "https://github.com/ergoplatform/ergo/issues/3033",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
     }
   ]
 }

@@ -212,6 +212,21 @@
       "repo_pushed_at": "2026-12-23T06:13:48Z",
       "repo_default_commit_at": "2026-12-17",
       "repo_archived": false
+    },
+    {
+      "org": "ergoplatform",
+      "repo": "ergo",
+      "url": "https://github.com/ergoplatform/ergo",
+      "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)",
+      "audited_commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+      "release_tag": "v6.0.8",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/ergoplatform__ergo/2026-12-22_c1a69f65/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-17",
+      "repo_pushed_at": "2026-12-17T17:12:07Z",
+      "repo_default_commit_at": "2026-10-13",
+      "repo_archived": false
     }
   ]
 }

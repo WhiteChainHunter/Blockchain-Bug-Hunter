@@ -79,7 +79,7 @@ Blockchain-Bug-Hunter/
 
 | Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed (Official) | Acknowledged | Fixed / Disclosed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **14** | **251** | **42** | **80** | **68** | **53** | **8** | **14** | **33** | **158** |
+| **15** | **284** | **49** | **90** | **80** | **56** | **9** | **14** | **33** | **158** |
 
 ### Audited Protocols
 
@@ -99,6 +99,7 @@ Blockchain-Bug-Hunter/
 | [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust) | `18ef9a0f79` | 2026-12-22 | 2026-12-22 | `audited` | [Audit Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |
 | [Tenrai-Technologies-Official/tenrai](https://github.com/Tenrai-Technologies-Official/tenrai) | TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust) | `0c01efbb51` | 2026-12-22 | 2026-12-23 | `audited` | [Audit Report](./audits/Tenrai-Technologies-Official__tenrai/2026-12-23_0c01efbb/AUDIT_REPORT.md) |
 | [theQRL/go-qrl](https://github.com/theQRL/go-qrl) | Post-Quantum EVM L1 (QRL 2.0 / Zond) / ML-DSA-87 / XMSS | `7fc5375036` | 2026-12-23 | 2026-12-22 | `audited` | [Audit Report](./audits/theQRL__go-qrl/2026-12-22_7fc53750/AUDIT_REPORT.md) |
+| [ergoplatform/ergo](https://github.com/ergoplatform/ergo) | UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala) | `c1a69f65df` | 2026-12-17 | 2026-12-22 | `audited` | [Audit Report](./audits/ergoplatform__ergo/2026-12-22_c1a69f65/AUDIT_REPORT.md) |
 
 ### Verified Findings Index
 
@@ -146,6 +147,13 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-0-000303`](./findings/BBH-2026-0-000303/REPORT.md) | `S0` Critical | `Tenrai-Technologies-Official/tenrai` | L2, L6, L7 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-0-000304`](./findings/BBH-2026-0-000304/REPORT.md) | `S0` Critical | `Tenrai-Technologies-Official/tenrai` | L1, L4, L5 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-0-000305`](./findings/BBH-2026-0-000305/REPORT.md) | `S0` Critical | `Tenrai-Technologies-Official/tenrai` | L7, L8 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
+| [`BBH-2026-0-000315`](./findings/BBH-2026-0-000315/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L1, L3, L4 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-0-000316`](./findings/BBH-2026-0-000316/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L1, L5, L6 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-0-000317`](./findings/BBH-2026-0-000317/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L1, L2, L4 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-0-000318`](./findings/BBH-2026-0-000318/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L1, L5, L6 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-0-000319`](./findings/BBH-2026-0-000319/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L1, L2, L3, L7 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-0-000320`](./findings/BBH-2026-0-000320/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L4, L7, L8 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-0-000321`](./findings/BBH-2026-0-000321/REPORT.md) | `S0` Critical | `ergoplatform/ergo` | L4, L7 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
 | [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/20a6f3a0b5117925641883e3be1ad6d07c19b000) |
 | [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | Yes | Public | `wontfix` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd) |
@@ -226,6 +234,16 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-1-000306`](./findings/BBH-2026-1-000306/REPORT.md) | `S1` High | `Tenrai-Technologies-Official/tenrai` | L7, L8 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-1-000307`](./findings/BBH-2026-1-000307/REPORT.md) | `S1` High | `Tenrai-Technologies-Official/tenrai` | L6, L7, L8 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-1-000308`](./findings/BBH-2026-1-000308/REPORT.md) | `S1` High | `Tenrai-Technologies-Official/tenrai` | L1, L4 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
+| [`BBH-2026-1-000322`](./findings/BBH-2026-1-000322/REPORT.md) | `S1` High | `ergoplatform/ergo` | L1, L6 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000323`](./findings/BBH-2026-1-000323/REPORT.md) | `S1` High | `ergoplatform/ergo` | L1, L5 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000324`](./findings/BBH-2026-1-000324/REPORT.md) | `S1` High | `ergoplatform/ergo` | L1, L4 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000325`](./findings/BBH-2026-1-000325/REPORT.md) | `S1` High | `ergoplatform/ergo` | L1, L3, L8 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000326`](./findings/BBH-2026-1-000326/REPORT.md) | `S1` High | `ergoplatform/ergo` | L2, L7, L8 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000327`](./findings/BBH-2026-1-000327/REPORT.md) | `S1` High | `ergoplatform/ergo` | L1, L8 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000328`](./findings/BBH-2026-1-000328/REPORT.md) | `S1` High | `ergoplatform/ergo` | L7, L9 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000329`](./findings/BBH-2026-1-000329/REPORT.md) | `S1` High | `ergoplatform/ergo` | L7 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000330`](./findings/BBH-2026-1-000330/REPORT.md) | `S1` High | `ergoplatform/ergo` | L7 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
+| [`BBH-2026-1-000331`](./findings/BBH-2026-1-000331/REPORT.md) | `S1` High | `ergoplatform/ergo` | L7, L8 | Yes | Encrypted (`ERG-2026` · 2027-01-23) | `reported_private` | [Link](https://ergoblockchain.org) |
 | [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/72) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/ed1524aa5d081e96e656d490d24c453e96ec20a5) |
 | [`BBH-2026-2-000015`](./findings/BBH-2026-2-000015/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L3, L5 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/9e3b72fa3693a87a5b9f15a67feab150cd6d6db6) |
 | [`BBH-2026-2-000049`](./findings/BBH-2026-2-000049/REPORT.md) | `S2` Medium | `z0-Network/z0` | L4 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
@@ -294,6 +312,18 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-2-000310`](./findings/BBH-2026-2-000310/REPORT.md) | `S2` Medium | `Tenrai-Technologies-Official/tenrai` | L1, L3 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-2-000311`](./findings/BBH-2026-2-000311/REPORT.md) | `S2` Medium | `Tenrai-Technologies-Official/tenrai` | L5, L8 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-2-000312`](./findings/BBH-2026-2-000312/REPORT.md) | `S2` Medium | `Tenrai-Technologies-Official/tenrai` | L8, L9 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
+| [`BBH-2026-2-000332`](./findings/BBH-2026-2-000332/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L1, L8 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000333`](./findings/BBH-2026-2-000333/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L9, L10 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000334`](./findings/BBH-2026-2-000334/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L1, L8 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000335`](./findings/BBH-2026-2-000335/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L1, L8 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000336`](./findings/BBH-2026-2-000336/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L5, L7 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000337`](./findings/BBH-2026-2-000337/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L7, L8 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000338`](./findings/BBH-2026-2-000338/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L5, L9 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000339`](./findings/BBH-2026-2-000339/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L8, L10 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000340`](./findings/BBH-2026-2-000340/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L1, L8 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000341`](./findings/BBH-2026-2-000341/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L9 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000342`](./findings/BBH-2026-2-000342/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L7, L8, L9 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
+| [`BBH-2026-2-000343`](./findings/BBH-2026-2-000343/REPORT.md) | `S2` Medium | `ergoplatform/ergo` | L7 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3032) |
 | [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/73) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/ed1524aa5d081e96e656d490d24c453e96ec20a5) |
 | [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/74) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/ed1524aa5d081e96e656d490d24c453e96ec20a5) |
 | [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/75) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd) |
@@ -347,6 +377,9 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-3-000301`](./findings/BBH-2026-3-000301/REPORT.md) | `S3` Low | `pearl-research-labs/pearl` | L1, L9 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
 | [`BBH-2026-3-000313`](./findings/BBH-2026-3-000313/REPORT.md) | `S3` Low | `Tenrai-Technologies-Official/tenrai` | L6, L10 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
 | [`BBH-2026-3-000314`](./findings/BBH-2026-3-000314/REPORT.md) | `S3` Low | `Tenrai-Technologies-Official/tenrai` | L6, L10 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |
+| [`BBH-2026-3-000344`](./findings/BBH-2026-3-000344/REPORT.md) | `S3` Low | `ergoplatform/ergo` | L8 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3033) |
+| [`BBH-2026-3-000345`](./findings/BBH-2026-3-000345/REPORT.md) | `S3` Low | `ergoplatform/ergo` | L4, L6 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3033) |
+| [`BBH-2026-3-000346`](./findings/BBH-2026-3-000346/REPORT.md) | `S3` Low | `ergoplatform/ergo` | L8, L10 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3033) |
 | [`BBH-2026-4-000033`](./findings/BBH-2026-4-000033/REPORT.md) | `S4` Info | `Neptune-Crypto/neptune-core` | L4, L9 | No | Public | `issue_opened` | [Link](https://github.com/Neptune-Crypto/neptune-core/issues/1009) |
 | [`BBH-2026-4-000063`](./findings/BBH-2026-4-000063/REPORT.md) | `S4` Info | `z0-Network/z0` | L7 | No | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-4-000091`](./findings/BBH-2026-4-000091/REPORT.md) | `S4` Info | `ignotusnemo/parano1d` | L10, L7 | No | Public | `disclosed` | [Link](https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh) |
@@ -355,5 +388,6 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-4-000178`](./findings/BBH-2026-4-000178/REPORT.md) | `S4` Info | `warthog-network/core` | L1, L4 | No | Public | `disclosed` | [Link](https://github.com/warthog-network/core/issues/81) |
 | [`BBH-2026-4-000186`](./findings/BBH-2026-4-000186/REPORT.md) | `S4` Info | `scruple-money/scruple` | L1, L5 | No | Public | `disclosed` | [Link](https://github.com/scruple-money/scruple/issues/59) |
 | [`BBH-2026-4-000302`](./findings/BBH-2026-4-000302/REPORT.md) | `S4` Info | `pearl-research-labs/pearl` | L2, L6, L9, L10 | No | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
+| [`BBH-2026-4-000347`](./findings/BBH-2026-4-000347/REPORT.md) | `S4` Info | `ergoplatform/ergo` | L5 | Yes | Public | `issue_opened` | [Link](https://github.com/ergoplatform/ergo/issues/3033) |
 
 <!-- END_AUTO_DASHBOARD -->

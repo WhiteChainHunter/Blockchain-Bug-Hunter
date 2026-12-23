@@ -1,0 +1,58 @@
+{
+  "id": "BBH-2026-1-000325",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "Encrypted S1 High Advisory \u2014 Consensus / Fork-Choice & Difficulty Retargeting Index Layer (ERG-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "ERG-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-23T06:59:38Z",
+    "unlock_after": "2027-01-23",
+    "plaintext_sha256": "e3728a33568db43a9b53005495f726ad4278678c4c7e39c3ade7237324d5b37e",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "ergoplatform",
+    "repo": "ergo",
+    "url": "https://github.com/ergoplatform/ergo",
+    "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+    "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3",
+      "L8"
+    ],
+    "economic_tier": "High-Consensus",
+    "economic_category": "Consensus / Fork-Choice & Difficulty Retargeting Index Layer",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+    "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
+    "fix_phase": "P1-Node-Hotfix"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_email_disclosure",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "security_email",
+    "ghsa_id": null,
+    "url": "https://ergoblockchain.org",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

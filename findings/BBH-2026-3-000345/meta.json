@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-3-000345",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "ergo-core / avldb: Parameters.MaxBlockSizeMax omitted from Parameters.maxValues & infinite recursion in ByteArrayUtils.BYTE_ARRAY_COMPARATOR.compare",
+  "redacted": false,
+  "target": {
+    "org": "ergoplatform",
+    "repo": "ergo",
+    "url": "https://github.com/ergoplatform/ergo",
+    "commit": "c1a69f65df2228ce26b7d1c2360b472ef79fc55c",
+    "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
+  },
+  "audit": {
+    "layers": [
+      "L4",
+      "L6"
+    ],
+    "economic_tier": "Low-Hardening",
+    "economic_category": "Parameter Bound Omission & Utility Recursion Bug",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly reported via upstream GitHub issue #3033 \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P3-Hardening"
+  },
+  "lifecycle": {
+    "status": "issue_opened",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 3033,
+    "url": "https://github.com/ergoplatform/ergo/issues/3033",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
