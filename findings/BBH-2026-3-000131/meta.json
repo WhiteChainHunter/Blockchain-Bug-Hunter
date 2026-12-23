@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000131",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "xelis_common: VM host-function return-type mismatches in ScheduledExecution::new_at_* and Contract::listen_event",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L6"
+    ],
+    "economic_tier": "Low-VM",
+    "economic_category": "Runtime VM type mismatch on error return paths",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Duplicate scheduled execution registration or non-callable chunk_id in Contract::listen_event",
+    "estimated_exposure": "Returns Boolean(false) where Optional<ScheduledExecution> expects Null, and Null where Bool expects Boolean(false)",
+    "fix_phase": "P2-VM-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/157",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

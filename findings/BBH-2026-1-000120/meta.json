@@ -1,0 +1,56 @@
+{
+  "id": "BBH-2026-1-000120",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "Encrypted S1 High Advisory \u2014 Nested Snapshot & Cache Consistency Layer (XEL-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "XEL-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "d663dee4fcb0c2acfb058eb099013ee6616fb899a6e14af3dfd10b538a6a2377",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T08:11:16Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "13bfae408e127a10ace6614f436f8622b4fe7cfec1aaae65d4aa6164a62d3546",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L8"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Storage / Nested Snapshot Premature Commit & Cache Desynchronization",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P1-Storage-Hotfix"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-8j87-f6w2-jc3g",
+    "url": "https://github.com/xelis-project/xelis-blockchain/security/advisories/GHSA-8j87-f6w2-jc3g",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000169",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "warthog-core: inverted tmax > tnew comparison in TimestampValidator::append permanently disables the anti-time-drop consensus rule",
+  "redacted": false,
+  "target": {
+    "org": "warthog-network",
+    "repo": "core",
+    "url": "https://github.com/warthog-network/core",
+    "commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+    "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
+  },
+  "audit": {
+    "layers": [
+      "L1"
+    ],
+    "economic_tier": "Medium-Protocol",
+    "economic_category": "Disabled anti-time-drop timestamp consensus guard",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Any block with timestamp dropping arbitrarily backward while staying above median(last 50) and > latestRetargetTime",
+    "estimated_exposure": "Anti-time-drop consensus rule (`TOLERANCEMINUTES * 60`) is permanently dead code (`tmax` stays 0)",
+    "fix_phase": "P2-Consensus-Scheduled"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/warthog-network/core/issues/79",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

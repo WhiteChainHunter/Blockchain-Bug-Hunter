@@ -1,0 +1,57 @@
+{
+  "id": "BBH-2026-0-000221",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "Encrypted S0 Critical Advisory \u2014 MoveVM Privileged Root Signer Delegation Layer (INIT-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "INIT-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "da0e4368e73d5e6754efa3c260fd662442da880930ebe426f90fae46814f384e",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T09:29:18Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "9e2c902d52005623de3ffe46091e39fa03451617aef55eb64a2d748f44a04e76",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "initia-labs",
+    "repo": "initia",
+    "url": "https://github.com/initia-labs/initia",
+    "commit": "4fbd602e218b4e902d2c62bedd5d7b1263db47d6",
+    "chain_type": "Cosmos SDK + MoveVM Hybrid L1 (ABCI++ / Enshrined Liquidity / Multi-Denom Staking, Go)"
+  },
+  "audit": {
+    "layers": [
+      "L3",
+      "L4"
+    ],
+    "economic_tier": "Critical-Direct",
+    "economic_category": "MoveVM Privilege Escalation / Root 0x1 Signer Passed to External CLAMM Module in BeginBlocker",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P0-MoveVM-Hotfix"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-48x2-hpjg-jfpr",
+    "url": "https://github.com/initia-labs/initia/security/advisories/GHSA-48x2-hpjg-jfpr",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

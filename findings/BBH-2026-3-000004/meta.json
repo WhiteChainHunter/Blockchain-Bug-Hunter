@@ -18,26 +18,28 @@
     ],
     "economic_tier": "None-Hardening",
     "economic_category": "Arithmetic and canonical encoding hardening",
-    "mainnet_reachable": false,
+    "mainnet_reachable": true,
     "trigger_threshold": "Edge-case negative signed vector sums, boundary OutputID index, or >2-byte TxSequencerDataBytes",
     "estimated_exposure": "None direct (defense-in-depth hardening / wallet library proof mismatch)",
     "fix_phase": "Local-Patch"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",
     "verified_at": "2026-12-21",
     "reported_at": "2026-12-21",
-    "fixed_at": null,
+    "fixed_at": "2026-12-22",
     "disclosed_at": "2026-12-21"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lunfardo314/proxima/issues/75",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd",
+    "fix_release": "v1.9.7",
+    "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7"
   },
   "related_kill_chains": []
 }

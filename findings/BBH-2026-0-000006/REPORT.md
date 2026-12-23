@@ -1,6 +1,6 @@
 # [BBH-2026-0-000006] `ledger`: Signed `int64` vs Unsigned EasyFL `FrozenCoverageBound` Differential Bypasses `CheckFrozenCoverageBound` and Inflation Bounds
 
-> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, pre-launch test network). Contains only root-cause analysis, isolated unit-level regression tests, and remediation guidance—no live-network attack scripts.
+> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, mainnet). Contains only root-cause analysis, isolated unit-level regression tests, and remediation guidance—no live-network attack scripts.
 
 ## Summary
 
@@ -11,7 +11,7 @@
 | **Target Repository** | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) |
 | **Pinned Commit** | `a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945` (`v1.9.6`) |
 | **Audit Layer(s)** | `L1` (Host Go vs. Embedded EasyFL VM Semantics) |
-| **Network Scope** | Pre-launch test network & folded-genesis ledgers |
+| **Mainnet Reachable** | Yes (`v1.9.6` mainnet & folded-genesis ledgers) |
 
 ## Affected Code
 

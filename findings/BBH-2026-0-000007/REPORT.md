@@ -1,6 +1,6 @@
 # [BBH-2026-0-000007] `ledger`: Missing `StemAccountID` (`0x00`) Validation on Produced Stem Outputs Causes `GetStemOutput()` Panic and DB Crash-Loop
 
-> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, pre-launch test network). Contains only root-cause analysis, isolated unit-level regression tests, and remediation guidance.
+> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, mainnet). Contains only root-cause analysis, isolated unit-level regression tests, and remediation guidance.
 
 ## Summary
 
@@ -11,7 +11,7 @@
 | **Target Repository** | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) |
 | **Pinned Commit** | `a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945` (`v1.9.6`) |
 | **Audit Layer(s)** | `L1`, `L4` (Output Validation & State Index Invariants) |
-| **Network Scope** | Pre-launch test network & folded-genesis ledgers |
+| **Mainnet Reachable** | Yes (`v1.9.6` mainnet & folded-genesis ledgers) |
 
 ## Affected Code
 

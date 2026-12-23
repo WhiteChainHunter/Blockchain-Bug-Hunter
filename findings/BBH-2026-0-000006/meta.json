@@ -16,27 +16,29 @@
       "L1"
     ],
     "economic_tier": "High-Direct",
-    "economic_category": "Host-VM semantic split / inflation & eligibility bound bypass (pre-launch testnet)",
-    "mainnet_reachable": false,
+    "economic_category": "Host-VM semantic split / inflation & eligibility bound bypass",
+    "mainnet_reachable": true,
     "trigger_threshold": "Sequencer output carrying FrozenCoverageBound >= 2^63",
     "estimated_exposure": "Arbitrary EasyFL frozen coverage read vs Go 0; bypasses CheckFrozenCoverageBound and inflates issuance/lottery bounds",
     "fix_phase": "P0-Hotfix + Consensus-Upgrade"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",
     "verified_at": "2026-12-21",
     "reported_at": "2026-12-21",
-    "fixed_at": null,
+    "fixed_at": "2026-12-22",
     "disclosed_at": "2026-12-21"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lunfardo314/proxima/issues/77",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "219ac81eb8e758a73a49502eb7c5d3c2887be5d5",
+    "fix_release": "v1.9.7",
+    "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7"
   },
   "related_kill_chains": []
 }

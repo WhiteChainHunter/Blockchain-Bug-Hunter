@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000184",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "src/pool.rs: pool miner idle-timeout reset on malformed/non-job frames, silent 0 H/s stall on nonce exhaustion, and unbounded job_tx channel",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L9",
+      "L10"
+    ],
+    "economic_tier": "Low-Infra",
+    "economic_category": "Pool miner zombie 0 H/s session & unbounded job queue memory growth",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Stalled pool replying to Ping without sending jobs after nonce exhaustion, or rapid Job frames during 2 GB RandomX seed init",
+    "estimated_exposure": "Miner stays connected at 0 H/s indefinitely or accumulates unbounded WorkerJob memory in job_tx",
+    "fix_phase": "P2-Miner-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/58",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

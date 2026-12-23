@@ -1,0 +1,58 @@
+{
+  "id": "BBH-2026-1-000138",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "Encrypted S1 High Advisory \u2014 RandomX Key Pinning & Pre-Verification Layer (LTR-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "LTR-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "99738bd19a9ce6c4d207b86fb0d1332fff31d643b03c31650387ae2400aa515b",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T08:11:16Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "8d8d84bf6d259ec290f9233139b44e131fd155ac1a27680baf5775a9edf27be8",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3",
+      "L6"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "PoW / Unverified RandomX Cache Pinning & [P2P-4] DoS Bypass",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P0-PoW-Hotfix"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-45vf-gg5j-q7pq",
+    "url": "https://github.com/lataris-network/lataris/security/advisories/GHSA-45vf-gg5j-q7pq",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

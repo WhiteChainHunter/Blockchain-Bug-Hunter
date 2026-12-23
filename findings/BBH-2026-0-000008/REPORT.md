@@ -1,6 +1,6 @@
 # [BBH-2026-0-000008] `multistate`: `mutationDelChain.timestamp()` Calls `base.T(0xffffffff, 0xff)` Causing Unconditional Panic in `Mutations.Lines()`
 
-> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, pre-launch test network). Contains only root-cause analysis, isolated unit-level regression tests, and remediation guidance.
+> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, mainnet). Contains only root-cause analysis, isolated unit-level regression tests, and remediation guidance.
 
 ## Summary
 
@@ -11,7 +11,7 @@
 | **Target Repository** | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) |
 | **Pinned Commit** | `a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945` (`v1.9.6`) |
 | **Audit Layer(s)** | `L4` (Fault Isolation & Diagnostic Logging Safety) |
-| **Network Scope** | Pre-launch test network & all node deployments |
+| **Network Scope** | Mainnet & all node deployments |
 
 ## Affected Code
 

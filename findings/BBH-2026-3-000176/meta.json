@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-3-000176",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "warthog-core: leader-node assert crash on fork, ChainDB::get_block reading ROWID instead of height, and TargetV2::MaxTargetHost / Worksum mismatch",
+  "redacted": false,
+  "target": {
+    "org": "warthog-network",
+    "repo": "core",
+    "url": "https://github.com/warthog-network/core",
+    "commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+    "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L2",
+      "L9"
+    ],
+    "economic_tier": "Low-Node",
+    "economic_category": "Leader-node fork crash, wrong Block::height metadata & latent TargetV2/Worksum OOB",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Leader node reorganizing onto a fork; callers reading Block::height from get_block(HashView); hypothetical zeros >= 256",
+    "estimated_exposure": "Leader SIGABRT on fork, corrupted Block::height after orphan/fork blocks, and latent Worksum OOB if difficulty ever hit MaxTargetHost",
+    "fix_phase": "P2-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/warthog-network/core/issues/80",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

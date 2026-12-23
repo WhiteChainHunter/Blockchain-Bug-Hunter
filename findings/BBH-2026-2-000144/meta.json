@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000144",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "ltr-wallet / ltr-wallet-web: untrusted wallet service (addr_sync) can permanently brick browser vault via release-mode u32 height overflow panics and infinite pagination",
+  "redacted": false,
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L10"
+    ],
+    "economic_tier": "Medium-Wallet",
+    "economic_category": "Remote WASM browser-vault DoS / permanent bricking until seed restore",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Compromised/MITM wallet HTTP service returning tip.height = u32::MAX or repeating next pagination cursor",
+    "estimated_exposure": "Persists poisoned u32::MAX height into IndexedDB, triggering release-mode overflow-checks=true / panic=abort crash on every subsequent open/balance/spend",
+    "fix_phase": "P1-Wallet-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/lataris-network/lataris/issues/18",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

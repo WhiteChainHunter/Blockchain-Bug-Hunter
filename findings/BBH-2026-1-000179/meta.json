@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-1-000179",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "gui/multisig_view.rs & src/wallet.rs: untrusted PartialTx.multisig_descriptors spoofs 'returns to vault' / [vault change] to conceal complete multisig vault theft",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L10"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Multisig cosigner UI/CLI change spoofing enabling silent vault drain",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Malicious/compromised proposing cosigner embedding an attacker 1-of-1 xsl2: descriptor in PartialTx.multisig_descriptors (or co-spending dust from it)",
+    "estimated_exposure": "Completely hides 99.99% attacker payout output and address under 'returns to vault' in Desktop GUI and '[vault change]' in CLI",
+    "fix_phase": "P0-Wallet-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/56",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

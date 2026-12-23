@@ -7,8 +7,6 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
@@ -19,45 +17,69 @@
         </div>
       </div>
       <nav class="nav-links">
+        <a href="#overview">Overview</a>
         <a href="#protocols">Projects</a>
         <a href="#findings">Findings</a>
+        <a href="#donation">Donate</a>
+        <a href="#sponsors">Sponsors</a>
+        <div class="status-badge">
+          <span class="dot"></span>
+          <span id="last-updated">Syncing...</span>
+        </div>
         <a class="btn-primary" href="https://github.com/WhiteChainHunter/Blockchain-Bug-Hunter" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main class="container" id="overview">
     <section class="page-head">
-      <h1>Audit Status</h1>
-      <div class="status-badge">
-        <span class="dot"></span>
-        <span id="last-updated">Syncing...</span>
+      <div class="page-head-left">
+        <h1>Audit Status</h1>
+        <span class="head-meta" id="head-summary"></span>
       </div>
     </section>
 
     <section class="kpi-grid" aria-label="Audit Summary">
-      <div class="kpi-card">
-        <div class="kpi-label">Projects</div>
+      <div class="kpi-card" data-kpi-action="reset" title="Show all findings">
+        <div class="kpi-top">
+          <span class="kpi-label">Projects</span>
+          <span class="kpi-pct" id="kpi-projects-sub"></span>
+        </div>
         <div class="kpi-value" id="kpi-projects">0</div>
       </div>
-      <div class="kpi-card">
-        <div class="kpi-label">Findings</div>
+      <div class="kpi-card" data-kpi-action="reset" title="Show all findings">
+        <div class="kpi-top">
+          <span class="kpi-label">Findings</span>
+          <span class="kpi-pct" id="kpi-mainnet-sub"></span>
+        </div>
         <div class="kpi-value" id="kpi-findings">0</div>
       </div>
-      <div class="kpi-card accent-s0">
-        <div class="kpi-label">S0 · Critical</div>
+      <div class="kpi-card accent-s0 is-clickable" data-kpi-sev="0" title="Filter S0 · Critical">
+        <div class="kpi-top">
+          <span class="kpi-label">S0 · Critical</span>
+          <span class="kpi-pct" id="kpi-s0-pct">0%</span>
+        </div>
         <div class="kpi-value" id="kpi-s0">0</div>
       </div>
-      <div class="kpi-card accent-s1">
-        <div class="kpi-label">S1 · High</div>
+      <div class="kpi-card accent-s1 is-clickable" data-kpi-sev="1" title="Filter S1 · High">
+        <div class="kpi-top">
+          <span class="kpi-label">S1 · High</span>
+          <span class="kpi-pct" id="kpi-s1-pct">0%</span>
+        </div>
         <div class="kpi-value" id="kpi-s1">0</div>
       </div>
-      <div class="kpi-card accent-ok">
-        <div class="kpi-label">Fixed / Disclosed</div>
+      <div class="kpi-card accent-ok is-clickable" data-kpi-scope="resolved" title="Filter Fixed / Disclosed">
+        <div class="kpi-top">
+          <span class="kpi-label">Fixed / Disclosed</span>
+          <span class="kpi-pct" id="kpi-fixed-pct">0%</span>
+        </div>
         <div class="kpi-value" id="kpi-fixed">0</div>
       </div>
-      <div class="kpi-card accent-priv">
-        <div class="kpi-label">Private</div>
+      <div class="kpi-card accent-priv is-clickable" data-kpi-scope="sealed" title="Filter Private / Sealed">
+        <div class="kpi-top">
+          <span class="kpi-label">Private / Sealed</span>
+          <span class="kpi-pct" id="kpi-embargo-pct">0%</span>
+        </div>
         <div class="kpi-value" id="kpi-embargo">0</div>
       </div>
     </section>
@@ -68,6 +90,7 @@
           <h2>Severity</h2>
           <span class="hint">Click to filter</span>
         </div>
+        <div id="severity-mix" class="mix-bar" aria-hidden="true"></div>
         <div id="severity-bars" class="sev-bars"></div>
       </div>
 
@@ -78,20 +101,59 @@
         </div>
         <div id="status-grid" class="status-grid"></div>
       </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Top Projects</h2>
+          <span class="hint">Click to filter</span>
+        </div>
+        <div id="top-projects" class="top-projects"></div>
+      </div>
     </section>
 
     <section id="protocols" class="section">
       <div class="section-head">
-        <h2>Projects</h2>
+        <div class="section-title-group">
+          <h2>Projects</h2>
+          <span class="count-chip" id="projects-count">0</span>
+        </div>
+        <div class="filters">
+          <div id="project-sev-pills" class="project-sev-pills" role="group" aria-label="Filter projects by severity">
+            <button type="button" class="qpill is-active" data-proj-sev="">All</button>
+            <button type="button" class="qpill qpill-s0" data-proj-sev="0">Has S0</button>
+            <button type="button" class="qpill qpill-s1" data-proj-sev="1">Has S1</button>
+            <button type="button" class="qpill qpill-fixed" data-proj-sev="fixed">Fixed</button>
+          </div>
+          <input id="project-search" type="search" placeholder="Filter projects..." aria-label="Filter projects" />
+        </div>
       </div>
       <div id="projects-grid" class="projects-grid"></div>
+      <details id="inactive-projects-panel" class="inactive-projects">
+        <summary class="inactive-projects-summary">
+          <span class="inactive-summary-left">
+            <span class="inactive-caret" aria-hidden="true">▸</span>
+            <span>Inactive Projects</span>
+            <span class="count-chip inactive-count-chip" id="inactive-projects-count">0</span>
+          </span>
+          <span class="hint">No repository updates for &gt; 3 months (90+ days)</span>
+        </summary>
+        <div class="inactive-projects-body">
+          <div id="inactive-projects-grid" class="projects-grid"></div>
+        </div>
+      </details>
     </section>
 
     <section id="findings" class="section">
       <div class="section-head">
-        <h2>Findings</h2>
+        <div class="section-title-group">
+          <h2>Findings</h2>
+          <span class="count-chip" id="findings-count">0</span>
+        </div>
         <div class="filters">
           <input id="search-input" type="search" placeholder="Search ID, project, summary..." aria-label="Search findings" />
+          <select id="project-filter" aria-label="Filter by project">
+            <option value="">All Projects</option>
+          </select>
           <select id="severity-filter" aria-label="Filter by severity">
             <option value="">All Severities</option>
             <option value="0">S0 · Critical</option>
@@ -102,14 +164,27 @@
           </select>
           <select id="status-filter" aria-label="Filter by status">
             <option value="">All Statuses</option>
-            <option value="verified">Verified</option>
             <option value="reported_private">Private</option>
+            <option value="embargoed">Embargoed</option>
             <option value="issue_opened">Issue Opened</option>
+            <option value="verified">Verified</option>
             <option value="acknowledged">Acknowledged</option>
             <option value="fixed">Fixed</option>
             <option value="disclosed">Disclosed</option>
+            <option value="wontfix">Intended / Wontfix</option>
           </select>
           <button id="clear-filters" class="btn-outline" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="quick-filter-dock" aria-label="Quick Severity and Project Filters">
+        <div class="quick-filter-row">
+          <span class="quick-filter-label">Severity</span>
+          <div id="severity-quick-bar" class="quick-pills" role="group" aria-label="Quick filter by severity (multi-select)"></div>
+        </div>
+        <div class="quick-filter-row">
+          <span class="quick-filter-label">Project</span>
+          <div id="project-quick-bar" class="quick-pills" role="group" aria-label="Quick filter by project"></div>
         </div>
       </div>
 
@@ -119,20 +194,90 @@
         <table class="findings-table">
           <thead>
             <tr>
-              <th>ID</th>
-              <th>Severity</th>
-              <th>Project</th>
-              <th>Summary</th>
-              <th>Mainnet</th>
-              <th>Status</th>
-              <th>Links</th>
+              <th class="col-id sortable" data-sort="id">ID <span class="sort-icon"></span></th>
+              <th class="col-sev sortable" data-sort="severity">Severity <span class="sort-icon"></span></th>
+              <th class="col-proj sortable" data-sort="project">Project <span class="sort-icon"></span></th>
+              <th class="col-summary">Summary</th>
+              <th class="col-mainnet sortable" data-sort="mainnet">Mainnet <span class="sort-icon"></span></th>
+              <th class="col-status sortable" data-sort="status">Status <span class="sort-icon"></span></th>
+              <th class="col-links">Links</th>
             </tr>
           </thead>
           <tbody id="findings-tbody"></tbody>
         </table>
       </div>
     </section>
+
+    <section id="donation" class="section donation-section">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2>Donate</h2>
+          <span class="count-chip donate-chip">BTC · EVM · SOL</span>
+        </div>
+        <button type="button" class="btn-outline donate-qr-trigger" data-open-donate="btc">
+          <svg class="inline-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3zM20 14h1v3h-1zM14 20h3v1h-3zM19 19h2v2h-2z"></path>
+          </svg>
+          <span>Scan QR</span>
+        </button>
+      </div>
+      <div id="donation-grid" class="donation-grid"></div>
+    </section>
+
+    <section id="sponsors" class="section sponsors-section">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2>Sponsors</h2>
+          <span class="count-chip" id="sponsors-count">0</span>
+        </div>
+        <button type="button" class="btn-outline donate-qr-trigger" data-open-donate="btc">
+          <span>Become a Sponsor</span>
+        </button>
+      </div>
+      <div class="table-wrap">
+        <table class="findings-table sponsors-table">
+          <thead>
+            <tr>
+              <th class="col-rank">#</th>
+              <th class="col-sponsor">Sponsor</th>
+              <th class="col-amount">Amount</th>
+              <th class="col-chain">Chain</th>
+              <th class="col-date">Date</th>
+              <th class="col-proof">Proof</th>
+            </tr>
+          </thead>
+          <tbody id="sponsors-tbody"></tbody>
+        </table>
+      </div>
+    </section>
   </main>
+
+  <div id="donate-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="donate-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <h3 id="donate-modal-title">Donate</h3>
+          <span class="modal-sub" id="donate-modal-sub"></span>
+        </div>
+        <button type="button" id="donate-modal-close" class="modal-close" aria-label="Close">×</button>
+      </div>
+      <div id="donate-tabs" class="donate-tabs" role="tablist"></div>
+      <div class="modal-body">
+        <div class="qr-stage">
+          <div id="donate-qr-box" class="qr-box"></div>
+        </div>
+        <div id="donate-modal-tokens" class="token-strip centered"></div>
+        <div id="donate-modal-note" class="donate-modal-note"></div>
+        <div class="donate-addr-row">
+          <code id="donate-modal-addr" class="donate-modal-addr" title="Click to select"></code>
+        </div>
+        <button type="button" id="donate-modal-copy" class="btn-primary modal-copy-btn">Copy Address</button>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="container footer-inner">

@@ -1,0 +1,57 @@
+{
+  "id": "BBH-2026-0-000156",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "Encrypted S0 Critical Advisory \u2014 P2P PeerChain State Machine Layer (WRT-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "WRT-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "824d35f765df334a290d7b7ab12cd70a25a581d3a3551be0939402288f96011c",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T08:11:16Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "147856ebe0930ac6ae19399f4773c9ce614314334f1a6b26da14e63c31fa2dd5",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "warthog-network",
+    "repo": "core",
+    "url": "https://github.com/warthog-network/core",
+    "commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+    "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
+  },
+  "audit": {
+    "layers": [
+      "L4",
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Memory Safety & P2P / 1-Packet Remote SIGABRT Crashes",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P0-P2P-Hotfix"
+  },
+  "lifecycle": {
+    "status": "acknowledged",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-87hc-wmpw-x874",
+    "url": "https://github.com/warthog-network/core/security/advisories/GHSA-87hc-wmpw-x874",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-1-000180",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "src/chain.rs & src/p2p.rs: uncached LowWorkSideBranch runs full RandomX PoW & 256 MB cache rebuilds under global locks with zero ban score",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3",
+      "L5"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Remote zero-penalty global-lock node freeze via RandomX cache thrashing",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Replaying 3 low-work side-branch MSG_BLOCKs across 3 distinct RandomX epochs at 16 msgs/10s/conn",
+    "estimated_exposure": "Triggers 256 MB RandomX cache rebuild (~300-600 ms CPU) per frame while holding global p2p_pow + chain mutexes indefinitely with zero ban penalty",
+    "fix_phase": "P0-P2P-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/56",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

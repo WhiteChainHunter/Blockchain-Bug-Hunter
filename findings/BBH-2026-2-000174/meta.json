@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000174",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "warthog-core: cross-thread data races (Connection::state, APIHeadRequest, APIMiningRequest), HTTP response pointer ABA, unbounded public _miningCache, and startup global_init race",
+  "redacted": false,
+  "target": {
+    "org": "warthog-network",
+    "repo": "core",
+    "url": "https://github.com/warthog-network/core",
+    "commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+    "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
+  },
+  "audit": {
+    "layers": [
+      "L4",
+      "L10"
+    ],
+    "economic_tier": "Medium-Concurrency",
+    "economic_category": "C++ UB data races, HTTP response misrouting & memory growth",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Concurrent P2P close/send, public GET /chain/mine/:account with unique addresses, or early HTTP/Stratum requests at startup",
+    "estimated_exposure": "C++ data races (UB), ABA misrouted HTTP replies, unbounded 35 KB/address public cache growth, and startup null deref",
+    "fix_phase": "P2-Concurrency-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/warthog-network/core/issues/79",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

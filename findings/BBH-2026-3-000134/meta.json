@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000134",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "xelis_daemon: Sled delete_versioned_tree_below_topoheight key-slice bug & delete_block_by_hash column leaks",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L8"
+    ],
+    "economic_tier": "Low-Storage",
+    "economic_category": "Storage pruning & cleanup leakage",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Pruning or deleting blocks on Sled storage backend",
+    "estimated_exposure": "Orphaned column entries / incomplete versioned pruning on Sled",
+    "fix_phase": "P2-Storage-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/157",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000150",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "ltr-pool: unconditional s.errors = 0 reset on any valid minimum-work share permits persistent ~3.7x light-mode RandomX CPU amplification",
+  "redacted": false,
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L9"
+    ],
+    "economic_tier": "Low-DoS",
+    "economic_category": "Pool error-budget bypass & asymmetric CPU amplification",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Submitting 49 invalid shares + 1 valid min_work=1024 share repeatedly per socket",
+    "estimated_exposure": "Sustained ~3.7x pool RandomX verification amplification without hitting max_errors=50 disconnect",
+    "fix_phase": "P2-Pool-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/lataris-network/lataris/issues/19",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

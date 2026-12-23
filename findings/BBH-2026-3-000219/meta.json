@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000219",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "wallet: public library API verify_der_signature double-hashes 32-byte digest and omits low-S enforcement",
+  "redacted": false,
+  "target": {
+    "org": "iriumlabs",
+    "repo": "irium",
+    "url": "https://github.com/iriumlabs/irium",
+    "commit": "f125a7793d954f4609886065c55237c021cf2462",
+    "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L2",
+      "L10"
+    ],
+    "economic_tier": "Low-Hygiene",
+    "economic_category": "Broken cryptographic verification helper & ECDSA malleability",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Any external/downstream caller invoking `irium_node_rs::wallet::verify_der_signature`",
+    "estimated_exposure": "Verification mismatches against prehashed 32-byte transaction digests and acceptance of high-S malleable ECDSA signatures",
+    "fix_phase": "P3-Crypto-Hygiene"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/iriumlabs/irium/issues/91",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

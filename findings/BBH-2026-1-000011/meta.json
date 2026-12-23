@@ -16,27 +16,29 @@
       "L2"
     ],
     "economic_tier": "High-Direct",
-    "economic_category": "Upgrade library commitment bypass & snapshot restore trust-chain gaps (pre-launch testnet)",
-    "mainnet_reachable": false,
+    "economic_category": "Upgrade library commitment bypass & snapshot restore trust-chain gaps",
+    "mainnet_reachable": true,
     "trigger_threshold": "Compromised 1-of-N snapshot source or tampered snapshot file",
     "estimated_exposure": "Arbitrary EasyFL library activation or destructive DB deletion before verification",
     "fix_phase": "P0-Hotfix"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",
     "verified_at": "2026-12-21",
     "reported_at": "2026-12-21",
-    "fixed_at": null,
+    "fixed_at": "2026-12-22",
     "disclosed_at": "2026-12-21"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lunfardo314/proxima/issues/77",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd",
+    "fix_release": "v1.9.7",
+    "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7"
   },
   "related_kill_chains": []
 }

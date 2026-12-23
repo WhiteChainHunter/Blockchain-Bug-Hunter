@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000141",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "ltr-chain: non-atomic persistence in Chainstate::invalidate_block and missing failed-tip check in Chainstate::load leave FAILED|MANUAL block as active tip across restarts",
+  "redacted": false,
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L3",
+      "L7"
+    ],
+    "economic_tier": "Medium-Consensus",
+    "economic_category": "Invalidated block persisting as active tip across crash/restart",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Crash/I/O error between mark_failed_from and activate_best_chain flush, or flush_every_blocks > 1 during invalidateblock",
+    "estimated_exposure": "Node restarts with invalidated block as active tip, blocking equal-work valid replacements and breaking mining templates",
+    "fix_phase": "P1-Chainstate-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/lataris-network/lataris/issues/18",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

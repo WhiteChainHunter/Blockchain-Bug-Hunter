@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-2-000310",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "traidag/daa: asymmetric zero-block non-decay (contribution(0) == 0) combined with 4x FULL_RUN_EXTRA_GAIN enables prolonged difficulty freeze and throughput starvation after hashrate spikes",
+  "redacted": false,
+  "target": {
+    "org": "Tenrai-Technologies-Official",
+    "repo": "tenrai",
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai",
+    "commit": "0c01efbb51b8e722c16a3d825731cb686eb8a154",
+    "chain_type": "TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L3"
+    ],
+    "economic_tier": "Medium-Economics",
+    "economic_category": "Difficulty Adjustment Asymmetry / Post-Spike Throughput Starvation",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P2-Protocol-Tuning"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 2,
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

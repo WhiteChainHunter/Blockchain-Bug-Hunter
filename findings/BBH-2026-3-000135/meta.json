@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000135",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "xelis_daemon / xelis_miner: RPC/GetWork/Miner operational bugs (last_invalid_block +=, non-shareable peer leak, unchecked supply subtraction, miner stats exit)",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L9"
+    ],
+    "economic_tier": "Low-Operational",
+    "economic_category": "Minor RPC privacy leak, GetWork rate-limit bug & miner stats task termination",
+    "mainnet_reachable": true,
+    "trigger_threshold": "2nd invalid GetWork share, get_p2p_block_propagation query, or client socket write error to xelis_miner api_stats",
+    "estimated_exposure": "Permanent GetWork timestamp corruption on 2nd invalid share, privacy leak of non-shareable peers, supply subtraction underflow, and stats server crash",
+    "fix_phase": "P2-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/157",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

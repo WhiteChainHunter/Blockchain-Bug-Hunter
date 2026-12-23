@@ -17,27 +17,29 @@
       "L5"
     ],
     "economic_tier": "Medium-Indirect",
-    "economic_category": "Resource exhaustion (FD/RAM/state bloat) & admission funnel hardening (pre-launch testnet)",
-    "mainnet_reachable": false,
+    "economic_category": "Resource exhaustion (FD/RAM/state bloat) & admission funnel hardening",
+    "mainnet_reachable": true,
     "trigger_threshold": "Past-slot non-sequencer txs, 5-timestamp pace cycle, or 0-mote unspendable deposit-exempt outputs",
     "estimated_exposure": "Simultaneous historical BadgerDB opening, unbounded mineSolutions map, permanent 0-deposit dust",
     "fix_phase": "P0-Hotfix + Consensus-Upgrade"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",
     "verified_at": "2026-12-21",
     "reported_at": "2026-12-21",
-    "fixed_at": null,
+    "fixed_at": "2026-12-22",
     "disclosed_at": "2026-12-21"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lunfardo314/proxima/issues/77",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "9e3b72fa3693a87a5b9f15a67feab150cd6d6db6",
+    "fix_release": "v1.9.7",
+    "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7"
   },
   "related_kill_chains": []
 }

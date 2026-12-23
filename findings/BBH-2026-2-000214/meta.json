@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000214",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "p2p / irium-wallet: P2P-injected unvalidated feed URLs enable SSRF and OOM in irium-wallet feed-sync plus unbounded discovered_feeds.json growth",
+  "redacted": false,
+  "target": {
+    "org": "iriumlabs",
+    "repo": "irium",
+    "url": "https://github.com/iriumlabs/irium",
+    "commit": "f125a7793d954f4609886065c55237c021cf2462",
+    "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L6",
+      "L10"
+    ],
+    "economic_tier": "Medium-Direct",
+    "economic_category": "Cross-boundary P2P-to-wallet SSRF against loopback/cloud metadata and OOM crash",
+    "mainnet_reachable": true,
+    "trigger_threshold": "P2P peer advertising internal/oversized feed URL during handshake followed by user running irium-wallet feed-sync",
+    "estimated_exposure": "SSRF against local/internal services (127.0.0.1, 169.254.169.254, RFC1918), wallet OOM, and disk bloat",
+    "fix_phase": "P2-Wallet-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/iriumlabs/irium/issues/90",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

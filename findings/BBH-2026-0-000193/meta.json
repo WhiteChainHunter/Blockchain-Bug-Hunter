@@ -1,0 +1,59 @@
+{
+  "id": "BBH-2026-0-000193",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "auxpow: validate_with_parent_hash omits coinbase_branch_index == 0, coinbase transaction parsing, and deterministic multi-chain Merkle slot binding",
+  "redacted": false,
+  "encryption": {
+    "sealed": false,
+    "key_id": "IRM-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "fbac8e287609acc7fa279d20912fefb4a921bb8f23235149f89a407743f6c6f9",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T09:15:47Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "05bb7521e4b08f5843e20472ef5d3e2d03c72525669ae5833741531638dea7f0",
+    "payload_file": "REPORT.enc.json",
+    "unlocked_at": "2026-12-23"
+  },
+  "target": {
+    "org": "iriumlabs",
+    "repo": "irium",
+    "url": "https://github.com/iriumlabs/irium",
+    "commit": "f125a7793d954f4609886065c55237c021cf2462",
+    "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L2"
+    ],
+    "economic_tier": "Critical-Direct",
+    "economic_category": "Consensus / Zero-Hashpower AuxPoW PoW Forgery via Arbitrary Bitcoin Transactions",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly disclosed \u2014 see full advisory REPORT.md",
+    "estimated_exposure": "Publicly disclosed \u2014 see full advisory REPORT.md",
+    "fix_phase": "P0-Consensus-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 92,
+    "url": "https://github.com/iriumlabs/irium/issues/92",
+    "prior_ghsa_id": "GHSA-jf96-hr8h-5968",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

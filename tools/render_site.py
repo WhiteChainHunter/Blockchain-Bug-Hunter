@@ -26,20 +26,27 @@ SEV_BADGE = {
 
 def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
     counts = {i: 0 for i in range(5)}
-    fixed_count = 0
+    fixed_only = 0
+    ack_only = 0
+    resolved_count = 0
     for f in findings:
         sev = int(f["severity"])
         counts[sev] = counts.get(sev, 0) + 1
-        if f["lifecycle"]["status"] in ("fixed", "disclosed"):
-            fixed_count += 1
+        st = f["lifecycle"]["status"]
+        if st == "fixed":
+            fixed_only += 1
+        elif st == "acknowledged":
+            ack_only += 1
+        if st in ("fixed", "disclosed"):
+            resolved_count += 1
 
     lines = [
         BEGIN_MARKER,
         "## Live Audit & Findings Dashboard",
         "",
-        "| Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed / Disclosed |",
-        "| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
-        f"| **{len(projects)}** | **{len(findings)}** | **{counts[0]}** | **{counts[1]}** | **{counts[2]}** | **{counts[3]}** | **{counts[4]}** | **{fixed_count}** |",
+        "| Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed (Official) | Acknowledged | Fixed / Disclosed |",
+        "| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+        f"| **{len(projects)}** | **{len(findings)}** | **{counts[0]}** | **{counts[1]}** | **{counts[2]}** | **{counts[3]}** | **{counts[4]}** | **{fixed_only}** | **{ack_only}** | **{resolved_count}** |",
         "",
         "### Audited Protocols",
         "",
@@ -49,19 +56,22 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
         lines.append("*No protocols published yet. Audits are added after human review and offline verification.*")
     else:
         lines.extend([
-            "| Protocol | Chain Type | Audited Commit | Audit Date | Status | Report |",
-            "| :--- | :--- | :---: | :---: | :---: | :--- |",
+            "| Protocol | Chain Type | Audited Commit | Repo Updated | Audit Date | Status | Report / Official Fix |",
+            "| :--- | :--- | :---: | :---: | :---: | :---: | :--- |",
         ])
         for p in projects:
             repo_link = f"[{p['org']}/{p['repo']}]({p['url']})"
             short_sha = p["audited_commit"][:10]
+            repo_upd = p.get("repo_updated_at") or "—"
             report_cell = (
                 f"[Audit Report](./{p['audit_report_path']})"
                 if p.get("audit_report_path")
                 else "In Progress"
             )
+            if p.get("fix_release") and p.get("fix_release_url"):
+                report_cell += f" · [Fix `{p['fix_release']}`]({p['fix_release_url']})"
             lines.append(
-                f"| {repo_link} | {p['chain_type']} | `{short_sha}` | {p['audited_at']} | `{p['status']}` | {report_cell} |"
+                f"| {repo_link} | {p['chain_type']} | `{short_sha}` | {repo_upd} | {p['audited_at']} | `{p['status']}` | {report_cell} |"
             )
 
     lines.extend(["", "### Verified Findings Index", ""])
@@ -86,8 +96,20 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
             else:
                 disc = "Public"
             status = f"`{f['lifecycle']['status']}`"
-            up_url = f["upstream"].get("url")
-            upstream = f"[Link]({up_url})" if up_url else "Pending"
+            up = f["upstream"]
+            up_url = up.get("url")
+            up_parts = []
+            if up_url:
+                up_parts.append(f"[Link]({up_url})")
+            fix_commit = up.get("fix_commit")
+            fix_release = up.get("fix_release")
+            fix_release_url = up.get("fix_release_url")
+            if fix_commit:
+                fix_label = f"Fix `{fix_release}`" if fix_release else f"Fix `{fix_commit[:7]}`"
+                up_parts.append(f"[{fix_label}]({f['target']['url']}/commit/{fix_commit})")
+            elif fix_release_url:
+                up_parts.append(f"[Fix `{fix_release or 'Release'}`]({fix_release_url})")
+            upstream = " · ".join(up_parts) if up_parts else "Pending"
             lines.append(
                 f"| [`{fid}`](./findings/{fid}/REPORT.md) | {sev} | `{proto}` | {layers} | {mainnet} | {disc} | {status} | {upstream} |"
             )
@@ -99,8 +121,11 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
 def main() -> None:
     projects_data = json.loads((REGISTRY_DIR / "projects.json").read_text(encoding="utf-8"))
     findings_data = json.loads((REGISTRY_DIR / "findings.json").read_text(encoding="utf-8"))
+    sponsors_path = REGISTRY_DIR / "sponsors.json"
+    sponsors_data = json.loads(sponsors_path.read_text(encoding="utf-8")) if sponsors_path.exists() else {}
     projects = projects_data.get("projects", [])
     findings = findings_data.get("findings", [])
+    sponsors = sponsors_data.get("sponsors", [])
 
     # 1. Update README.md
     readme = README_PATH.read_text(encoding="utf-8")
@@ -129,6 +154,12 @@ def main() -> None:
             "total_findings": len(findings),
             "by_severity": sev_counts,
             "by_layer": layer_counts,
+            "fixed": sum(
+                1 for f in findings if f["lifecycle"]["status"] == "fixed"
+            ),
+            "acknowledged": sum(
+                1 for f in findings if f["lifecycle"]["status"] == "acknowledged"
+            ),
             "fixed_or_disclosed": sum(
                 1 for f in findings if f["lifecycle"]["status"] in ("fixed", "disclosed")
             ),
@@ -136,9 +167,10 @@ def main() -> None:
         },
         "projects": projects,
         "findings": findings,
+        "sponsors": sponsors,
     }
     (DOCS_DIR / "data.json").write_text(json.dumps(site_payload, indent=2) + "\n", encoding="utf-8")
-    print(f"Rendered README.md and docs/data.json ({len(projects)} projects, {len(findings)} findings).")
+    print(f"Rendered README.md and docs/data.json ({len(projects)} projects, {len(findings)} findings, {len(sponsors)} sponsors).")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-3-000132",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "xelis_common / xelis_daemon: BTreeStore swapped empty-key validators and get_average_block_time_n timestamp underflow / div-by-zero",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L3",
+      "L6"
+    ],
+    "economic_tier": "Low-Hardening",
+    "economic_category": "Unretrievable empty BTreeStore keys & RPC/metrics panic or wrap",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Contract inserting empty key b\"\" or calling seek(b\"\"), or RPC get_average_block_time_n with clock skew / count=0",
+    "estimated_exposure": "Inserted empty keys cannot be retrieved or deleted; get_average_block_time_n panics on count=0 or wraps u64 on backward DAG timestamps",
+    "fix_phase": "P2-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/157",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

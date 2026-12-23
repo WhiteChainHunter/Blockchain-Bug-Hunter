@@ -11,7 +11,7 @@
 | **Target Repository** | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) |
 | **Pinned Commit** | `a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945` (`v1.9.6`) |
 | **Audit Layer(s)** | `L1` (Wallet / Transaction Construction) |
-| **Mainnet Reachable (Remote)** | No (local `proxi` CLI wallet user flow) |
+| **Mainnet Reachable** | Yes |
 | **Disclosure Mode** | `public_issue` |
 
 ## Economic Risk Triage

@@ -1,6 +1,6 @@
 # [BBH-2026-1-000009] `core/vertex`: `PastCone.sharedPart` and `DAGDeltaValues` Do Not Check Unspent Status of `latest[seqID]`, Allowing Same-Slot Capital Amplification
 
-> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, pre-launch test network). Contains only mathematical invariant analysis and remediation guidance.
+> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, mainnet). Contains only mathematical invariant analysis and remediation guidance.
 
 ## Summary
 
@@ -11,7 +11,7 @@
 | **Target Repository** | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) |
 | **Pinned Commit** | `a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945` (`v1.9.6`) |
 | **Audit Layer(s)** | `L3` (PoS / UTXO-DAG Coverage & Oracle Weight Conservation) |
-| **Network Scope** | Pre-launch test network |
+| **Mainnet Reachable** | Yes (`v1.9.6` mainnet) |
 
 ## Affected Code
 

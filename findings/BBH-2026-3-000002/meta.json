@@ -17,26 +17,28 @@
     ],
     "economic_tier": "None-Hardening",
     "economic_category": "Local CLI diagnostic deadlock / panic",
-    "mainnet_reachable": false,
+    "mainnet_reachable": true,
     "trigger_threshold": "Local proxi db scandb or Readable.ScanState() on any non-empty state",
     "estimated_exposure": "None (local diagnostic hang / CLI panic)",
     "fix_phase": "Local-Patch"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",
     "verified_at": "2026-12-21",
     "reported_at": "2026-12-21",
-    "fixed_at": null,
+    "fixed_at": "2026-12-22",
     "disclosed_at": "2026-12-21"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lunfardo314/proxima/issues/73",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "ed1524aa5d081e96e656d490d24c453e96ec20a5",
+    "fix_release": "v1.9.7",
+    "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7"
   },
   "related_kill_chains": []
 }

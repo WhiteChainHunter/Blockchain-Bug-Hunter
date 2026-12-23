@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000216",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "irium-explorer: unauthenticated GET /pool/account/:address?window=20000 triggers 20,000 sequential upstream /rpc/block HTTP calls per request",
+  "redacted": false,
+  "target": {
+    "org": "iriumlabs",
+    "repo": "irium",
+    "url": "https://github.com/iriumlabs/irium",
+    "commit": "f125a7793d954f4609886065c55237c021cf2462",
+    "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L9"
+    ],
+    "economic_tier": "Medium-DoS",
+    "economic_category": "20,000x unauthenticated upstream RPC amplification DoS",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Single HTTP GET to /pool/account/:address?window=20000",
+    "estimated_exposure": "Complete starvation of irium-explorer and backend iriumd node via millions of RPC calls per minute",
+    "fix_phase": "P2-RPC-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/iriumlabs/irium/issues/90",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

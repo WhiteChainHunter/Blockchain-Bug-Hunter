@@ -1,6 +1,6 @@
 # [BBH-2026-1-000011] `multistate` & `snapshot_restore`: Unlisted Past Upgrade Library Acceptance, Unverified Slot-0 Library, Non-Atomic `DeleteDatabase`, and Single-Source Snapshot Trust
 
-> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, pre-launch test network). Contains only root-cause analysis and remediation guidance.
+> **Defensive Security Notice**: Purely defensive audit advisory for `lunfardo314/proxima` (`v1.9.6`, mainnet). Contains only root-cause analysis and remediation guidance.
 
 ## Summary
 
@@ -11,7 +11,7 @@
 | **Target Repository** | [lunfardo314/proxima](https://github.com/lunfardo314/proxima) |
 | **Pinned Commit** | `a5ef8c4b920947a2a00ec5b7c1e59d68f4db3945` (`v1.9.6`) |
 | **Audit Layer(s)** | `L2` (Upgrade Library Commitments & Snapshot Restore Trust Chain) |
-| **Network Scope** | Pre-launch test network & snapshot-based cold start / recovery |
+| **Network Scope** | Mainnet & snapshot-based cold start / recovery |
 
 ## Affected Code
 

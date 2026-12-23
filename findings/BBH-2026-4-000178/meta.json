@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-4-000178",
+  "severity": 4,
+  "severity_label": "Info",
+  "title": "warthog-core: unused off-by-one OOB Headerchain(const Headerchain&, Height) copy constructor",
+  "redacted": false,
+  "target": {
+    "org": "warthog-network",
+    "repo": "core",
+    "url": "https://github.com/warthog-network/core",
+    "commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+    "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L4"
+    ],
+    "economic_tier": "Informational",
+    "economic_category": "Latent dead-code OOB vector access",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Currently uncalled; would access out of bounds if invoked in future",
+    "estimated_exposure": "Zero runtime impact today; latent OOB and uninitialized `finalPin` if called",
+    "fix_phase": "P3-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/warthog-network/core/issues/81",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

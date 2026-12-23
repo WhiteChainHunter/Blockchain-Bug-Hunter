@@ -1,0 +1,58 @@
+{
+  "id": "BBH-2026-0-000093",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "Encrypted S0 Critical Advisory \u2014 Script Validation & Authority Isolation Layer (SOQ-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "SOQ-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "829f7257d8bddc49837a61aebc801313aa60355a84a2dcb7935fc2ea7f1e0104",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 24,
+    "sealed_at": "2026-12-23T05:36:31Z",
+    "unlock_after": "2027-01-15",
+    "plaintext_sha256": "24aa25add01c8f7cd1bb4ab6d9451488298f2bc2d5db373b153f7ba686cc2273",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "soqucoin",
+    "repo": "soqucoin",
+    "url": "https://github.com/soqucoin/soqucoin",
+    "commit": "e7328e85e6dd62b0f418d37396f5db5fe7974ee5",
+    "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ"
+  },
+  "audit": {
+    "layers": [
+      "L3",
+      "L6",
+      "L7"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Script Validation / Authority Isolation",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
+    "estimated_exposure": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
+    "fix_phase": "P0-Pre-Activation-Hotfix"
+  },
+  "lifecycle": {
+    "status": "acknowledged",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-4wqw-8xq3-f89x",
+    "url": "https://github.com/soqucoin/soqucoin/security/advisories/GHSA-4wqw-8xq3-f89x",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

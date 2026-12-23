@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "projects": [
     {
       "org": "lunfardo314",
@@ -10,7 +10,13 @@
       "release_tag": "v1.9.6",
       "audited_at": "2026-12-21",
       "status": "audited",
-      "audit_report_path": "audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md"
+      "audit_report_path": "audits/lunfardo314__proxima/2026-12-21_a5ef8c4b/AUDIT_REPORT.md",
+      "fix_release": "v1.9.7",
+      "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T14:00:19Z",
+      "repo_default_commit_at": "2026-12-22",
+      "repo_archived": false
     },
     {
       "org": "Neptune-Crypto",
@@ -21,7 +27,11 @@
       "release_tag": "v0.21.0+",
       "audited_at": "2026-12-22",
       "status": "audited",
-      "audit_report_path": "audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md"
+      "audit_report_path": "audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T23:56:42Z",
+      "repo_default_commit_at": "2026-12-10",
+      "repo_archived": false
     },
     {
       "org": "z0-Network",
@@ -32,7 +42,11 @@
       "release_tag": "v1.1.3+",
       "audited_at": "2026-12-22",
       "status": "audited",
-      "audit_report_path": "audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md"
+      "audit_report_path": "audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-20",
+      "repo_pushed_at": "2026-12-20T14:57:17Z",
+      "repo_default_commit_at": "2026-12-20",
+      "repo_archived": false
     },
     {
       "org": "ignotusnemo",
@@ -43,7 +57,146 @@
       "release_tag": "v2.1.1",
       "audited_at": "2026-12-22",
       "status": "audited",
-      "audit_report_path": "audits/ignotusnemo__parano1d/2026-12-22_6a483f5d/AUDIT_REPORT.md"
+      "audit_report_path": "audits/ignotusnemo__parano1d/2026-12-22_6a483f5d/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-09",
+      "repo_pushed_at": "2026-12-09T09:40:28Z",
+      "repo_default_commit_at": "2026-12-09",
+      "repo_archived": false
+    },
+    {
+      "org": "soqucoin",
+      "repo": "soqucoin",
+      "url": "https://github.com/soqucoin/soqucoin",
+      "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ",
+      "audited_commit": "e7328e85e6dd62b0f418d37396f5db5fe7974ee5",
+      "release_tag": "v2.5.x",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/soqucoin__soqucoin/2026-12-22_e7328e85/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T05:06:56Z",
+      "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
+    },
+    {
+      "org": "xelis-project",
+      "repo": "xelis-blockchain",
+      "url": "https://github.com/xelis-project/xelis-blockchain",
+      "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM",
+      "audited_commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+      "release_tag": "v1.25.0 (verified unfixed on dev d4486297)",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/xelis-project__xelis-blockchain/2026-12-22_db59b5c2/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T23:26:16Z",
+      "repo_default_commit_at": "2026-08-26",
+      "repo_archived": false
+    },
+    {
+      "org": "lataris-network",
+      "repo": "lataris",
+      "url": "https://github.com/lataris-network/lataris",
+      "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps",
+      "audited_commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+      "release_tag": "v0.1.1+",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/lataris-network__lataris/2026-12-22_30b7fd23/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-21",
+      "repo_pushed_at": "2026-12-21T11:10:35Z",
+      "repo_default_commit_at": "2026-12-21",
+      "repo_archived": false
+    },
+    {
+      "org": "warthog-network",
+      "repo": "core",
+      "url": "https://github.com/warthog-network/core",
+      "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node",
+      "audited_commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+      "release_tag": "v0.8.22",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/warthog-network__core/2026-12-22_96faef49/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T08:27:39Z",
+      "repo_default_commit_at": "2026-12-21",
+      "repo_archived": false
+    },
+    {
+      "org": "scruple-money",
+      "repo": "scruple",
+      "url": "https://github.com/scruple-money/scruple",
+      "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash",
+      "audited_commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+      "release_tag": "v0.1.0",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T15:09:55Z",
+      "repo_default_commit_at": "2026-12-22",
+      "repo_archived": false
+    },
+    {
+      "org": "iriumlabs",
+      "repo": "irium",
+      "url": "https://github.com/iriumlabs/irium",
+      "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)",
+      "audited_commit": "f125a7793d954f4609886065c55237c021cf2462",
+      "release_tag": "v1.9.192",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/iriumlabs__irium/2026-12-22_f125a779/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-10-26",
+      "repo_pushed_at": "2026-10-26T00:32:53Z",
+      "repo_default_commit_at": "2026-10-26",
+      "repo_archived": false
+    },
+    {
+      "org": "initia-labs",
+      "repo": "initia",
+      "url": "https://github.com/initia-labs/initia",
+      "chain_type": "Cosmos SDK + MoveVM Hybrid L1 (ABCI++ / Enshrined Liquidity / Multi-Denom Staking, Go)",
+      "audited_commit": "4fbd602e218b4e902d2c62bedd5d7b1263db47d6",
+      "release_tag": "v1.4.11+",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/initia-labs__initia/2026-12-22_4fbd602e/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-11-06",
+      "repo_pushed_at": "2026-11-06T09:42:35Z",
+      "repo_default_commit_at": "2026-09-29",
+      "repo_archived": false
+    },
+    {
+      "org": "pearl-research-labs",
+      "repo": "pearl",
+      "url": "https://github.com/pearl-research-labs/pearl",
+      "chain_type": "ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust)",
+      "audited_commit": "18ef9a0f796bba988ff2ce7220854aa8ae09af6f",
+      "release_tag": "v1.6.3",
+      "audited_at": "2026-12-22",
+      "status": "audited",
+      "audit_report_path": "audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T11:01:19Z",
+      "repo_default_commit_at": "2026-12-16",
+      "repo_archived": false
+    },
+    {
+      "org": "Tenrai-Technologies-Official",
+      "repo": "tenrai",
+      "url": "https://github.com/Tenrai-Technologies-Official/tenrai",
+      "chain_type": "TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust)",
+      "audited_commit": "0c01efbb51b8e722c16a3d825731cb686eb8a154",
+      "release_tag": "v0.1.0-mainnet.20261217",
+      "audited_at": "2026-12-23",
+      "status": "audited",
+      "audit_report_path": "audits/Tenrai-Technologies-Official__tenrai/2026-12-23_0c01efbb/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-22T14:52:31Z",
+      "repo_default_commit_at": "2026-12-22",
+      "repo_archived": false
     }
   ]
 }

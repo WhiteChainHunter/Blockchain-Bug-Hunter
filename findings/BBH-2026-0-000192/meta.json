@@ -1,0 +1,60 @@
+{
+  "id": "BBH-2026-0-000192",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "poawx_committed_admission / chain: free offline epoch seed grinding via self-contained precommit_root and FinalityProofV1 yields permanent 100% block-production monopoly",
+  "redacted": false,
+  "encryption": {
+    "sealed": false,
+    "key_id": "IRM-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "fbac8e287609acc7fa279d20912fefb4a921bb8f23235149f89a407743f6c6f9",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T09:15:47Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "cf63447962ce07f4f793757ce670c4938f2f0101f7919d3a2e83f88fd641fbc3",
+    "payload_file": "REPORT.enc.json",
+    "unlocked_at": "2026-12-23"
+  },
+  "target": {
+    "org": "iriumlabs",
+    "repo": "irium",
+    "url": "https://github.com/iriumlabs/irium",
+    "commit": "f125a7793d954f4609886065c55237c021cf2462",
+    "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L2",
+      "L5"
+    ],
+    "economic_tier": "Critical-Direct",
+    "economic_category": "Consensus / Offline Epoch Seed Grinding & Permanent Block Monopoly",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly disclosed \u2014 see full advisory REPORT.md",
+    "estimated_exposure": "Publicly disclosed \u2014 see full advisory REPORT.md",
+    "fix_phase": "P0-Consensus-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 92,
+    "url": "https://github.com/iriumlabs/irium/issues/92",
+    "prior_ghsa_id": "GHSA-jf96-hr8h-5968",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

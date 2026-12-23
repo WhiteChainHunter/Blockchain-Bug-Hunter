@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-4-000186",
+  "severity": 4,
+  "severity_label": "Info",
+  "title": "SPEC.md / src/chain.rs / src/params.rs: FSS-RBF >= vs exact-amount discrepancy and third-party VPS hostname in MAINNET_DNS_SEEDS",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L5"
+    ],
+    "economic_tier": "Informational",
+    "economic_category": "Spec alignment & bootstrap seed ownership hygiene",
+    "mainnet_reachable": false,
+    "trigger_threshold": "RBF bump increasing an existing output amount without shrink proof; or VPS reassignment of vm-2294.lnvps.cloud",
+    "estimated_exposure": "Minor spec mismatch; potential future seed-node takeover if third-party VPS hostname is released",
+    "fix_phase": "P3-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/59",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

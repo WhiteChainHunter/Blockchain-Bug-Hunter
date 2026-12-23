@@ -1,0 +1,56 @@
+{
+  "id": "BBH-2026-2-000297",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "Encrypted S2 Medium Advisory \u2014 Mempool Eviction & RBF Conflict Layer (PRL-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "PRL-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T09:29:18Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "ffad7b39a28e74281ad8625f36153fbdeb8cb6aa9e4a43d44c23ce230729f357",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "pearl-research-labs",
+    "repo": "pearl",
+    "url": "https://github.com/pearl-research-labs/pearl",
+    "commit": "18ef9a0f796bba988ff2ce7220854aa8ae09af6f",
+    "chain_type": "ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L7"
+    ],
+    "economic_tier": "Medium-DoS",
+    "economic_category": "Mempool Policy / Unreachable Fee-Floor Gate, Eviction Rate Reset & Self-Evicting RBF Deletion",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P2-Mempool-Hardening"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-f3j2-653p-mx4w",
+    "url": "https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

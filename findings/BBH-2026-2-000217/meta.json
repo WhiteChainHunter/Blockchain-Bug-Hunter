@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000217",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "wallet_store / irium-wallet: non-atomic wallet key writes, post-write 0600 permission race, plaintext backup permissions, nonce-length panic, and missing secret zeroization",
+  "redacted": false,
+  "target": {
+    "org": "iriumlabs",
+    "repo": "irium",
+    "url": "https://github.com/iriumlabs/irium",
+    "commit": "f125a7793d954f4609886065c55237c021cf2462",
+    "chain_type": "SHA-256d PoW / AuxPoW / PoAW-X Hybrid Consensus L1 with BTC/LTC SPV Atomic Swaps (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L8",
+      "L10"
+    ],
+    "economic_tier": "Medium-Direct",
+    "economic_category": "Local key exposure race, crash key-file corruption, and malformed wallet panic",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Wallet creation/save/migration or loading a corrupted wallet JSON with nonce.len() != 12",
+    "estimated_exposure": "Local multi-user private key exposure during write/migration and irreversible key loss on crash mid-write",
+    "fix_phase": "P2-Wallet-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/iriumlabs/irium/issues/90",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

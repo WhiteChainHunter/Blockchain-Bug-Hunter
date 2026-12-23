@@ -1,0 +1,56 @@
+{
+  "id": "BBH-2026-1-000097",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "Encrypted S1 High Advisory \u2014 Post-Quantum Address Encoding Layer (SOQ-2026)",
+  "redacted": true,
+  "target": {
+    "org": "soqucoin",
+    "repo": "soqucoin",
+    "url": "https://github.com/soqucoin/soqucoin",
+    "commit": "e7328e85e6dd62b0f418d37396f5db5fe7974ee5",
+    "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ"
+  },
+  "audit": {
+    "layers": [
+      "L10"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Wallet Address Encoding Integrity",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
+    "estimated_exposure": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "acknowledged",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-2ggm-vwvw-mp6v",
+    "url": "https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": [],
+  "encryption": {
+    "sealed": true,
+    "key_id": "SOQ-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "829f7257d8bddc49837a61aebc801313aa60355a84a2dcb7935fc2ea7f1e0104",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 24,
+    "sealed_at": "2026-12-23T05:36:32Z",
+    "unlock_after": "2027-01-15",
+    "plaintext_sha256": "bbce9d6420ba5c22708e741dc31f32706618c113b2b9d75a82fa685c5d3836f5",
+    "payload_file": "REPORT.enc.json"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000124",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "xelis_daemon: same-block contract transfer + outgoing TX drops output_balance / BalanceType::Both, invalidating queued chained transactions",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L2",
+      "L6"
+    ],
+    "economic_tier": "Medium-Protocol",
+    "economic_category": "Front-running griefing breaking chained-TX output_balance protection",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1-unit contract transfer to an account in the same block as its outgoing TX (exact fee or custom asset)",
+    "estimated_exposure": "Invalidates sender's queued chained transactions referencing prior topoheight by overwriting final_balance without preserving output_balance",
+    "fix_phase": "P1-Consensus-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/156",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

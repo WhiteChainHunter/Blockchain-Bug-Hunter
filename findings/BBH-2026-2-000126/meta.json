@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000126",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "xelis_daemon: Mempool clean_up partial AccountCache desync, unsorted try_add_back_txs nonce drops on reorg, and inverted !orphan_event_tracked guard",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "Medium-Mempool",
+    "economic_category": "Stale mempool nonce chains, dropped valid txs on reorg, and broken TransactionOrphaned notifications",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Nonce replacement mined on-chain, DAG reorg with chained txs, or RPC/wallet subscription to TransactionOrphaned",
+    "estimated_exposure": "Corrupted AccountCache balances/unverified tail txs, dropped valid chained txs on reorg, and TransactionOrphaned events never delivered to subscribers",
+    "fix_phase": "P1-Mempool-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/156",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

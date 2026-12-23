@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000151",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "ltr-node / ltr-mempool: Node::submit_tx executes ML-DSA-65 / SLH-DSA witness verification while holding the global Node::state mutex",
+  "redacted": false,
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L8"
+    ],
+    "economic_tier": "Low-Contention",
+    "economic_category": "Global mutex hold time (~18-26 ms) on worst-case invalid-signature txs",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Relaying maximum-weight txs failing final ML-DSA/SLH-DSA signature check",
+    "estimated_exposure": "18-26 ms exclusive Node::state lock hold per invalid tx blocking block/RPC/template operations (mitigated by +10 ban score per peer)",
+    "fix_phase": "P2-Performance"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/lataris-network/lataris/issues/19",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

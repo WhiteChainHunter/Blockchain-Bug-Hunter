@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000125",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "xelis_daemon: P2P X25519 key exchange reuses ChaCha20-Poly1305 (key, nonce=0) across both peers, omits was_contributory check, and races on 1 GiB key rotation",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L4"
+    ],
+    "economic_tier": "Medium-Crypto",
+    "economic_category": "Two-time pad / Poly1305 key recovery on P2P handshake & pipelined key-rotation drops",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Every P2P handshake (nonce reuse), low-order Curve25519 peer pubkey, or pipelined traffic crossing 1 GiB key rotation",
+    "estimated_exposure": "Leaks K_A XOR K_B to passive observers, enables Poly1305 authenticator key recovery/reflection, accepts all-zero shared secrets, and breaks connections on 1 GiB rotation",
+    "fix_phase": "P1-P2P-Crypto-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/156",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

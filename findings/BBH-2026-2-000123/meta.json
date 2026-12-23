@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000123",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "xelis_daemon: cache-poisoning abort (BlockchainError::NoContractBalance) in get_contract_balance_for_gas when XELIS_ASSET is cached as None",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L3",
+      "L6"
+    ],
+    "economic_tier": "Medium-Protocol",
+    "economic_category": "Same-block contract balance cache poisoning aborting callback/tx execution",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Same-block get_contract_balance_for_asset(C, XELIS_ASSET) on a contract with no stored XEL balance prior to gas-balance lookup",
+    "estimated_exposure": "Causes Err(BlockchainError::NoContractBalance) instead of initializing (VersionedState::New, 0), aborting scheduled/block-end callbacks or TX execution",
+    "fix_phase": "P1-VM-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/156",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

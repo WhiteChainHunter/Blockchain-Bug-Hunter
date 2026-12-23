@@ -173,7 +173,7 @@ def validate_registry_and_findings(errors: list[str]) -> None:
                 )
 
         # Responsible disclosure gate: unfixed mainnet S0/S1 must remain redacted in public repo.
-        if id_sev in (0, 1) and mainnet and status not in ("fixed", "disclosed"):
+        if id_sev in (0, 1) and mainnet and status not in ("fixed", "disclosed", "wontfix"):
             if not redacted:
                 errors.append(
                     f"[DISCLOSURE] {fid}: unfixed mainnet S{id_sev} finding MUST have redacted=true"

@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-2-000182",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "src/p2p.rs & src/chain.rs: unsolicited fake DuplicateBlock / already_pending defeats IBD staller detection and spoofs verified_height",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "Medium-P2P",
+    "economic_category": "IBD staller-detection bypass & block-download slot hijacking",
+    "mainnet_reachable": true,
+    "trigger_threshold": "1 peer sending MSG_HELLO with public best_header_hash and one unsolicited 86-byte bogus MSG_BLOCK every ~10s while ignoring MSG_GET_BLOCK",
+    "estimated_exposure": "Permanently defeats staller-drop predicates while keeping top IBD scheduling priority and hijacking 16 in-flight block slots",
+    "fix_phase": "P1-P2P-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/57",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

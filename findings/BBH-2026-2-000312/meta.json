@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-2-000312",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "bins/stratum-bridge: client-selected fixed minimum difficulty (d=50) combined with valid-share budget refund and proven bypass saturates TenQ verification pool",
+  "redacted": false,
+  "target": {
+    "org": "Tenrai-Technologies-Official",
+    "repo": "tenrai",
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai",
+    "commit": "0c01efbb51b8e722c16a3d825731cb686eb8a154",
+    "chain_type": "TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L8",
+      "L9"
+    ],
+    "economic_tier": "Medium-Availability",
+    "economic_category": "Stratum Pool Verification Saturation / Honest Block Drop",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P2-Mining-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 2,
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

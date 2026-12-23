@@ -16,27 +16,29 @@
       "L3"
     ],
     "economic_tier": "High-Direct",
-    "economic_category": "Shared coverage & oracle capital conservation violation (pre-launch testnet)",
-    "mainnet_reachable": false,
+    "economic_category": "Shared coverage & oracle capital conservation violation",
+    "mainnet_reachable": true,
     "trigger_threshold": "Same-slot chain discontinue/originate transitions or ownFinal fallback",
     "estimated_exposure": "Up to 16x same-slot capital amplification in sharedPart and oracle ranking",
     "fix_phase": "P0-Hotfix + Consensus-Upgrade"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",
     "verified_at": "2026-12-21",
     "reported_at": "2026-12-21",
-    "fixed_at": null,
+    "fixed_at": "2026-12-22",
     "disclosed_at": "2026-12-21"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lunfardo314/proxima/issues/77",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "20a6f3a0b5117925641883e3be1ad6d07c19b000",
+    "fix_release": "v1.9.7",
+    "fix_release_url": "https://github.com/lunfardo314/proxima/releases/tag/v1.9.7"
   },
   "related_kill_chains": []
 }

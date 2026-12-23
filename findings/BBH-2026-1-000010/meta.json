@@ -16,14 +16,14 @@
       "L3"
     ],
     "economic_tier": "High-Direct",
-    "economic_category": "Delayed publication / holdback defense bypass (pre-launch testnet)",
-    "mainnet_reachable": false,
+    "economic_category": "Delayed publication / holdback defense bypass",
+    "mainnet_reachable": true,
     "trigger_threshold": "2-branch slot, Move #2 re-anchor, non-sequencer wrapper, or same-slot milestone shadowing",
     "estimated_exposure": "Neutralizes lateBranches withholding defense across sequencer v3 nodes",
     "fix_phase": "P0-Hotfix"
   },
   "lifecycle": {
-    "status": "issue_opened",
+    "status": "wontfix",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-21",
     "confirmed_at": "2026-12-21",

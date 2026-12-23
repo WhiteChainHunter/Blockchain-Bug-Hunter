@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000148",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "ltr-p2p: unbounded Handler::txs_requested map with O(N) disconnect retain on the single P2P handler thread",
+  "redacted": false,
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L5"
+    ],
+    "economic_tier": "Low-DoS",
+    "economic_category": "Memory growth & event-loop stutter under Sybil inv churn",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Multiple inbound peers announcing random txids at inv_bucket ceiling with disconnect churn",
+    "estimated_exposure": "~575k-690k map entries (~60-90 MB) and repeated O(N) retain scans on the single P2P thread",
+    "fix_phase": "P2-P2P-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/lataris-network/lataris/issues/19",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

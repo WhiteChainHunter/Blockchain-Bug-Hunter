@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000133",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "xelis_wallet: XSWD node_events disconnect task leak, pending-approval disconnect leak, and EncryptedStorage::search_transaction deserializing ciphertext",
+  "redacted": false,
+  "target": {
+    "org": "xelis-project",
+    "repo": "xelis-blockchain",
+    "url": "https://github.com/xelis-project/xelis-blockchain",
+    "commit": "db59b5c246ab0e40386d6c241dcd77f0aea84b10",
+    "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
+  },
+  "audit": {
+    "layers": [
+      "L10"
+    ],
+    "economic_tier": "Low-Wallet",
+    "economic_category": "Resource/memory leaks in XSWD server & broken raw transaction search",
+    "mainnet_reachable": true,
+    "trigger_threshold": "XSWD client disconnecting after node.subscribe or during approval prompt; invoking search_transaction",
+    "estimated_exposure": "Permanent JoinHandle/session leak on XSWD disconnect and always-failing search_transaction",
+    "fix_phase": "P2-Wallet-Fix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/xelis-project/xelis-blockchain/issues/157",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

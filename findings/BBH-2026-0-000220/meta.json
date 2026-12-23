@@ -1,0 +1,57 @@
+{
+  "id": "BBH-2026-0-000220",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "Encrypted S0 Critical Advisory \u2014 ABCI++ Proposal Sizing & Consensus Liveness Layer (INIT-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "INIT-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "da0e4368e73d5e6754efa3c260fd662442da880930ebe426f90fae46814f384e",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-22T09:29:18Z",
+    "unlock_after": "2026-12-29",
+    "plaintext_sha256": "6c1f304b7b7cf3291f747999a30a4e46f59ed1212edba48c41219218a175e98c",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "initia-labs",
+    "repo": "initia",
+    "url": "https://github.com/initia-labs/initia",
+    "commit": "4fbd602e218b4e902d2c62bedd5d7b1263db47d6",
+    "chain_type": "Cosmos SDK + MoveVM Hybrid L1 (ABCI++ / Enshrined Liquidity / Multi-Denom Staking, Go)"
+  },
+  "audit": {
+    "layers": [
+      "L1",
+      "L7"
+    ],
+    "economic_tier": "Critical-Direct",
+    "economic_category": "Consensus Liveness / ABCI++ PrepareProposal MaxTxBytes & Protobuf Framing Overflow",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
+    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
+    "fix_phase": "P0-Consensus-Hotfix"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-7xhx-94vq-r7ph",
+    "url": "https://github.com/initia-labs/initia/security/advisories/GHSA-7xhx-94vq-r7ph",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

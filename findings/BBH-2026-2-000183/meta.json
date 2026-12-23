@@ -1,0 +1,43 @@
+{
+  "id": "BBH-2026-2-000183",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "src/ecash/session.rs: incomplete TOCTOU re-validation of guardian_urls and syntax-only DNS check in EcashSession::auto_join_token_gateway",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L9",
+      "L10"
+    ],
+    "economic_tier": "Medium-Wallet",
+    "economic_category": "SSRF guard bypass via TOCTOU guardian URL substitution or private-IP DNS",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Malicious HTTPS gateway embedded in untrusted scashA... token returning internal guardian_urls on join request #2, or public hostname resolving to RFC1918/loopback",
+    "estimated_exposure": "Persists and contacts internal/loopback/metadata URLs from the wallet on token receive and subsequent syncs",
+    "fix_phase": "P1-Wallet-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/57",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

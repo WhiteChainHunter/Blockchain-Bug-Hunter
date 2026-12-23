@@ -1,0 +1,45 @@
+{
+  "id": "BBH-2026-1-000307",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "traidag/tsp2 + node/private_stage: Tsp2ArtifactError::Anchor misclassification in Tsp2AdmittedEnter::admit runs ML-DSA-65 checks before schedule limits and ignores invalid signatures with zero peer penalty",
+  "redacted": false,
+  "target": {
+    "org": "Tenrai-Technologies-Official",
+    "repo": "tenrai",
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai",
+    "commit": "0c01efbb51b8e722c16a3d825731cb686eb8a154",
+    "chain_type": "TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L6",
+      "L7",
+      "L8"
+    ],
+    "economic_tier": "High-DoS",
+    "economic_category": "Unpenalized P2P Private-Lane CPU & Mutex Exhaustion",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P1-Network-Hardening"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 2,
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

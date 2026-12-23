@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-0-000305",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "node/p2p/validator_address: legacy testnet MAX_DIGEST_ENTRIES (128) & u8 length overflow panic (panic = abort) break discovery above 128 validators and deterministically abort every node at 256 validators",
+  "redacted": false,
+  "target": {
+    "org": "Tenrai-Technologies-Official",
+    "repo": "tenrai",
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai",
+    "commit": "0c01efbb51b8e722c16a3d825731cb686eb8a154",
+    "chain_type": "TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust)"
+  },
+  "audit": {
+    "layers": [
+      "L7",
+      "L8"
+    ],
+    "economic_tier": "Critical-Direct",
+    "economic_category": "Network-Wide Node Termination (SIGABRT) & Validator Discovery Failure",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "estimated_exposure": "Publicly disclosed via upstream issue \u2014 see defensive advisory REPORT.md",
+    "fix_phase": "P0-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-23"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "issue_number": 2,
+    "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

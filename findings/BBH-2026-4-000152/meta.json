@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-4-000152",
+  "severity": 4,
+  "severity_label": "Info",
+  "title": "ltr-consensus / docs/SPEC.md: three minor specification vs implementation discrepancies (Params::subsidy(0), [DIFF-1] bit-width note, [POW-1] negative/zero error variant)",
+  "redacted": false,
+  "target": {
+    "org": "lataris-network",
+    "repo": "lataris",
+    "url": "https://github.com/lataris-network/lataris",
+    "commit": "30b7fd23e0847b121b5dc3309218edd60523a5a6",
+    "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
+  },
+  "audit": {
+    "layers": [
+      "L1"
+    ],
+    "economic_tier": "Informational",
+    "economic_category": "SPEC.md alignment & public library API clarity (no consensus exploit)",
+    "mainnet_reachable": false,
+    "trigger_threshold": "External callers invoking Params::subsidy(0) or re-implementing from docs/SPEC.md",
+    "estimated_exposure": "Zero consensus impact; avoids re-implementation confusion",
+    "fix_phase": "P3-Docs-Cleanup"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/lataris-network/lataris/issues/20",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

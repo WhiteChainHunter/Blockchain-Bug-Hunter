@@ -1,0 +1,42 @@
+{
+  "id": "BBH-2026-3-000185",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "gui/src/wallet_store.rs: GUI wallet deletion leaves behind <wallet>.ecash/ sidecar directory containing plaintext meta.json and activity.json",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L10"
+    ],
+    "economic_tier": "Low-Privacy",
+    "economic_category": "Orphaned plaintext eCash transaction metadata remaining on disk after wallet deletion",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Deleting a wallet via Desktop GUI Dialog::DeleteWallet after using eCash",
+    "estimated_exposure": "Plaintext mint URLs, amounts, memos, timestamps, and L1 txids remain on disk after user deletes wallet",
+    "fix_phase": "P2-Wallet-Hygiene"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/58",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

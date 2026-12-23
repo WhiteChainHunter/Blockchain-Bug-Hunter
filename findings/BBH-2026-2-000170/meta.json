@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-2-000170",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "warthog-core: BodyView::merkle_root() called before BodyView::valid() (SIGABRT/uninitialized read) & uninitialized stack read in GET /tools/janushash_number/:headerhex",
+  "redacted": false,
+  "target": {
+    "org": "warthog-network",
+    "repo": "core",
+    "url": "https://github.com/warthog-network/core",
+    "commit": "96faef49d44a7f70a7b6e785bd54c237241f7a6e",
+    "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
+  },
+  "audit": {
+    "layers": [
+      "L2",
+      "L4",
+      "L10"
+    ],
+    "economic_tier": "Medium-Memory",
+    "economic_category": "Check-order assert crash, uninitialized stack read & non-canonical v2 0-tx body encoding",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Submitting PoW-valid header + invalid body to /chain/append, or malformed hex to public GET /tools/janushash_number/:headerhex",
+    "estimated_exposure": "SIGABRT in append_mined_block, uninitialized 80B stack hash + double callback on public API, and 2 valid v2 encodings for 0-tx blocks",
+    "fix_phase": "P1-API-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/warthog-network/core/issues/79",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

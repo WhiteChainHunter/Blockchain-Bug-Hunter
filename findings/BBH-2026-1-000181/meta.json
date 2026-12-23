@@ -1,0 +1,44 @@
+{
+  "id": "BBH-2026-1-000181",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "src/chain.rs & src/p2p.rs: unpenalized off-lock SQIsign verification CPU DoS amplification via two distinct replay vectors (MSG_TX_BUMP & non-standard multisig pubkey)",
+  "redacted": false,
+  "target": {
+    "org": "scruple-money",
+    "repo": "scruple",
+    "url": "https://github.com/scruple-money/scruple",
+    "commit": "10c44fbd9c0508be8382b29768a9abc59e3dbdec",
+    "chain_type": "Post-Quantum UTXO L1 PoW (RandomX + LWMA-60) / SQIsign / Multisig Vaults / eCash"
+  },
+  "audit": {
+    "layers": [
+      "L2",
+      "L5",
+      "L8"
+    ],
+    "economic_tier": "High-Direct",
+    "economic_category": "Zero-penalty remote SQIsign CPU saturation DoS",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Replaying unauthorized MSG_TX_BUMP lacking shrink proof or validly signed v2 multisig MSG_TX_FLUFF containing 1 invalid non-signing cosigner pubkey",
+    "estimated_exposure": "Up to 256 full SQIsign tx verifications per 10s per conn (x4 conns/IP = ~102/s/IP) indefinitely with zero ban score",
+    "fix_phase": "P0-Mempool-Hotfix"
+  },
+  "lifecycle": {
+    "status": "disclosed",
+    "disclosure_mode": "public_issue",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-22",
+    "reported_at": "2026-12-22",
+    "fixed_at": null,
+    "disclosed_at": "2026-12-22"
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "url": "https://github.com/scruple-money/scruple/issues/56",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
