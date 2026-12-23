@@ -12,16 +12,34 @@
   const STATUSES = [
     { code: "fixed", label: "Fixed", color: "#15803d" },
     { code: "acknowledged", label: "Acknowledged", color: "#0f766e" },
+    { code: "pvr_submitted", label: "PVR Submitted", color: "#1d4ed8" },
     { code: "reported_private", label: "Private", color: "#111111" },
     { code: "embargoed", label: "Embargoed", color: "#57534e" },
     { code: "issue_opened", label: "Issue Opened", color: "#ca8a04" },
-    { code: "verified", label: "Verified", color: "#1d4ed8" },
+    { code: "verified", label: "Verified", color: "#475569" },
     { code: "disclosed", label: "Disclosed", color: "#16a34a" },
     { code: "wontfix", label: "Intended", color: "#94a3b8" },
     { code: "false_positive", label: "False Positive", color: "#78716c" },
   ];
 
   const STATUS_LABELS = Object.fromEntries(STATUSES.map((s) => [s.code, s.label]));
+
+  const GHSA_RE = /GHSA-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{4}/i;
+
+  function isPrivateAdvisory(f) {
+    const up = (f && f.upstream) || {};
+    if (up.advisory_public === true) return false;
+    if (up.pvr_submitted === true || up.channel === "github_private_advisory") return true;
+    const url = String(up.url || "");
+    return url.includes("/security/advisories/") || GHSA_RE.test(url);
+  }
+
+  function getEffectiveStatus(f) {
+    const raw = (f && f.lifecycle && f.lifecycle.status) || "";
+    if (raw === "pvr_submitted") return "pvr_submitted";
+    if (raw === "reported_private" && isPrivateAdvisory(f)) return "pvr_submitted";
+    return raw;
+  }
 
   const PROJECT_META = {
     "lunfardo314/proxima": { ticker: "PROX", name: "Proxima", icon: "./icons/prox.svg" },
@@ -235,6 +253,9 @@
     if (status === "acknowledged") {
       return `<span class="pill pill-ack">${esc(text)}</span>`;
     }
+    if (status === "pvr_submitted") {
+      return `<span class="pill pill-pvr">PVR Submitted</span>`;
+    }
     if (status === "embargoed") {
       return `<span class="pill pill-embargo">${esc(text)}</span>`;
     }
@@ -274,6 +295,7 @@
     const fixed = s.fixed_or_disclosed || 0;
     const fixedOnly = s.fixed ?? findings.filter((f) => f.lifecycle && f.lifecycle.status === "fixed").length;
     const ackOnly = s.acknowledged ?? findings.filter((f) => f.lifecycle && f.lifecycle.status === "acknowledged").length;
+    const pvrOnly = s.pvr_submitted ?? findings.filter((f) => getEffectiveStatus(f) === "pvr_submitted").length;
     const embargo = s.embargoed_private || 0;
 
     const synced = (data.generated_at || "").replace("T", " ").replace("Z", " UTC");
@@ -281,6 +303,7 @@
     const summaryParts = [`${s.total_projects} projects`, `${total} findings`, `${mainnetCount} mainnet`];
     if (fixedOnly > 0) summaryParts.push(`${fixedOnly} fixed`);
     if (ackOnly > 0) summaryParts.push(`${ackOnly} acknowledged`);
+    if (pvrOnly > 0) summaryParts.push(`${pvrOnly} PVR submitted`);
     document.getElementById("head-summary").textContent = summaryParts.join(" · ");
 
     document.getElementById("kpi-projects").textContent = s.total_projects;
@@ -340,7 +363,7 @@
     const denom = Math.max(findings.length, 1);
     const counts = {};
     findings.forEach((f) => {
-      const st = (f.lifecycle && f.lifecycle.status) || "";
+      const st = getEffectiveStatus(f);
       counts[st] = (counts[st] || 0) + 1;
     });
 
@@ -469,7 +492,7 @@
   function matchesBaseFilters(f, ignoreSeverity, ignoreProject) {
     if (!ignoreSeverity && state.severities.size > 0 && !state.severities.has(String(f.severity))) return false;
     if (!ignoreProject && state.project !== "" && `${f.target.org}/${f.target.repo}` !== state.project) return false;
-    if (state.status !== "" && f.lifecycle.status !== state.status) return false;
+    if (state.status !== "" && getEffectiveStatus(f) !== state.status) return false;
     if (state.scope === "sealed" && !(f.redacted || (f.encryption && f.encryption.sealed))) return false;
     if (state.scope === "resolved" && !["fixed", "disclosed"].includes(f.lifecycle.status)) return false;
     const q = state.search.trim().toLowerCase();
@@ -608,10 +631,12 @@
 
     const fixedCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "fixed").length;
     const ackCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "acknowledged").length;
+    const pvrCount = pFindings.filter((f) => getEffectiveStatus(f) === "pvr_submitted").length;
     const fpCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "false_positive").length;
     const outcomeBadges = [
       fixedCount > 0 ? `<span class="pill pill-fixed">Fixed: ${fixedCount}</span>` : "",
       ackCount > 0 ? `<span class="pill pill-ack">Ack: ${ackCount}</span>` : "",
+      pvrCount > 0 ? `<span class="pill pill-pvr">PVR: ${pvrCount}</span>` : "",
       fpCount > 0 ? `<span class="pill pill-fp">FP: ${fpCount}</span>` : "",
     ].filter(Boolean).join("");
     const badges = (counts
@@ -801,9 +826,7 @@
     } else if (state.sortKey === "mainnet") {
       cmp = Number(Boolean(b.audit && b.audit.mainnet_reachable)) - Number(Boolean(a.audit && a.audit.mainnet_reachable));
     } else if (state.sortKey === "status") {
-      cmp = String((a.lifecycle && a.lifecycle.status) || "").localeCompare(
-        String((b.lifecycle && b.lifecycle.status) || "")
-      );
+      cmp = getEffectiveStatus(a).localeCompare(getEffectiveStatus(b));
     } else {
       cmp = a.id.localeCompare(b.id);
     }
@@ -934,10 +957,18 @@
         const encLink = isSealed
           ? ` · <a href="${REPO_BLOB}/findings/${encodeURIComponent(f.id)}/REPORT.enc.json" target="_blank" rel="noopener">Ciphertext</a>`
           : "";
-        const upLabel = (f.upstream && f.upstream.channel === "github_private_advisory") ? "Advisory ↗" : "Issue ↗";
-        const upstreamLink = f.upstream && f.upstream.url
-          ? ` · <a href="${esc(f.upstream.url)}" target="_blank" rel="noopener">${upLabel}</a>`
+        const effStatus = getEffectiveStatus(f);
+        const isPvr = isPrivateAdvisory(f);
+        const rawUpUrl = (f.upstream && f.upstream.url) || "";
+        const safeUpUrl = (!isPvr && rawUpUrl && !rawUpUrl.includes("/security/advisories/") && !GHSA_RE.test(rawUpUrl))
+          ? rawUpUrl
           : "";
+        const upLabel = (f.upstream && f.upstream.channel === "security_email") ? "Portal ↗" : "Issue ↗";
+        const upstreamLink = safeUpUrl
+          ? ` · <a href="${esc(safeUpUrl)}" target="_blank" rel="noopener">${upLabel}</a>`
+          : isPvr
+            ? ` · <span class="link-pvr" title="Submitted via GitHub Private Vulnerability Reporting (GHSA withheld)">PVR</span>`
+            : "";
         const fixCommit = f.upstream && f.upstream.fix_commit;
         const fixRelease = f.upstream && f.upstream.fix_release;
         const fixReleaseUrl = f.upstream && f.upstream.fix_release_url;
@@ -958,7 +989,7 @@
             <td class="col-proj"><a class="proj-cell-link" href="${esc(f.target.url)}" target="_blank" rel="noopener" title="${esc(pm.ticker)} · ${esc(pm.name)} (${esc(f.target.org)}/${esc(f.target.repo)})">${projectIconHtml(pm, "proj-ico-sm")}<span class="proj-cell-ticker">${esc(pm.ticker)}</span><span class="proj-cell-name">${esc(pm.name)}</span></a></td>
             <td class="col-summary">${titleCell}</td>
             <td class="cell-center">${mainnet}</td>
-            <td class="col-status">${statusPill(f.lifecycle.status, f.redacted)}</td>
+            <td class="col-status">${statusPill(effStatus, f.redacted)}</td>
             <td class="cell-right">
               <a href="${reportUrl}" target="_blank" rel="noopener">Report</a>${encLink}${upstreamLink}${fixLink}
             </td>

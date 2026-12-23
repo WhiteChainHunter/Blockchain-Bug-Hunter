@@ -3,9 +3,14 @@
 
 from __future__ import annotations
 
+import copy
 import datetime
 import json
+import re
 from pathlib import Path
+
+GHSA_RE = re.compile(r"GHSA-[a-z0-9]{4}-[a-z0-9]{4}-[a-z0-9]{4}", re.IGNORECASE)
+PRIVATE_ADVISORY_KEYS = ("ghsa_id", "mirror_ghsa_id", "mirror_ghsa_url", "prior_ghsa_id")
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_DIR = REPO_ROOT / "registry"
@@ -132,6 +137,34 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def is_private_advisory(finding: dict) -> bool:
+    up = finding.get("upstream") or {}
+    if up.get("advisory_public") is True:
+        return False
+    if up.get("pvr_submitted") is True or up.get("channel") == "github_private_advisory":
+        return True
+    url = str(up.get("url") or "")
+    return "/security/advisories/" in url or bool(GHSA_RE.search(url))
+
+
+def sanitize_finding_for_site(finding: dict) -> dict:
+    """Return a public-safe finding copy for docs/data.json without private GHSA identifiers."""
+    sf = copy.deepcopy(finding)
+    up = sf.get("upstream")
+    if isinstance(up, dict):
+        pvr = is_private_advisory(sf)
+        for k in PRIVATE_ADVISORY_KEYS:
+            up.pop(k, None)
+        if pvr:
+            up["url"] = None
+            up["pvr_submitted"] = True
+        else:
+            url = str(up.get("url") or "")
+            if "/security/advisories/" in url or GHSA_RE.search(url):
+                up["url"] = None
+    return sf
+
+
 def main() -> None:
     projects_data = json.loads((REGISTRY_DIR / "projects.json").read_text(encoding="utf-8"))
     findings_data = json.loads((REGISTRY_DIR / "findings.json").read_text(encoding="utf-8"))
@@ -160,6 +193,8 @@ def main() -> None:
             if layer in layer_counts:
                 layer_counts[layer] += 1
 
+    site_findings = [sanitize_finding_for_site(f) for f in findings]
+
     site_payload = {
         "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
@@ -174,6 +209,12 @@ def main() -> None:
             "acknowledged": sum(
                 1 for f in findings if f["lifecycle"]["status"] == "acknowledged"
             ),
+            "pvr_submitted": sum(
+                1
+                for f in findings
+                if f["lifecycle"]["status"] == "pvr_submitted"
+                or (f["lifecycle"]["status"] == "reported_private" and is_private_advisory(f))
+            ),
             "false_positive": sum(
                 1 for f in findings if f["lifecycle"]["status"] == "false_positive"
             ),
@@ -183,7 +224,7 @@ def main() -> None:
             "embargoed_private": sum(1 for f in findings if f.get("redacted")),
         },
         "projects": projects,
-        "findings": findings,
+        "findings": site_findings,
         "sponsors": sponsors,
     }
     (DOCS_DIR / "data.json").write_text(json.dumps(site_payload, indent=2) + "\n", encoding="utf-8")

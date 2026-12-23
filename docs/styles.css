@@ -1134,11 +1134,13 @@ a:hover {
 .pill-ok { background: #dcfce7; color: #14532d; border: 1px solid #15803d; }
 .pill-fixed { background: var(--emerald); color: #ffffff; border: 1px solid var(--ink); }
 .pill-ack { background: #ccfbf1; color: #115e59; border: 1px solid #0f766e; }
+.pill-pvr { background: #dbeafe; color: #1e3a8a; border: 1px solid #1d4ed8; }
 .pill-priv { background: var(--ink); color: var(--yellow); border: 1px solid var(--ink); }
 .pill-status-priv { background: #eceae2; color: var(--ink); border: 1px solid var(--ink); }
 .pill-embargo { background: #fef2f2; color: #991b1b; border: 1px solid #dc2626; }
 .pill-neutral { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border-soft); }
 .pill-fp { background: #f5f5f4; color: #78716c; border: 1px dashed #a8a29e; }
+.link-pvr { color: #1e3a8a; font-weight: 700; cursor: default; }
 a.fix-link { color: var(--emerald); font-weight: 700; text-decoration-color: #86efac; }
 a.fix-link:hover { color: #14532d; text-decoration-color: var(--emerald); }
 
