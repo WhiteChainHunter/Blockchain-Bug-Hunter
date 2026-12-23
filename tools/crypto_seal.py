@@ -265,7 +265,7 @@ def main() -> None:
     p_seal.add_argument("--input", required=True)
     p_seal.add_argument("--output", required=True)
     p_seal.add_argument("--unlock-after", required=True)
-    p_seal.add_argument("--window-days", type=int, default=7)
+    p_seal.add_argument("--window-days", type=int, default=15)
     p_seal.set_defaults(func=cmd_seal)
 
     p_un = sub.add_parser("unlock", help="Decrypt and verify a single sealed finding")

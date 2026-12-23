@@ -1,6 +1,6 @@
 # [{{ID}}] Redacted Security Advisory ({{SEVERITY_LABEL}})
 
-> **Coordinated Responsible Disclosure**: Because this verified finding is rated **S{{SEVERITY}} ({{SEVERITY_LABEL}})** and is reachable on live mainnet, technical root-cause details, affected code lines, and reproduction tests are withheld from public view under our [Responsible Disclosure Policy](../../DISCLOSURE_POLICY.md) until an official patch is released or the 90-day disclosure window elapses.
+> **Coordinated Responsible Disclosure**: Because this verified finding is rated **S{{SEVERITY}} ({{SEVERITY_LABEL}})** and is reachable on live mainnet, technical root-cause details, affected code lines, and reproduction tests are withheld from public view under our [Responsible Disclosure Policy](../../DISCLOSURE_POLICY.md) until an official patch is released or the 15-day default (or extended coordinated) disclosure window elapses.
 
 | Field | Value |
 | :--- | :--- |

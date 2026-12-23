@@ -923,7 +923,7 @@
         const sev = SEVERITIES[f.severity] || SEVERITIES[4];
         const isSealed = Boolean(f.encryption && f.encryption.sealed);
         const titleCell = isSealed
-          ? `<span class="pill pill-priv">Encrypted · ${esc(f.encryption.unlock_after || "7d")}</span> ${esc(f.title)}`
+          ? `<span class="pill pill-priv">Encrypted · ${esc(f.encryption.unlock_after || "15d")}</span> ${esc(f.title)}`
           : f.redacted
             ? `<span class="pill pill-priv">Redacted</span> ${esc(f.title)}`
             : esc(f.title);

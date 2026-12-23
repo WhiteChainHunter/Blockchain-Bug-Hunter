@@ -1,6 +1,6 @@
-# [{{ID}}] Encrypted Security Advisory (`{{KEY_ID}}` · 7-Day Disclosure Window)
+# [{{ID}}] Encrypted Security Advisory (`{{KEY_ID}}` · {{WINDOW_DAYS}}-Day Disclosure Window)
 
-> **Time-Locked Transparent Disclosure**: This verified **S{{SEVERITY}} ({{SEVERITY_LABEL}})** finding has been privately submitted to upstream maintainers with a **7-day coordinated disclosure window** (unlockable on or after **{{UNLOCK_AFTER}}**). Rather than leaving an empty placeholder, the full technical advisory is published below as an authenticated **AES-256-GCM** ciphertext encrypted under a 128-byte symmetric key (`{{KEY_ID}}`) with a verifiable SHA-256 plaintext commitment. Once the 7-day window elapses (or upstream releases a patch), releasing the key transparently unlocks the exact original advisory committed on {{DATE}}.
+> **Time-Locked Transparent Disclosure**: This verified **S{{SEVERITY}} ({{SEVERITY_LABEL}})** finding has been privately submitted to upstream maintainers with a **{{WINDOW_DAYS}}-day coordinated disclosure window** (15-day default, extendable case-by-case; unlockable on or after **{{UNLOCK_AFTER}}**). Rather than leaving an empty placeholder, the full technical advisory is published below as an authenticated **AES-256-GCM** ciphertext encrypted under a 128-byte symmetric key (`{{KEY_ID}}`) with a verifiable SHA-256 plaintext commitment. Once the disclosure window elapses (or upstream releases a patch), releasing the key transparently unlocks the exact original advisory committed on {{DATE}}.
 
 ## Advisory Metadata
 
@@ -13,7 +13,7 @@
 | **Audit Layer(s)** | {{LAYERS}} |
 | **Mainnet Reachable** | {{MAINNET_REACHABLE}} |
 | **Disclosure Channel** | Private Coordinated Disclosure (`{{CHANNEL}}`) |
-| **Disclosure Window** | **7 days** (Sealed `{{SEALED_AT}}` → Unlockable `{{UNLOCK_AFTER}}`) |
+| **Disclosure Window** | **{{WINDOW_DAYS}} days** (Sealed `{{SEALED_AT}}` → Unlockable `{{UNLOCK_AFTER}}`) |
 | **Current Status** | `{{STATUS}}` |
 | **Upstream Advisory** | {{UPSTREAM_REF}} |
 

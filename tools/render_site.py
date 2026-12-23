@@ -15,20 +15,15 @@ README_PATH = REPO_ROOT / "README.md"
 BEGIN_MARKER = "<!-- BEGIN_AUTO_DASHBOARD -->"
 END_MARKER = "<!-- END_AUTO_DASHBOARD -->"
 
-SEV_BADGE = {
-    0: "`S0` Critical",
-    1: "`S1` High",
-    2: "`S2` Medium",
-    3: "`S3` Low",
-    4: "`S4` Info",
-}
-
 
 def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
     counts = {i: 0 for i in range(5)}
     fixed_only = 0
     ack_only = 0
-    resolved_count = 0
+    fp_only = 0
+    sealed_total = 0
+    by_project: dict[tuple[str, str], list[dict]] = {}
+
     for f in findings:
         sev = int(f["severity"])
         counts[sev] = counts.get(sev, 0) + 1
@@ -37,16 +32,24 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
             fixed_only += 1
         elif st == "acknowledged":
             ack_only += 1
-        if st in ("fixed", "disclosed"):
-            resolved_count += 1
+        elif st == "false_positive":
+            fp_only += 1
+        if (f.get("encryption") or {}).get("sealed") or f.get("redacted"):
+            sealed_total += 1
+        key = (f["target"]["org"], f["target"]["repo"])
+        by_project.setdefault(key, []).append(f)
+
+    fp_note = f" · **{fp_only}** false positive" if fp_only > 0 else ""
 
     lines = [
         BEGIN_MARKER,
-        "## Live Audit & Findings Dashboard",
+        "## Live Audit Summary",
         "",
-        "| Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed (Official) | Acknowledged | Fixed / Disclosed |",
+        "| Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |",
         "| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
-        f"| **{len(projects)}** | **{len(findings)}** | **{counts[0]}** | **{counts[1]}** | **{counts[2]}** | **{counts[3]}** | **{counts[4]}** | **{fixed_only}** | **{ack_only}** | **{resolved_count}** |",
+        f"| **{len(projects)}** | **{len(findings)}** | **{counts[0]}** | **{counts[1]}** | **{counts[2]}** | **{counts[3]}** | **{counts[4]}** | **{fixed_only}** | **{ack_only}** | **{sealed_total}** |",
+        "",
+        f"> Browse, search, and filter all **{len(findings)} findings** (including per-commit fix links{fp_note}) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).",
         "",
         "### Audited Protocols",
         "",
@@ -56,69 +59,76 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
         lines.append("*No protocols published yet. Audits are added after human review and offline verification.*")
     else:
         lines.extend([
-            "| Protocol | Chain Type | Audited Commit | Repo Updated | Audit Date | Status | Report / Official Fix |",
-            "| :--- | :--- | :---: | :---: | :---: | :---: | :--- |",
+            "| Protocol | Commit | Findings | Status / Disclosure | Report & Fix |",
+            "| :--- | :---: | :---: | :--- | :--- |",
         ])
         for p in projects:
             repo_link = f"[{p['org']}/{p['repo']}]({p['url']})"
-            short_sha = p["audited_commit"][:10]
-            repo_upd = p.get("repo_updated_at") or "—"
+            short_sha = p["audited_commit"][:8]
+            pf = by_project.get((p["org"], p["repo"]), [])
+            total = len(pf)
+            s0 = sum(1 for x in pf if int(x["severity"]) == 0)
+            s1 = sum(1 for x in pf if int(x["severity"]) == 1)
+            sev_bits = []
+            if s0:
+                sev_bits.append(f"S0:{s0}")
+            if s1:
+                sev_bits.append(f"S1:{s1}")
+            findings_cell = f"**{total}** (`{' '.join(sev_bits)}`)" if sev_bits else f"**{total}**"
+
+            p_fixed = sum(1 for x in pf if x["lifecycle"]["status"] == "fixed")
+            p_ack = sum(1 for x in pf if x["lifecycle"]["status"] == "acknowledged")
+            p_fp = sum(1 for x in pf if x["lifecycle"]["status"] == "false_positive")
+            p_wontfix = sum(1 for x in pf if x["lifecycle"]["status"] == "wontfix")
+            p_sealed = [x for x in pf if (x.get("encryption") or {}).get("sealed")]
+            p_redacted_unsealed = [
+                x for x in pf if x.get("redacted") and not (x.get("encryption") or {}).get("sealed")
+            ]
+
+            status_parts = []
+            if p_fixed:
+                status_parts.append(f"**{p_fixed} Fixed**")
+            if p_ack:
+                status_parts.append(f"{p_ack} Ack")
+            if p_fp:
+                status_parts.append(f"{p_fp} FP")
+            if p_wontfix:
+                status_parts.append(f"{p_wontfix} Intended")
+            if p_sealed:
+                unlock_dates = sorted({
+                    str((x.get("encryption") or {}).get("unlock_after") or "15d")
+                    for x in p_sealed
+                })
+                date_str = ", ".join(unlock_dates)
+                if len(p_sealed) == total:
+                    status_parts.append(f"Sealed (`{date_str}`)")
+                else:
+                    status_parts.append(f"{len(p_sealed)} Sealed (`{date_str}`)")
+            elif p_redacted_unsealed:
+                status_parts.append(f"{len(p_redacted_unsealed)} Redacted")
+            if not status_parts:
+                status_parts.append("Public")
+
             report_cell = (
-                f"[Audit Report](./{p['audit_report_path']})"
+                f"[Report](./{p['audit_report_path']})"
                 if p.get("audit_report_path")
                 else "In Progress"
             )
             if p.get("fix_release") and p.get("fix_release_url"):
                 report_cell += f" · [Fix `{p['fix_release']}`]({p['fix_release_url']})"
+
             lines.append(
-                f"| {repo_link} | {p['chain_type']} | `{short_sha}` | {repo_upd} | {p['audited_at']} | `{p['status']}` | {report_cell} |"
+                f"| {repo_link} | `{short_sha}` | {findings_cell} | {' · '.join(status_parts)} | {report_cell} |"
             )
 
-    lines.extend(["", "### Verified Findings Index", ""])
-    if not findings:
-        lines.append("*No findings published yet.*")
-    else:
-        lines.extend([
-            "| ID | Severity | Protocol | Layer(s) | Mainnet | Disclosure | Status | Upstream |",
-            "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |",
-        ])
-        for f in sorted(findings, key=lambda x: x["id"]):
-            fid = f["id"]
-            sev = SEV_BADGE[int(f["severity"])]
-            proto = f"{f['target']['org']}/{f['target']['repo']}"
-            layers = ", ".join(f["audit"]["layers"]) or "—"
-            mainnet = "Yes" if f["audit"]["mainnet_reachable"] else "No"
-            enc = f.get("encryption") or {}
-            if enc.get("sealed"):
-                disc = f"Encrypted (`{enc.get('key_id', 'SEALED')}` · {enc.get('unlock_after', '7d')})"
-            elif f.get("redacted"):
-                disc = "Redacted (Private)"
-            else:
-                disc = "Public"
-            status = f"`{f['lifecycle']['status']}`"
-            up = f["upstream"]
-            up_url = up.get("url")
-            up_parts = []
-            if up_url:
-                up_parts.append(f"[Link]({up_url})")
-            fix_commit = up.get("fix_commit")
-            fix_release = up.get("fix_release")
-            fix_release_url = up.get("fix_release_url")
-            if fix_commit:
-                fix_label = (
-                    f"Fix `{fix_release}` (`{fix_commit[:7]}`)"
-                    if fix_release
-                    else f"Fix `{fix_commit[:7]}`"
-                )
-                up_parts.append(f"[{fix_label}]({f['target']['url']}/commit/{fix_commit})")
-            elif fix_release_url:
-                up_parts.append(f"[Fix `{fix_release or 'Release'}`]({fix_release_url})")
-            upstream = " · ".join(up_parts) if up_parts else "Pending"
-            lines.append(
-                f"| [`{fid}`](./findings/{fid}/REPORT.md) | {sev} | `{proto}` | {layers} | {mainnet} | {disc} | {status} | {upstream} |"
-            )
-
-    lines.extend(["", END_MARKER])
+    lines.extend([
+        "",
+        "### Full Findings Index",
+        "",
+        "To keep this README concise as coverage scales, the full per-finding table is maintained in the **[Interactive Dashboard](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)**, per-protocol `AUDIT_REPORT.md` files under [`audits/`](./audits/), individual dossiers under [`findings/`](./findings/), and [`registry/findings.json`](./registry/findings.json).",
+        "",
+        END_MARKER,
+    ])
     return "\n".join(lines)
 
 
