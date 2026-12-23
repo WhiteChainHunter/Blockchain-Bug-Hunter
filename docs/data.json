@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:04:58Z",
+  "generated_at": "2026-12-23T17:28:38Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 41,
@@ -25,7 +25,7 @@
     },
     "fixed": 33,
     "acknowledged": 33,
-    "pvr_submitted": 534,
+    "pvr_submitted": 563,
     "false_positive": 1,
     "fixed_or_disclosed": 157,
     "embargoed_private": 691
@@ -36294,7 +36294,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36303,10 +36303,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36347,7 +36348,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36356,10 +36357,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36400,7 +36402,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36409,10 +36411,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36453,7 +36456,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36462,10 +36465,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36506,7 +36510,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36515,10 +36519,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36559,7 +36564,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36568,10 +36573,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36612,7 +36618,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36621,10 +36627,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36665,7 +36672,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36674,10 +36681,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36718,7 +36726,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36727,10 +36735,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36771,7 +36780,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36780,10 +36789,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36824,7 +36834,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36833,10 +36843,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36877,7 +36888,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36886,10 +36897,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36930,7 +36942,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36939,10 +36951,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -36983,7 +36996,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -36992,10 +37005,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37036,7 +37050,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37045,10 +37059,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37089,7 +37104,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37098,10 +37113,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37142,7 +37158,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37151,10 +37167,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37195,7 +37212,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37204,10 +37221,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37248,7 +37266,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37257,10 +37275,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37301,7 +37320,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37310,10 +37329,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37354,7 +37374,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37363,10 +37383,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37407,7 +37428,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37416,10 +37437,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37460,7 +37482,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37469,10 +37491,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37513,7 +37536,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37522,10 +37545,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37566,7 +37590,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37575,10 +37599,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37619,7 +37644,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37628,10 +37653,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37672,7 +37698,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37681,10 +37707,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37725,7 +37752,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37734,10 +37761,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -37778,7 +37806,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
@@ -37787,10 +37815,11 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "channel": "github_private_advisory",
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },

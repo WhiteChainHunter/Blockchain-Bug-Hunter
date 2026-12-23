@@ -35,7 +35,7 @@
   },
   "lifecycle": {
     "status": "reported_private",
-    "disclosure_mode": "encrypted_embargo",
+    "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
@@ -44,9 +44,9 @@
     "disclosed_at": null
   },
   "upstream": {
-    "channel": "github_issue",
+    "channel": "github_private_advisory",
     "ghsa_id": null,
-    "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+    "url": null,
     "fix_pr": null,
     "fix_commit": null
   },
