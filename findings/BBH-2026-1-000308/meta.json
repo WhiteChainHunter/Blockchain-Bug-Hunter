@@ -24,13 +24,13 @@
     "fix_phase": "P1-Consensus-Upgrade"
   },
   "lifecycle": {
-    "status": "disclosed",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-23",
-    "fixed_at": null,
+    "fixed_at": "2026-12-23",
     "disclosed_at": "2026-12-23"
   },
   "upstream": {
@@ -38,7 +38,9 @@
     "issue_number": 2,
     "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+    "fix_release": "v0.1.1",
+    "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
   },
   "related_kill_chains": []
 }

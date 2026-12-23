@@ -1,5 +1,7 @@
 # [BBH-2026-2-000310] traidag/daa: asymmetric zero-block non-decay (contribution(0) == 0) combined with 4x FULL_RUN_EXTRA_GAIN enables prolonged difficulty freeze and throughput starvation after hashrate spikes
 
+> **Resolution Status — False Positive (By Design for PoUW)**: Closed as `false_positive`. Upstream confirmed on [Tenrai-Technologies-Official/tenrai#2](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) that the asymmetric zero-block non-decay behavior in `traidag/daa` is intentional by design to support the upcoming Proof of Useful Work (PoUW) architecture.
+
 > **Defensive Security Notice**: Purely defensive white-box audit advisory for `Tenrai-Technologies-Official/tenrai` (`v0.1.0-mainnet.20261217`, commit `0c01efbb51`). Disclosed via bundled upstream GitHub Issue [Tenrai-Technologies-Official/tenrai#2](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) because GitHub Private Vulnerability Reporting (PVR) and `SECURITY.md` are not enabled on the repository. Contains only root-cause analysis, invariant verification, and concrete remediation guidance — no exploit scripts or attack payloads.
 
 ## Summary
@@ -12,6 +14,7 @@
 | **Pinned Commit** | `0c01efbb51b8e722c16a3d825731cb686eb8a154` (`v0.1.0-mainnet.20261217`) |
 | **Audit Layer(s)** | `L1, L3` |
 | **Mainnet Reachable** | Yes |
+| **Lifecycle Status** | `false_positive` *(Intentional DAA behavior for upcoming PoUW system)* |
 | **Upstream Channel** | `github_issue` ([Tenrai-Technologies-Official/tenrai#2](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2)) |
 
 ## Affected Code

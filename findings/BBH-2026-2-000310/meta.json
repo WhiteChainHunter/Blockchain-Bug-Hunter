@@ -24,7 +24,7 @@
     "fix_phase": "P2-Protocol-Tuning"
   },
   "lifecycle": {
-    "status": "disclosed",
+    "status": "false_positive",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",

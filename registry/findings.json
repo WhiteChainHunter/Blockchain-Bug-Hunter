@@ -2091,13 +2091,13 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -2105,7 +2105,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -2136,13 +2138,13 @@
         "fix_phase": "P0-Consensus-Upgrade"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -2150,7 +2152,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -2180,13 +2184,13 @@
         "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -2194,7 +2198,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -6125,13 +6131,13 @@
         "fix_phase": "P1-Network-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -6139,7 +6145,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -6170,13 +6178,13 @@
         "fix_phase": "P1-Network-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -6184,7 +6192,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -6214,13 +6224,13 @@
         "fix_phase": "P1-Consensus-Upgrade"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -6228,7 +6238,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -9158,13 +9170,13 @@
         "fix_phase": "P2-Node-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -9172,7 +9184,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -9202,7 +9216,7 @@
         "fix_phase": "P2-Protocol-Tuning"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "false_positive",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
@@ -9246,13 +9260,13 @@
         "fix_phase": "P2-Storage-Upgrade"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -9260,7 +9274,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "6bc3db9cf02b923aa2c78db60f81b6e9702d2be0",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -9290,13 +9306,13 @@
         "fix_phase": "P2-Mining-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -9304,7 +9320,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11630,13 +11648,13 @@
         "fix_phase": "P3-Hygiene"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -11644,7 +11662,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11674,13 +11694,13 @@
         "fix_phase": "P3-Hygiene"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": "2026-12-23"
       },
       "upstream": {
@@ -11688,7 +11708,9 @@
         "issue_number": 2,
         "url": "https://github.com/Tenrai-Technologies-Official/tenrai/issues/2",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "8d1d107b72be2c65ba6a20af0ff76f006ffc9acd",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },

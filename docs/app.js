@@ -18,6 +18,7 @@
     { code: "verified", label: "Verified", color: "#1d4ed8" },
     { code: "disclosed", label: "Disclosed", color: "#16a34a" },
     { code: "wontfix", label: "Intended", color: "#94a3b8" },
+    { code: "false_positive", label: "False Positive", color: "#78716c" },
   ];
 
   const STATUS_LABELS = Object.fromEntries(STATUSES.map((s) => [s.code, s.label]));
@@ -245,6 +246,9 @@
     }
     if (status === "verified") {
       return `<span class="pill pill-s3">${esc(text)}</span>`;
+    }
+    if (status === "false_positive") {
+      return `<span class="pill pill-fp">False Positive</span>`;
     }
     return `<span class="pill pill-neutral">${esc(text)}</span>`;
   }
@@ -604,9 +608,11 @@
 
     const fixedCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "fixed").length;
     const ackCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "acknowledged").length;
+    const fpCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "false_positive").length;
     const outcomeBadges = [
       fixedCount > 0 ? `<span class="pill pill-fixed">Fixed: ${fixedCount}</span>` : "",
       ackCount > 0 ? `<span class="pill pill-ack">Ack: ${ackCount}</span>` : "",
+      fpCount > 0 ? `<span class="pill pill-fp">FP: ${fpCount}</span>` : "",
     ].filter(Boolean).join("");
     const badges = (counts
       .map((c, idx) => (c > 0 ? `<button type="button" class="pill pill-s${idx} is-clickable" data-card-project="${esc(fullName)}" data-card-sev="${idx}" title="Filter ${esc(p.repo)} · S${idx}">S${idx}: ${c}</button>` : ""))
@@ -935,10 +941,13 @@
         const fixCommit = f.upstream && f.upstream.fix_commit;
         const fixRelease = f.upstream && f.upstream.fix_release;
         const fixReleaseUrl = f.upstream && f.upstream.fix_release_url;
+        const fixLabel = fixCommit
+          ? (fixRelease ? `Fix ${fixRelease}@${fixCommit.slice(0, 7)}` : `Fix ${fixCommit.slice(0, 7)}`)
+          : `Fix ${fixRelease || "Release"}`;
         const fixLink = fixCommit
-          ? ` · <a class="fix-link" href="${esc(f.target.url)}/commit/${esc(fixCommit)}" target="_blank" rel="noopener" title="Verified fix commit ${esc(fixCommit.slice(0, 10))}">Fix ${esc(fixRelease || fixCommit.slice(0, 7))} ↗</a>`
+          ? ` · <a class="fix-link" href="${esc(f.target.url)}/commit/${esc(fixCommit)}" target="_blank" rel="noopener" title="Verified fix commit ${esc(fixCommit.slice(0, 10))}${fixRelease ? ` (${esc(fixRelease)})` : ""}">${esc(fixLabel)} ↗</a>`
           : fixReleaseUrl
-            ? ` · <a class="fix-link" href="${esc(fixReleaseUrl)}" target="_blank" rel="noopener">Fix ${esc(fixRelease || "Release")} ↗</a>`
+            ? ` · <a class="fix-link" href="${esc(fixReleaseUrl)}" target="_blank" rel="noopener">${esc(fixLabel)} ↗</a>`
             : "";
 
         const pm = getProjectMeta(f.target.org, f.target.repo);

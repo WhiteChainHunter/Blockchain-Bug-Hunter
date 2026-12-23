@@ -105,7 +105,11 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
             fix_release = up.get("fix_release")
             fix_release_url = up.get("fix_release_url")
             if fix_commit:
-                fix_label = f"Fix `{fix_release}`" if fix_release else f"Fix `{fix_commit[:7]}`"
+                fix_label = (
+                    f"Fix `{fix_release}` (`{fix_commit[:7]}`)"
+                    if fix_release
+                    else f"Fix `{fix_commit[:7]}`"
+                )
                 up_parts.append(f"[{fix_label}]({f['target']['url']}/commit/{fix_commit})")
             elif fix_release_url:
                 up_parts.append(f"[Fix `{fix_release or 'Release'}`]({fix_release_url})")
@@ -159,6 +163,9 @@ def main() -> None:
             ),
             "acknowledged": sum(
                 1 for f in findings if f["lifecycle"]["status"] == "acknowledged"
+            ),
+            "false_positive": sum(
+                1 for f in findings if f["lifecycle"]["status"] == "false_positive"
             ),
             "fixed_or_disclosed": sum(
                 1 for f in findings if f["lifecycle"]["status"] in ("fixed", "disclosed")

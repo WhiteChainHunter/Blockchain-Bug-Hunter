@@ -73,7 +73,7 @@
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["verified", "reported_private", "issue_opened", "acknowledged", "fixed", "disclosed", "wontfix"]
+          "enum": ["verified", "reported_private", "issue_opened", "acknowledged", "fixed", "disclosed", "wontfix", "false_positive"]
         },
         "disclosure_mode": {
           "type": "string",
@@ -97,7 +97,9 @@
         },
         "url": { "type": ["string", "null"] },
         "fix_pr": { "type": ["string", "null"] },
-        "fix_commit": { "type": ["string", "null"] }
+        "fix_commit": { "type": ["string", "null"] },
+        "fix_release": { "type": ["string", "null"] },
+        "fix_release_url": { "type": ["string", "null"] }
       }
     },
     "related_kill_chains": {

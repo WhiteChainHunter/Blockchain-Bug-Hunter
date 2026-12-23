@@ -193,9 +193,11 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/Tenrai-Technologies-Official__tenrai/2026-12-23_0c01efbb/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T14:52:31Z",
-      "repo_default_commit_at": "2026-12-22",
+      "fix_release": "v0.1.1",
+      "fix_release_url": "https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T08:39:52Z",
+      "repo_default_commit_at": "2026-12-23",
       "repo_archived": false
     },
     {
