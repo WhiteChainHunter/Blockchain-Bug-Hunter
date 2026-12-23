@@ -79,7 +79,7 @@ Blockchain-Bug-Hunter/
 
 | Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed (Official) | Acknowledged | Fixed / Disclosed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **13** | **237** | **42** | **75** | **64** | **48** | **8** | **14** | **33** | **158** |
+| **14** | **251** | **42** | **80** | **68** | **53** | **8** | **14** | **33** | **158** |
 
 ### Audited Protocols
 
@@ -98,6 +98,7 @@ Blockchain-Bug-Hunter/
 | [initia-labs/initia](https://github.com/initia-labs/initia) | Cosmos SDK + MoveVM Hybrid L1 (ABCI++ / Enshrined Liquidity / Multi-Denom Staking, Go) | `4fbd602e21` | 2026-11-06 | 2026-12-22 | `audited` | [Audit Report](./audits/initia-labs__initia/2026-12-22_4fbd602e/AUDIT_REPORT.md) |
 | [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust) | `18ef9a0f79` | 2026-12-22 | 2026-12-22 | `audited` | [Audit Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |
 | [Tenrai-Technologies-Official/tenrai](https://github.com/Tenrai-Technologies-Official/tenrai) | TRAIDAG Hybrid PoW (TenQ) / PoS Finality L1 + ML-DSA-65 + TSP-2 Stwo ZK Privacy (Rust) | `0c01efbb51` | 2026-12-22 | 2026-12-23 | `audited` | [Audit Report](./audits/Tenrai-Technologies-Official__tenrai/2026-12-23_0c01efbb/AUDIT_REPORT.md) |
+| [theQRL/go-qrl](https://github.com/theQRL/go-qrl) | Post-Quantum EVM L1 (QRL 2.0 / Zond) / ML-DSA-87 / XMSS | `7fc5375036` | 2026-12-23 | 2026-12-22 | `audited` | [Audit Report](./audits/theQRL__go-qrl/2026-12-22_7fc53750/AUDIT_REPORT.md) |
 
 ### Verified Findings Index
 
@@ -214,6 +215,11 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-1-000204`](./findings/BBH-2026-1-000204/REPORT.md) | `S1` High | `iriumlabs/irium` | L1, L5 | Yes | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/93) |
 | [`BBH-2026-1-000205`](./findings/BBH-2026-1-000205/REPORT.md) | `S1` High | `iriumlabs/irium` | L9 | Yes | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/93) |
 | [`BBH-2026-1-000206`](./findings/BBH-2026-1-000206/REPORT.md) | `S1` High | `iriumlabs/irium` | L9, L10 | Yes | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/93) |
+| [`BBH-2026-1-000278`](./findings/BBH-2026-1-000278/REPORT.md) | `S1` High | `theQRL/go-qrl` | L1, L5, L7 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-1-000279`](./findings/BBH-2026-1-000279/REPORT.md) | `S1` High | `theQRL/go-qrl` | L1, L2, L5 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-1-000280`](./findings/BBH-2026-1-000280/REPORT.md) | `S1` High | `theQRL/go-qrl` | L2, L7 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-1-000281`](./findings/BBH-2026-1-000281/REPORT.md) | `S1` High | `theQRL/go-qrl` | L2, L10 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-1-000282`](./findings/BBH-2026-1-000282/REPORT.md) | `S1` High | `theQRL/go-qrl` | L1, L9 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
 | [`BBH-2026-1-000292`](./findings/BBH-2026-1-000292/REPORT.md) | `S1` High | `pearl-research-labs/pearl` | L2, L6 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-6rv8-mfpm-xgvw) |
 | [`BBH-2026-1-000293`](./findings/BBH-2026-1-000293/REPORT.md) | `S1` High | `pearl-research-labs/pearl` | L1, L5 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-frc2-m4hq-3vq5) |
 | [`BBH-2026-1-000294`](./findings/BBH-2026-1-000294/REPORT.md) | `S1` High | `pearl-research-labs/pearl` | L5, L6 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-wqv9-xq2v-333f) |
@@ -275,6 +281,10 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-2-000216`](./findings/BBH-2026-2-000216/REPORT.md) | `S2` Medium | `iriumlabs/irium` | L9 | Yes | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/90) |
 | [`BBH-2026-2-000217`](./findings/BBH-2026-2-000217/REPORT.md) | `S2` Medium | `iriumlabs/irium` | L8, L10 | Yes | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/90) |
 | [`BBH-2026-2-000218`](./findings/BBH-2026-2-000218/REPORT.md) | `S2` Medium | `iriumlabs/irium` | L6 | Yes | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/90) |
+| [`BBH-2026-2-000283`](./findings/BBH-2026-2-000283/REPORT.md) | `S2` Medium | `theQRL/go-qrl` | L2, L3 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-2-000284`](./findings/BBH-2026-2-000284/REPORT.md) | `S2` Medium | `theQRL/go-qrl` | L7, L9 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-2-000285`](./findings/BBH-2026-2-000285/REPORT.md) | `S2` Medium | `theQRL/go-qrl` | L2, L10 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-2-000286`](./findings/BBH-2026-2-000286/REPORT.md) | `S2` Medium | `theQRL/go-qrl` | L9 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
 | [`BBH-2026-2-000295`](./findings/BBH-2026-2-000295/REPORT.md) | `S2` Medium | `pearl-research-labs/pearl` | L2, L7 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
 | [`BBH-2026-2-000296`](./findings/BBH-2026-2-000296/REPORT.md) | `S2` Medium | `pearl-research-labs/pearl` | L2, L7 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
 | [`BBH-2026-2-000297`](./findings/BBH-2026-2-000297/REPORT.md) | `S2` Medium | `pearl-research-labs/pearl` | L7 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
@@ -328,6 +338,11 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-3-000184`](./findings/BBH-2026-3-000184/REPORT.md) | `S3` Low | `scruple-money/scruple` | L9, L10 | Yes | Public | `disclosed` | [Link](https://github.com/scruple-money/scruple/issues/58) |
 | [`BBH-2026-3-000185`](./findings/BBH-2026-3-000185/REPORT.md) | `S3` Low | `scruple-money/scruple` | L10 | Yes | Public | `disclosed` | [Link](https://github.com/scruple-money/scruple/issues/58) |
 | [`BBH-2026-3-000219`](./findings/BBH-2026-3-000219/REPORT.md) | `S3` Low | `iriumlabs/irium` | L2, L10 | No | Public | `disclosed` | [Link](https://github.com/iriumlabs/irium/issues/91) |
+| [`BBH-2026-3-000287`](./findings/BBH-2026-3-000287/REPORT.md) | `S3` Low | `theQRL/go-qrl` | L8 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-3-000288`](./findings/BBH-2026-3-000288/REPORT.md) | `S3` Low | `theQRL/go-qrl` | L10 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-3-000289`](./findings/BBH-2026-3-000289/REPORT.md) | `S3` Low | `theQRL/go-qrl` | L9 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-3-000290`](./findings/BBH-2026-3-000290/REPORT.md) | `S3` Low | `theQRL/go-qrl` | L2, L10 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
+| [`BBH-2026-3-000291`](./findings/BBH-2026-3-000291/REPORT.md) | `S3` Low | `theQRL/go-qrl` | L2, L10 | Yes | Encrypted (`QRL-2026` · 2027-01-10) | `reported` | [Link](https://theqrl.org/security-report/) |
 | [`BBH-2026-3-000300`](./findings/BBH-2026-3-000300/REPORT.md) | `S3` Low | `pearl-research-labs/pearl` | L1, L5 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
 | [`BBH-2026-3-000301`](./findings/BBH-2026-3-000301/REPORT.md) | `S3` Low | `pearl-research-labs/pearl` | L1, L9 | Yes | Encrypted (`PRL-2026` · 2026-12-29) | `reported_private` | [Link](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
 | [`BBH-2026-3-000313`](./findings/BBH-2026-3-000313/REPORT.md) | `S3` Low | `Tenrai-Technologies-Official/tenrai` | L6, L10 | Yes | Public | `disclosed` | [Link](https://github.com/Tenrai-Technologies-Official/tenrai/issues/2) |

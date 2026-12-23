@@ -1,0 +1,56 @@
+{
+  "id": "BBH-2026-3-000287",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "Encrypted S3 Low Advisory \u2014 State / Prefetcher Key Dispatch Hardening (QRL-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "QRL-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "98c260acb1e2e29db3ad639714f62bd2263edde55ae45eeaafe6ac705277eccc",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 18,
+    "sealed_at": "2026-12-23T06:45:33Z",
+    "unlock_after": "2027-01-10",
+    "plaintext_sha256": "359c021d3ee5e92aa3af0fb9186ec15e41b9fa8fc85bf7309abae52b6f66bd36",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "theQRL",
+    "repo": "go-qrl",
+    "url": "https://github.com/theQRL/go-qrl",
+    "commit": "7fc537503648d6008f36ab9a8e34bd8ced1c2733",
+    "chain_type": "Post-Quantum EVM L1 (QRL 2.0 / Zond) / ML-DSA-87 / XMSS"
+  },
+  "audit": {
+    "layers": [
+      "L8"
+    ],
+    "economic_tier": "None-DoS",
+    "economic_category": "State / Prefetcher Key Dispatch Hardening",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-10)",
+    "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-10)",
+    "fix_phase": "P2-Engineering-Fix"
+  },
+  "lifecycle": {
+    "status": "reported",
+    "disclosure_mode": "private_email_disclosure",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "security_email",
+    "ghsa_id": null,
+    "url": "https://theqrl.org/security-report/",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
