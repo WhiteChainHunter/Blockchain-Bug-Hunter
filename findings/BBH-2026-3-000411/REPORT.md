@@ -1,6 +1,6 @@
-# [BBH-2026-3-000411] S3 Low — Sealed (`CKB-2026` · Embargo Until 2027-06-23)
+# [BBH-2026-3-000411] S3 Low — Sealed (`CKB-2026` · Embargo Until 2027-01-07)
 
-> **Time-Locked Proof-of-Audit**: Verified **S3 (Low)** finding for `nervosnetwork/ckb` (`v0.210.0`, commit `81a9785065`). Sealed strictly as a cryptographic proof-of-audit commitment with a 6-month embargo until **2027-06-23** (or earlier upon coordinated remediation). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
+> **Time-Locked Proof-of-Audit**: Verified **S3 (Low)** finding for `nervosnetwork/ckb` (`v0.210.0`, commit `81a9785065`). Sealed strictly as a cryptographic proof-of-audit commitment with a 15-day embargo until **2027-01-07** (or earlier upon coordinated remediation). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
 
 ## Advisory Metadata
 
@@ -10,7 +10,7 @@
 | **Severity** | `S3` — **Low** |
 | **Target Repository** | [nervosnetwork/ckb](https://github.com/nervosnetwork/ckb) |
 | **Pinned Commit** | `81a97850650efb68620ae9796b52d5b3c56fd60a` (`v0.210.0`) |
-| **Embargo Window** | 182 days (Sealed `2026-12-23T07:22:55Z` -> Scheduled Unlock `2027-06-23`) |
+| **Embargo Window** | 15 days (Sealed `2026-12-23T09:27:25Z` -> Scheduled Unlock `2027-01-07`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting ([GHSA-jp4v-mwm3-xx84](https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84)) |
 | **Current Status** | `reported_private` |
 
@@ -36,19 +36,19 @@
   "key_fingerprint_sha256": "25399ee0a7ab1a4cbb3d18e6568177c72fea8d424fcfc3bdc763cdbd0f6f5a2c",
   "cipher": "AES-256-GCM",
   "kdf": "HKDF-SHA256",
-  "sealed_at": "2026-12-23T07:22:55Z",
-  "unlock_after": "2027-06-23T00:00:00Z",
-  "disclosure_window_days": 182,
+  "sealed_at": "2026-12-23T09:27:25Z",
+  "unlock_after": "2027-01-07T00:00:00Z",
+  "disclosure_window_days": 15,
   "plaintext_bytes": 1131,
   "plaintext_sha256": "5659ab9088310110523f94dfbb71e09a11e42a6719fefd7bea7f22fb3992f87e",
-  "salt_hex": "65e2f1e442dbb2114f13cf531a277fc1ae022c2d0cb6cf6c7eb457a677378fd8",
-  "nonce_hex": "30b14fa7ef5b95c6e6d3bf3a",
-  "aad": "BBH-SEAL-v1|BBH-2026-3-000411|2027-06-23T00:00:00Z|5659ab9088310110523f94dfbb71e09a11e42a6719fefd7bea7f22fb3992f87e",
-  "ciphertext_b64": "A/7DeDrH+b+jLNP4b+G4TftqbjheBbvett27+CM59qXVCuO7dqVcPk/2NWVleGEPbh3lzpvbf7ZwFCRNfG2pGr2bWP8KbO5Ego3AGWe4PFmqpCHa18+31qtj0i0H+cfox+JajOauT9ZXA0KsL7sfsMWaChNNIj49OrnvYZtICGjqlzuTpic7tbWl8YdmZvclI7yb7/sLwHXEufJgzgG1NLTjRZdSu1AksWNbuTQtRVMoPr4DeRWMMEkxzWu8u7b5ZB82okJ6JI9hS64u8flZW4Jh7JFPKcJjFFyM+zdpXeeoBZnhcs+e8c8uAcA5Ks9UEIykLRDlW/ho+4T818uS6tRd0psOeynGaBBn9jYKqd3AgQ5os6gSRHDUSAOgnPWTRauT2lot+x8l7D1F2Xa3gVYXX4a7ggO2Rpbh+HwdT8eNJzyJCNZGL223dps6vnDsvjUTbtChRnrW/NLTyVe9VeLnTLq5xUR5wamtAG+G9bIMPI/NH3V7WoCyYgv4eGoYZE3g7a/+w2S6pW+mI+i3w2ONcMDUdJj5aLIW70a2i/eQTnJzZLp6CqW+m2B4hbYMUTk5KOJI7xihA83Il3sOkYCzbxmrs6AjmdvsyaYMqkRsh0wTP5KcE8cpXPgRmp0kA9kSVFIWpVYtP4mvLKhYbyJ39nmUkgeyf3NgUeUJlQ1G9AJldDE6iwQjDXcEwRRwW/3HMirvDs7wlvD5UD4uzv2exCcBcsHrOYLftiORrc0eQoi87dAN/7kGsSiiaa3CPWwkCAtTwWdBLT+ZC1wEHx7H/H+UytEeXYtEe6RUUSE0f0NzerVvVlef4LHN3gVdKk/falxoffJO6BFYv16RB53Dnp+MsekVJJNRQIj3024F9O2Z44LTGVSjN9ew+aB2nfkyNhTfO1fUhWc5UAjQRFlnTZpgPBPBT1C78hm7FzViWM4nmJ2L8eWkSAxXQUa0pQg3otyA35Ru8mC5tFuEFRa7mknIk0zkfjyuu8DVFMLJE7VEVocTqjpGdonO5Cj0Awm5oVQZ2xvbrilHRt+mbXwj+cEWlyYgeSR+nnRouDHXK8wE2tWTjNIMVx7T9EfdzOWFuiNDaMl4FJ/hgQnc2aPWMLi/0Uv+dFKY5Rd4g2iNUIN0JMVKWCPkNxYo0aHFU39b2LGQ8SRuaqsPzjr2Vld3YImyUh0NhDhwxyu1pnjagQnJxKrs81cTAZ4bovyukfmkJWcZOdywy6ISjQWsGY0xNPw9XYR3O5dYMwvoKSH5VUmbTma4GyyI1u1C8d/n0d51drETPcAmn5HnYw/flPP/JV2ZIqnE2QYm/j4vvGZMxv+044MapFOJXKRu4iFYJ1OB0cgK3RRxIINaQS7vsCAOMQjPo/COEN1nSjDeeYNGcsbcGvTVbtL66y9qiNSFrnETjG9N30xsQHO60j26RKi3epT2lPpbwkHJ7qIBbkecxoSkeyoAb/+93S3btkzZDMwO07+EOQw5DCE/+eREn2paOcUxFk6XcyTg1CxQ0TU/M3hpKzWQIwocsw=="
+  "salt_hex": "35ef31d85d30ec2700575ace6361315b9205f21ac94ec79a3f844583e046f0ce",
+  "nonce_hex": "262648fb21fcd8e41288efa2",
+  "aad": "BBH-SEAL-v1|BBH-2026-3-000411|2027-01-07T00:00:00Z|5659ab9088310110523f94dfbb71e09a11e42a6719fefd7bea7f22fb3992f87e",
+  "ciphertext_b64": "uD9yNiVyy75++BQquzkB5+xvWS5WIf3OvkuYPfn3gyNjGScxDVPVhEWUSK+aNdRiGyJ8qZFDtYyWgfYCg98luTLmU6TwrIL/lW8YOgOQSbkLjSI+364gAZ5nGgH07a94G9xCIDW+Ej+M5hEX+klfqWo+yS+J+bNFz40Uwiktvn9WlQciILTDIm2HBIvx2lOkP17qkV7ACixRfJ6NL1QwqIRL8g5Th6d6A+9pFPQs9ZBFI2OCKx4Ba5FzxmyItW9pSS3VVNvPHPcdj4KpkYrRfJXNZPuUMNfTWw83QTMtCE2XiuS5pijoNofbYbIkY72RAcoNgF61RYGDZ0vVgW+ici9PT53h+mYy3+EXynu36gek8LC/63UKSxoXwC4PSa70WtOAqP4xj97r92gUgIdzkffs+bmaJlrQPdVTKfndC3/Dyyd63h1zqGbxe8Oj3DHfX1LnBWBhX8QKV/nY7Ef+/9ovDRVII2z1al7LhiAFTGjea1OcTJQX1kQ17RJbjPgW/4lCjWmvtE6Oa8IAwPXUZs/FXnEBiQ0ZmvYIrr2Vu618e5UPLHuMsF6A0FbOY1nDONGhTOWnn/SQcuTQAueaC1eFES0McfYjBOaQa7/Bo+RVK7H+aecssvw5p4SOSkYMWapjnCCX/41mwVV42xHsI/UXVNA/Rxb4S5mcJ+ajYepbSR6WlqpVmqqiXDNQ8IeinlI726T0Kdnsr5ZSnKURIMfBV9GiD9XE3GGtMPSki7FvfzkzNgK68X+1H31DZJIcczmk27g3HgXdgVqL8Ii+fD3a4vd4S03sd4TpJO+vtoEqg2uwT8MNibQWqJN3fdhjq4DZ+htLSWprRSzLzCTSq9KPobM9rHLQWSCexlFnW9OSxRs9twyDa0bPMkjkrsMsRmNtwMc81G7oOEeVWcxYDzhPO2JUrjx7tDrCHaVrAhw84cjBR+J9v+nj3byGpZyz4X9krG6Umc2we1LAjppS+VZNECDnHlXaetiPADrK0u/luHG4KYdCeILDfufYZVuD+2XoI3vxhOXqrn99BY85HwCQiunNxuZg2ljhgxpqB4OCEqbYuhdNXidkbtZAiumTFeR+GzZ7+ZO+DgdO77lpdz2Sef3KeJZM9WpjurxporMRqYZZc6VKaExqcYDWIsZnCuCES/+c43mC35m+pyIhQFT0PqssVhgii49qT+op6Os+KJ7INH8nh1dp5tDbpUFZvHesRGkoSBeQhMgNvY/GjBGD8HSxGZbZ/UlPHWXqIZQgi6IREQyloeGuCEmN1gakH74a3LwilEqLPtDhueWD5lh0UcRkaBGTobCHKs5/XOftYoli/LylntCAQ5j/1V2XmGbbehirq3rnqrDk1B+L2vwKyQwEvx7pjtBA7NCOYREf0UrZgrU0pbkL2mYf7VWTHz914GBXvVAq49TTFDxzSc2RZwQuyohsS3oMtLsygiPAkZlmedeMm3uGWI/5E2FJkdSRRoKXjGm6Q9yAkDaf8+L+g4R17bAeeFQCUfgsgOOF5P9SZW6z+chWuw=="
 }
 ```
 
-## How to Verify & Unlock After 2027-06-23
+## How to Verify & Unlock After 2027-01-07
 
 ```bash
 python3 tools/crypto_seal.py unlock --id BBH-2026-3-000411 --key-hex <256-hex-char-CKB-2026-key>

@@ -1,6 +1,6 @@
 # nervosnetwork/ckb — Sealed Proof-of-Audit Index (`CKB-2026`)
 
-> **Time-Locked Proof-of-Audit (6-Month Embargo Until `2027-06-23`)**: Purely defensive white-box security audit of `nervosnetwork/ckb` (`v0.210.0`, pinned commit `81a97850650efb68620ae9796b52d5b3c56fd60a`). All **31 verified findings** (`4 S0`, `5 S1`, `9 S2`, `8 S3`, `5 S4`) are sealed below as authenticated **AES-256-GCM** ciphertexts under 128-byte master key **`CKB-2026`** (fingerprint `SHA-256`: `25399ee0a7ab1a4cbb3d18e6568177c72fea8d424fcfc3bdc763cdbd0f6f5a2c`). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
+> **Time-Locked Proof-of-Audit (15-Day Embargo Until `2027-01-07`)**: Purely defensive white-box security audit of `nervosnetwork/ckb` (`v0.210.0`, pinned commit `81a97850650efb68620ae9796b52d5b3c56fd60a`). All **31 verified findings** (`4 S0`, `5 S1`, `9 S2`, `8 S3`, `5 S4`) are sealed below as authenticated **AES-256-GCM** ciphertexts under 128-byte master key **`CKB-2026`** (fingerprint `SHA-256`: `25399ee0a7ab1a4cbb3d18e6568177c72fea8d424fcfc3bdc763cdbd0f6f5a2c`). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
 
 ## Scope & Metadata
 
@@ -11,10 +11,10 @@
 | **Protocol Architecture** | UTXO Cell-Model L1 PoW (NC-Max / Eaglesong / RISC-V CKB-VM v2, Rust) |
 | **Audit Date** | `2026-12-22` (verified `2026-12-23`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting ([GHSA-jp4v-mwm3-xx84](https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84)) |
-| **Embargo Window** | 6 months — Encrypted (`CKB-2026`), scheduled unlock **`2027-06-23`** |
+| **Embargo Window** | 15 days — Encrypted (`CKB-2026`), scheduled unlock **`2027-01-07`** |
 | **Total Verified Findings** | **31** (`4 S0` · `5 S1` · `9 S2` · `8 S3` · `5 S4` — **all sealed**) |
 
-## Sealed Findings Index (`CKB-2026` · Unlockable `2027-06-23`)
+## Sealed Findings Index (`CKB-2026` · Unlockable `2027-01-07`)
 
 | Finding ID | Severity | Status | Plaintext SHA-256 (Prefix) | Envelope |
 | :--- | :---: | :---: | :---: | :---: |

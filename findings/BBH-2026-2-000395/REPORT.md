@@ -1,6 +1,6 @@
-# [BBH-2026-2-000395] S2 Medium — Sealed (`CKB-2026` · Embargo Until 2027-06-23)
+# [BBH-2026-2-000395] S2 Medium — Sealed (`CKB-2026` · Embargo Until 2027-01-07)
 
-> **Time-Locked Proof-of-Audit**: Verified **S2 (Medium)** finding for `nervosnetwork/ckb` (`v0.210.0`, commit `81a9785065`). Sealed strictly as a cryptographic proof-of-audit commitment with a 6-month embargo until **2027-06-23** (or earlier upon coordinated remediation). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
+> **Time-Locked Proof-of-Audit**: Verified **S2 (Medium)** finding for `nervosnetwork/ckb` (`v0.210.0`, commit `81a9785065`). Sealed strictly as a cryptographic proof-of-audit commitment with a 15-day embargo until **2027-01-07** (or earlier upon coordinated remediation). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
 
 ## Advisory Metadata
 
@@ -10,7 +10,7 @@
 | **Severity** | `S2` — **Medium** |
 | **Target Repository** | [nervosnetwork/ckb](https://github.com/nervosnetwork/ckb) |
 | **Pinned Commit** | `81a97850650efb68620ae9796b52d5b3c56fd60a` (`v0.210.0`) |
-| **Embargo Window** | 182 days (Sealed `2026-12-23T07:22:55Z` -> Scheduled Unlock `2027-06-23`) |
+| **Embargo Window** | 15 days (Sealed `2026-12-23T09:27:25Z` -> Scheduled Unlock `2027-01-07`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting ([GHSA-jp4v-mwm3-xx84](https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84)) |
 | **Current Status** | `reported_private` |
 
@@ -36,19 +36,19 @@
   "key_fingerprint_sha256": "25399ee0a7ab1a4cbb3d18e6568177c72fea8d424fcfc3bdc763cdbd0f6f5a2c",
   "cipher": "AES-256-GCM",
   "kdf": "HKDF-SHA256",
-  "sealed_at": "2026-12-23T07:22:55Z",
-  "unlock_after": "2027-06-23T00:00:00Z",
-  "disclosure_window_days": 182,
+  "sealed_at": "2026-12-23T09:27:25Z",
+  "unlock_after": "2027-01-07T00:00:00Z",
+  "disclosure_window_days": 15,
   "plaintext_bytes": 1610,
   "plaintext_sha256": "197eacabc6660f2e2228e39a845c297b5c63d39033f7cdd3ecef1e0bddce8ab6",
-  "salt_hex": "cf0d1ff83e3a231aa45f05260f390839510e6a64457bca357ff74ec8b11f1c77",
-  "nonce_hex": "314005e389eee09b90e12a85",
-  "aad": "BBH-SEAL-v1|BBH-2026-2-000395|2027-06-23T00:00:00Z|197eacabc6660f2e2228e39a845c297b5c63d39033f7cdd3ecef1e0bddce8ab6",
-  "ciphertext_b64": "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"
+  "salt_hex": "dbe383f08d03b32a428ffabbc87aa8036ebe61b6fc4c87d8c682631b68acb994",
+  "nonce_hex": "d4fa3ce418e6532e5af828ec",
+  "aad": "BBH-SEAL-v1|BBH-2026-2-000395|2027-01-07T00:00:00Z|197eacabc6660f2e2228e39a845c297b5c63d39033f7cdd3ecef1e0bddce8ab6",
+  "ciphertext_b64": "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"
 }
 ```
 
-## How to Verify & Unlock After 2027-06-23
+## How to Verify & Unlock After 2027-01-07
 
 ```bash
 python3 tools/crypto_seal.py unlock --id BBH-2026-2-000395 --key-hex <256-hex-char-CKB-2026-key>
