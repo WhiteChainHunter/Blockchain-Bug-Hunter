@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000829",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (BMC-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "BMC-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "b878a187df824727c5ed598c14b3d29efd07086eadb3812a97bebd3459ce7cae",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T11:43:13Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "0f05ecab4075bb00dce8a214b44c25113c7eff1c033c64f139b4775c2e069976",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "bimbochainnetwork-gif",
+    "repo": "BimboChain-Node-Miner",
+    "url": "https://github.com/bimbochainnetwork-gif/BimboChain-Node-Miner",
+    "commit": "58cdf3eb248ee1351e6c5740ecdb745bbcb94357",
+    "chain_type": "Non-EVM Hybrid PoW L1 (Custom SHA-256/XOR PoW + SuperNodes / OpenCL GPU Miner, Python & OpenCL)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

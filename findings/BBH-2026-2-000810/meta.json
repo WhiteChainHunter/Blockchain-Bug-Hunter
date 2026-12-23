@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000810",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (RIME-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "RIME-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "9b42fc9c973d055659b6030822d0a0435ed083ace301bb73a2d53f158fdb61a9",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T11:43:13Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "b7945f5b9e17a1314cd11606c766475b6c8b6d5e65e80b791affcffee51f1c3e",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "rime-network",
+    "repo": "rime",
+    "url": "https://github.com/rime-network/rime",
+    "commit": "2a8a98fe473353b1772b3ceeb7b7d9b3a1fbadf5",
+    "chain_type": "Post-Quantum UTXO PoW L1 (RandomX v1 / ASERT / NIST ML-DSA & SLH-DSA / Hybrid X25519+ML-KEM-768 P2P, Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

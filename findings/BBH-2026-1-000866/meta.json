@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-1-000866",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (CANARY-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "CANARY-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T11:43:19Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "062ff256fa3ea33049425adc5da120afa2c01eddf0f3c251f37177d9ddb06274",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "CrimsonLuckyLabs",
+    "repo": "Canary-Coin",
+    "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin",
+    "commit": "b42f5666251ac38778f766480fc9024d1d063693",
+    "chain_type": "Post-Quantum Lattice PoW L1 (SVP/LLL Lattice Search / ASERT / 4-Scheme PQ Emergency Ladder, Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "ghsa_id": null,
+    "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

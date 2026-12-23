@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000889",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (POWM-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "POWM-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "84940e697f71bc3990397b0aaec194f297b6eceb5ff6e67205c8b4db0151a70a",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T11:43:20Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "c357a51cf932392ac9b24f7391b1232d36e907460db3245d4b2c6940b15b30cc",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "powmachina",
+    "repo": "powmachina",
+    "url": "https://github.com/powmachina/powmachina",
+    "commit": "0e37311cdd4150551aa52c894c0e45490f90a85e",
+    "chain_type": "Dual-Lane CPU+GPU PoW L1 (RandomX v2 + MachinaHash-G DAG / Sharepool / ASERT / Finality Attestations, Go & C++/CUDA)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "ghsa_id": null,
+    "url": "https://github.com/powmachina/powmachina/issues/2",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-3-000910",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "S3 Low \u2014 Sealed (ARMX-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "ARMX-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T11:43:21Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "c46857418be57cf1f11e5ca2182af92344abf967a29e9ef770a8cb54ffe28c10",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "armaxcore",
+    "repo": "armaxcoin",
+    "url": "https://github.com/armaxcore/armaxcoin",
+    "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+    "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "ghsa_id": null,
+    "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

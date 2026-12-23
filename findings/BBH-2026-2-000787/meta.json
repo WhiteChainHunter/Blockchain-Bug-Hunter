@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000787",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (BTCQ-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "BTCQ-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "8323978ab1928f43ecdc58d3f8bedfff48dbd6b9231de2888b25d2e1bbf9650a",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T11:43:13Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "af948ba232e1cf03d9b95ea3e17b48e2dfd0b9729e4e6b2867319f074d019efe",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "btcqproof",
+    "repo": "bitcoin",
+    "url": "https://github.com/btcqproof/bitcoin",
+    "commit": "2ae9b37caaf8403f2c696f801a34d55f92fc02a8",
+    "chain_type": "Post-Quantum Bitcoin Core Fork PoW L1 (SHA-256d + AuxPoW + ASERT / ML-DSA-65 P2MLDSA & P2QSH, C++)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
