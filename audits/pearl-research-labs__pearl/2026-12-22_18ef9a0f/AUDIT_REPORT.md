@@ -20,17 +20,17 @@
 
 | Finding ID | Severity | Layer(s) | Sealed Advisory |
 | :--- | :---: | :---: | :--- |
-| [`BBH-2026-1-000292`](../../../findings/BBH-2026-1-000292/REPORT.md) | `S1 High` | `L2, L6` | Encrypted S1 High Advisory — BIP 360 P2MR Transaction Sighash Layer (PRL-2026) |
-| [`BBH-2026-1-000293`](../../../findings/BBH-2026-1-000293/REPORT.md) | `S1 High` | `L1, L5` | Encrypted S1 High Advisory — Orphan Witness Malleation & Block Sync Recovery Layer (PRL-2026) |
-| [`BBH-2026-1-000294`](../../../findings/BBH-2026-1-000294/REPORT.md) | `S1 High` | `L5, L6` | Encrypted S1 High Advisory — Unsolicited Headers IBD Gate & Sync Manager Layer (PRL-2026) |
-| [`BBH-2026-2-000295`](../../../findings/BBH-2026-2-000295/REPORT.md) | `S2 Medium` | `L2, L7` | Encrypted S2 Medium Advisory — ZK-PoW Rust STARK Pre-Deserialization Layer (PRL-2026) |
-| [`BBH-2026-2-000296`](../../../findings/BBH-2026-2-000296/REPORT.md) | `S2 Medium` | `L2, L7` | Encrypted S2 Medium Advisory — XMSS Script Verification & Mempool Lock Layer (PRL-2026) |
-| [`BBH-2026-2-000297`](../../../findings/BBH-2026-2-000297/REPORT.md) | `S2 Medium` | `L7` | Encrypted S2 Medium Advisory — Mempool Eviction & RBF Conflict Layer (PRL-2026) |
-| [`BBH-2026-2-000298`](../../../findings/BBH-2026-2-000298/REPORT.md) | `S2 Medium` | `L1, L7` | Encrypted S2 Medium Advisory — Block Template Sequence-Lock & Timestamp Layer (PRL-2026) |
-| [`BBH-2026-2-000299`](../../../findings/BBH-2026-2-000299/REPORT.md) | `S2 Medium` | `L8` | Encrypted S2 Medium Advisory — Pruned Node UTXO Cache Flush Recovery Layer (PRL-2026) |
-| [`BBH-2026-3-000300`](../../../findings/BBH-2026-3-000300/REPORT.md) | `S3 Low` | `L1, L5` | Encrypted S3 Low Advisory — WTEMA Compact Target Rounding Layer (PRL-2026) |
-| [`BBH-2026-3-000301`](../../../findings/BBH-2026-3-000301/REPORT.md) | `S3 Low` | `L1, L9` | Encrypted S3 Low Advisory — Block Timestamp Monotonicity & RPC Layer (PRL-2026) |
-| [`BBH-2026-4-000302`](../../../findings/BBH-2026-4-000302/REPORT.md) | `S4 Info` | `L2, L6, L9, L10` | Encrypted S4 Info Advisory — Defense-in-Depth Hardening Bundle (PRL-2026) |
+| [`BBH-2026-1-000292`](../../../findings/BBH-2026-1-000292/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000293`](../../../findings/BBH-2026-1-000293/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000294`](../../../findings/BBH-2026-1-000294/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-2-000295`](../../../findings/BBH-2026-2-000295/REPORT.md) | `S2 Medium` | — | Embargoed (Sealed) |
+| [`BBH-2026-2-000296`](../../../findings/BBH-2026-2-000296/REPORT.md) | `S2 Medium` | — | Embargoed (Sealed) |
+| [`BBH-2026-2-000297`](../../../findings/BBH-2026-2-000297/REPORT.md) | `S2 Medium` | — | Embargoed (Sealed) |
+| [`BBH-2026-2-000298`](../../../findings/BBH-2026-2-000298/REPORT.md) | `S2 Medium` | — | Embargoed (Sealed) |
+| [`BBH-2026-2-000299`](../../../findings/BBH-2026-2-000299/REPORT.md) | `S2 Medium` | — | Embargoed (Sealed) |
+| [`BBH-2026-3-000300`](../../../findings/BBH-2026-3-000300/REPORT.md) | `S3 Low` | — | Embargoed (Sealed) |
+| [`BBH-2026-3-000301`](../../../findings/BBH-2026-3-000301/REPORT.md) | `S3 Low` | — | Embargoed (Sealed) |
+| [`BBH-2026-4-000302`](../../../findings/BBH-2026-4-000302/REPORT.md) | `S4 Info` | — | Embargoed (Sealed) |
 
 ## Verified Clean Highlights
 

@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000064",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "Encrypted S0 Critical Advisory \u2014 Consensus & Difficulty Layer (NOID-2026)",
+  "title": "S0 Critical \u2014 Sealed (NOID-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,16 +25,13 @@
     "chain_type": "Proof-Native L1 PoW / Binius-FRI / GKR / O(1) IVC / Native Finance"
   },
   "audit": {
-    "layers": [
-      "L1",
-      "L3"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "Consensus / Proof-of-Work Difficulty Adjustment",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P0-Consensus-Upgrade"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

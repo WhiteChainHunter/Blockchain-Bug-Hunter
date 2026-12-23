@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-3-000437",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "S3 Low \u2014 Sealed (NOCK-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "NOCK-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "1b29d9f1a6e3bfc524d1c71b75d14398d851def643f2772526730279b5959f3b",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "cbabb54e621bc73fece109a73db8b2e749ca5be7b469dcf96f2d9675589b0ec4",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "nockchain",
+    "repo": "nockchain",
+    "url": "https://github.com/nockchain/nockchain",
+    "commit": "9caa041cc137512645aad20bceb775932839f098",
+    "chain_type": "ZK-PoW / AI-PoW L1 (Nock / Hoon / STARK-FRI, Rust & Hoon)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -10,7 +10,7 @@
 | **Severity** | `S0` — **Critical** |
 | **Target Repository** | [warthog-network/core](https://github.com/warthog-network/core) |
 | **Pinned Commit** | `96faef49d44a7f70a7b6e785bd54c237241f7a6e` (`v0.8.22`) |
-| **Audit Layer(s)** | L5 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T08:11:16Z` -> Unlockable `2026-12-29`) |

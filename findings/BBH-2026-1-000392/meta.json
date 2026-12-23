@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-1-000392",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (CKB-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "CKB-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "25399ee0a7ab1a4cbb3d18e6568177c72fea8d424fcfc3bdc763cdbd0f6f5a2c",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "282bb1e4df56e142c977e0a09d2022a71bb1cc321efc1d197c3a5c907e768bd4",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "nervosnetwork",
+    "repo": "ckb",
+    "url": "https://github.com/nervosnetwork/ckb",
+    "commit": "81a97850650efb68620ae9796b52d5b3c56fd60a",
+    "chain_type": "UTXO Cell-Model L1 PoW (NC-Max / Eaglesong / RISC-V CKB-VM v2, Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

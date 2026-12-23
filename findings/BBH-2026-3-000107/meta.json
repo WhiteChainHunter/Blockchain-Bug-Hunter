@@ -2,7 +2,7 @@
   "id": "BBH-2026-3-000107",
   "severity": 3,
   "severity_label": "Low",
-  "title": "Encrypted S3 Low Advisory \u2014 Wallet & Privacy RPC Hardening Layer (SOQ-2026)",
+  "title": "S3 Low \u2014 Sealed (SOQ-2026)",
   "redacted": true,
   "target": {
     "org": "soqucoin",
@@ -12,15 +12,13 @@
     "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ"
   },
   "audit": {
-    "layers": [
-      "L10"
-    ],
-    "economic_tier": "Low-Wallet",
-    "economic_category": "Wallet & RPC Hardening",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "estimated_exposure": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "fix_phase": "P2-Wallet-Hardening"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

@@ -10,7 +10,7 @@
 | **Severity** | `S0` — **Critical** |
 | **Target Repository** | [ignotusnemo/parano1d](https://github.com/ignotusnemo/parano1d) |
 | **Pinned Commit** | `6a483f5d9510a7cceec9dbc9df73793f5eda38d2` (`v2.1.1`) |
-| **Audit Layer(s)** | L1, L3 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T05:22:22Z` -> Unlockable `2026-12-29`) |

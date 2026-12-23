@@ -19,22 +19,22 @@
 
 | Finding ID | Severity | Layer(s) | Summary |
 | :--- | :---: | :---: | :--- |
-| [`BBH-2026-0-000153`](../../../findings/BBH-2026-0-000153/REPORT.md) | `S0 Critical` | `L1, L2, L6` | Encrypted S0 Critical Advisory — Transaction Replay Protection & Consensus Layer (WRT-2026) |
-| [`BBH-2026-0-000154`](../../../findings/BBH-2026-0-000154/REPORT.md) | `S0 Critical` | `L1, L3, L4, L5, L6` | Encrypted S0 Critical Advisory — Leader SignedSnapshot Authentication Layer (WRT-2026) |
-| [`BBH-2026-0-000155`](../../../findings/BBH-2026-0-000155/REPORT.md) | `S0 Critical` | `L4, L5` | Encrypted S0 Critical Advisory — P2P BatchreqMsg Deserialization Layer (WRT-2026) |
-| [`BBH-2026-0-000156`](../../../findings/BBH-2026-0-000156/REPORT.md) | `S0 Critical` | `L4, L5` | Encrypted S0 Critical Advisory — P2P PeerChain State Machine Layer (WRT-2026) |
-| [`BBH-2026-0-000157`](../../../findings/BBH-2026-0-000157/REPORT.md) | `S0 Critical` | `L5` | Encrypted S0 Critical Advisory — BlitzSync Header Verification Layer (WRT-2026) |
-| [`BBH-2026-0-000158`](../../../findings/BBH-2026-0-000158/REPORT.md) | `S0 Critical` | `L4, L5` | Encrypted S0 Critical Advisory — BlitzSync HeaderDownload State Integrity Layer (WRT-2026) |
-| [`BBH-2026-0-000159`](../../../findings/BBH-2026-0-000159/REPORT.md) | `S0 Critical` | `L4, L5` | Encrypted S0 Critical Advisory — Libuv Asynchronous Networking Memory Safety Layer (WRT-2026) |
-| [`BBH-2026-0-000160`](../../../findings/BBH-2026-0-000160/REPORT.md) | `S0 Critical` | `L4, L10` | Encrypted S0 Critical Advisory — Public HTTP API Memory Safety Layer (WRT-2026) |
-| [`BBH-2026-0-000161`](../../../findings/BBH-2026-0-000161/REPORT.md) | `S0 Critical` | `L4, L10` | Encrypted S0 Critical Advisory — Stratum Server Memory Safety Layer (WRT-2026) |
-| [`BBH-2026-1-000162`](../../../findings/BBH-2026-1-000162/REPORT.md) | `S1 High` | `L1, L2, L8, L9` | Encrypted S1 High Advisory — Reorg Rollback & BlockGenerator Reliability Layer (WRT-2026) |
-| [`BBH-2026-1-000163`](../../../findings/BBH-2026-1-000163/REPORT.md) | `S1 High` | `L1, L2, L8, L9` | Encrypted S1 High Advisory — ChainDB Stage Commit & Pruning Integrity Layer (WRT-2026) |
-| [`BBH-2026-1-000164`](../../../findings/BBH-2026-1-000164/REPORT.md) | `S1 High` | `L1, L2, L3` | Encrypted S1 High Advisory — Build Configuration & Side-Effecting Assert Layer (WRT-2026) |
-| [`BBH-2026-1-000165`](../../../findings/BBH-2026-1-000165/REPORT.md) | `S1 High` | `L4, L10` | Encrypted S1 High Advisory — HTTP API Parsing & Memory Bounds Layer (WRT-2026) |
-| [`BBH-2026-1-000166`](../../../findings/BBH-2026-1-000166/REPORT.md) | `S1 High` | `L4, L5` | Encrypted S1 High Advisory — P2P AddressManager Memory Safety Layer (WRT-2026) |
-| [`BBH-2026-1-000167`](../../../findings/BBH-2026-1-000167/REPORT.md) | `S1 High` | `L5` | Encrypted S1 High Advisory — BlitzSync Stage & Fork Probing Layer (WRT-2026) |
-| [`BBH-2026-1-000168`](../../../findings/BBH-2026-1-000168/REPORT.md) | `S1 High` | `L4, L5, L8` | Encrypted S1 High Advisory — P2P Relay Rate-Limiting & Codec Layer (WRT-2026) |
+| [`BBH-2026-0-000153`](../../../findings/BBH-2026-0-000153/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000154`](../../../findings/BBH-2026-0-000154/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000155`](../../../findings/BBH-2026-0-000155/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000156`](../../../findings/BBH-2026-0-000156/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000157`](../../../findings/BBH-2026-0-000157/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000158`](../../../findings/BBH-2026-0-000158/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000159`](../../../findings/BBH-2026-0-000159/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000160`](../../../findings/BBH-2026-0-000160/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000161`](../../../findings/BBH-2026-0-000161/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000162`](../../../findings/BBH-2026-1-000162/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000163`](../../../findings/BBH-2026-1-000163/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000164`](../../../findings/BBH-2026-1-000164/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000165`](../../../findings/BBH-2026-1-000165/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000166`](../../../findings/BBH-2026-1-000166/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000167`](../../../findings/BBH-2026-1-000167/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000168`](../../../findings/BBH-2026-1-000168/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
 | [`BBH-2026-2-000169`](../../../findings/BBH-2026-2-000169/REPORT.md) | `S2 Medium` | `L1` | warthog-core: inverted tmax > tnew comparison in TimestampValidator::append permanently disables the anti-time-drop consensus rule |
 | [`BBH-2026-2-000170`](../../../findings/BBH-2026-2-000170/REPORT.md) | `S2 Medium` | `L2, L4, L10` | warthog-core: BodyView::merkle_root() called before BodyView::valid() (SIGABRT/uninitialized read) & uninitialized stack read in GET /tools/janushash_number/:headerhex |
 | [`BBH-2026-2-000171`](../../../findings/BBH-2026-2-000171/REPORT.md) | `S2 Medium` | `L10` | warthog-core: wallet plaintext 0644 private key storage, no zeroization, URL-path privkey endpoint, and unchecked optional dereference in api_call.cpp |

@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-1-000484",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (KASPA-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "KASPA-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "556dd18f4e4f61903baee480bd7404a5b4bb0392b4d3fd62b40ccec0ba9b4d4f",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "df474e7bb786e8af69182ae00416b1ec5d770c33b5f5b32b871763e5f1a96b3b",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "kaspanet",
+    "repo": "rusty-kaspa",
+    "url": "https://github.com/kaspanet/rusty-kaspa",
+    "commit": "2607c4629fe3eddad4e957247c6955358fc96e04",
+    "chain_type": "UTXO BlockDAG L1 PoW (GHOSTDAG / kHeavyHash, Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -10,7 +10,7 @@
 | **Severity** | `S0` — **Critical** |
 | **Target Repository** | [ergoplatform/ergo](https://github.com/ergoplatform/ergo) |
 | **Pinned Commit** | `c1a69f65df2228ce26b7d1c2360b472ef79fc55c` (`v6.0.8`) |
-| **Audit Layer(s)** | L4, L7 |
+| **Audit Layer(s)** | Embargoed |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting ([GHSA-25gf-rqmf-vc94](https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94)) |
 | **Disclosure Window** | 31-day coordinated embargo (Sealed `2026-12-23T06:59:38Z` -> Scheduled Unlock `2027-01-23`) |
 | **Current Status** | `reported_private` (coordinated private disclosure) |

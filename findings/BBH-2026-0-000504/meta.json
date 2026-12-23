@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-0-000504",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "S0 Critical \u2014 Sealed (STX-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "STX-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "e20f216f892af63a7d7f77b9c342de40cc6a808c33e6583870f8d6c082affd81",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "57e5686e43671957f4538a3caedca2464c79ad4dfde397e655117f9ec1a8236e",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "stacks-network",
+    "repo": "stacks-core",
+    "url": "https://github.com/stacks-network/stacks-core",
+    "commit": "6f78a6186f997907378635b08e53c145f8117b01",
+    "chain_type": "Bitcoin L2 / PoX-5 Nakamoto Consensus / Clarity VM (Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

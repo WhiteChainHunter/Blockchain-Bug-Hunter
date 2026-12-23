@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000221",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "Encrypted S0 Critical Advisory \u2014 MoveVM Privileged Root Signer Delegation Layer (INIT-2026)",
+  "title": "S0 Critical \u2014 Sealed (INIT-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,16 +25,13 @@
     "chain_type": "Cosmos SDK + MoveVM Hybrid L1 (ABCI++ / Enshrined Liquidity / Multi-Denom Staking, Go)"
   },
   "audit": {
-    "layers": [
-      "L3",
-      "L4"
-    ],
-    "economic_tier": "Critical-Direct",
-    "economic_category": "MoveVM Privilege Escalation / Root 0x1 Signer Passed to External CLAMM Module in BeginBlocker",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P0-MoveVM-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

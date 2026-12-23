@@ -2,7 +2,7 @@
   "id": "BBH-2026-4-000108",
   "severity": 4,
   "severity_label": "Info",
-  "title": "Encrypted S4 Info Advisory \u2014 Dormant & Pre-Activation Code Hardening (SOQ-2026)",
+  "title": "S4 Info \u2014 Sealed (SOQ-2026)",
   "redacted": true,
   "target": {
     "org": "soqucoin",
@@ -12,16 +12,13 @@
     "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ"
   },
   "audit": {
-    "layers": [
-      "L2",
-      "L6"
-    ],
-    "economic_tier": "Informational",
-    "economic_category": "Defense-in-Depth Hardening",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": false,
-    "trigger_threshold": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "estimated_exposure": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "fix_phase": "P3-Cleanup"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

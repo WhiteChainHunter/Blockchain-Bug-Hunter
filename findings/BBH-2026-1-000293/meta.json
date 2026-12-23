@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000293",
   "severity": 1,
   "severity_label": "High",
-  "title": "Encrypted S1 High Advisory \u2014 Orphan Witness Malleation & Block Sync Recovery Layer (PRL-2026)",
+  "title": "S1 High \u2014 Sealed (PRL-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,16 +25,13 @@
     "chain_type": "ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust)"
   },
   "audit": {
-    "layers": [
-      "L1",
-      "L5"
-    ],
-    "economic_tier": "High-DoS",
-    "economic_category": "P2P Sync & Blockchain / Orphan Witness Malleation Poisoning & Indefinite Tip Stall",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P0-Sync-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

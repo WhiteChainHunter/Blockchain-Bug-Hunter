@@ -10,7 +10,7 @@
 | **Severity** | `S2` — **Medium** |
 | **Target Repository** | [soqucoin/soqucoin](https://github.com/soqucoin/soqucoin) |
 | **Pinned Commit** | `e7328e85e6dd62b0f418d37396f5db5fe7974ee5` (`v2.5.x` / `v2.7.0`) |
-| **Audit Layer(s)** | L2, L10 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | Extended pending fix (Sealed `2026-12-23T05:36:32Z` -> Unlockable `2027-01-15`) |

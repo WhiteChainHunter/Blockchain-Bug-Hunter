@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000019",
   "severity": 1,
   "severity_label": "High",
-  "title": "Encrypted S1 High Advisory \u2014 Recursive Proof & Monetary Policy (NEP-2026)",
+  "title": "S1 High \u2014 Sealed (NEP-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,16 +25,13 @@
     "chain_type": "Privacy L1 PoW / STARK / Mutator Set"
   },
   "audit": {
-    "layers": [
-      "L6",
-      "L9"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "Recursive Proof / Monetary Policy",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "Protocol Hardfork / Proof-Rule Patch"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

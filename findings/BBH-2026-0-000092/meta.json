@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000092",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "Encrypted S0 Critical Advisory \u2014 Consensus & Asset Authority Layer (SOQ-2026)",
+  "title": "S0 Critical \u2014 Sealed (SOQ-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,16 +25,13 @@
     "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ"
   },
   "audit": {
-    "layers": [
-      "L6",
-      "L7"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "Consensus / Asset Authority Layer",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": false,
-    "trigger_threshold": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "estimated_exposure": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "fix_phase": "P0-Pre-Activation-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

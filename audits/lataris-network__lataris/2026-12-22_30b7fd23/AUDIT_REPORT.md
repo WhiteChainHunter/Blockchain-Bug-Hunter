@@ -19,11 +19,11 @@
 
 | Finding ID | Severity | Layer(s) | Summary |
 | :--- | :---: | :---: | :--- |
-| [`BBH-2026-0-000136`](../../../findings/BBH-2026-0-000136/REPORT.md) | `S0 Critical` | `L8` | Encrypted S0 Critical Advisory — Storage Atomicity & UTXO Integrity Layer (LTR-2026) |
-| [`BBH-2026-1-000137`](../../../findings/BBH-2026-1-000137/REPORT.md) | `S1 High` | `L1, L3, L7` | Encrypted S1 High Advisory — Chainwork & Fork-Choice Persistence Layer (LTR-2026) |
-| [`BBH-2026-1-000138`](../../../findings/BBH-2026-1-000138/REPORT.md) | `S1 High` | `L1, L3, L6` | Encrypted S1 High Advisory — RandomX Key Pinning & Pre-Verification Layer (LTR-2026) |
-| [`BBH-2026-1-000139`](../../../findings/BBH-2026-1-000139/REPORT.md) | `S1 High` | `L5` | Encrypted S1 High Advisory — P2P Headers Pre-Sync Liveness Layer (LTR-2026) |
-| [`BBH-2026-1-000140`](../../../findings/BBH-2026-1-000140/REPORT.md) | `S1 High` | `L5` | Encrypted S1 High Advisory — Tor/I2P Overlay Peer Management Layer (LTR-2026) |
+| [`BBH-2026-0-000136`](../../../findings/BBH-2026-0-000136/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000137`](../../../findings/BBH-2026-1-000137/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000138`](../../../findings/BBH-2026-1-000138/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000139`](../../../findings/BBH-2026-1-000139/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000140`](../../../findings/BBH-2026-1-000140/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
 | [`BBH-2026-2-000141`](../../../findings/BBH-2026-2-000141/REPORT.md) | `S2 Medium` | `L3, L7` | ltr-chain: non-atomic persistence in Chainstate::invalidate_block and missing failed-tip check in Chainstate::load leave FAILED|MANUAL block as active tip across restarts |
 | [`BBH-2026-2-000142`](../../../findings/BBH-2026-2-000142/REPORT.md) | `S2 Medium` | `L9` | ltr-maker / ltr-swap: missing IPv6 /48 accounting, non-evicting O(N^2) RateLimiter, lock-held RPCs, premature index fsync, and unbounded axum::serve allow swap-book lockout |
 | [`BBH-2026-2-000143`](../../../findings/BBH-2026-2-000143/REPORT.md) | `S2 Medium` | `L8` | ltr-mempool: non-atomic RBF replacement evicts high-fee CPFP packages before POL-7 size trimming and ignores combined package feerate |

@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000167",
   "severity": 1,
   "severity_label": "High",
-  "title": "Encrypted S1 High Advisory \u2014 BlitzSync Stage & Fork Probing Layer (WRT-2026)",
+  "title": "S1 High \u2014 Sealed (WRT-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,15 +25,13 @@
     "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
   },
   "audit": {
-    "layers": [
-      "L5"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "P2P Sync / In-Place Stage Mutation Crash & Infinite Probe Loop",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P1-P2P-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

@@ -19,20 +19,20 @@
 
 | Finding ID | Severity | Layer(s) | Summary |
 | :--- | :---: | :---: | :--- |
-| [`BBH-2026-0-000109`](../../../findings/BBH-2026-0-000109/REPORT.md) | `S0 Critical` | `L2, L3` | Encrypted S0 Critical Advisory — MultiSig & DAG Execution Layer (XEL-2026) |
-| [`BBH-2026-0-000110`](../../../findings/BBH-2026-0-000110/REPORT.md) | `S0 Critical` | `L2, L3` | Encrypted S0 Critical Advisory — Transaction State Atomicity Layer (XEL-2026) |
-| [`BBH-2026-0-000111`](../../../findings/BBH-2026-0-000111/REPORT.md) | `S0 Critical` | `L3` | Encrypted S0 Critical Advisory — BlockDAG Ordering & Validation Layer (XEL-2026) |
-| [`BBH-2026-0-000112`](../../../findings/BBH-2026-0-000112/REPORT.md) | `S0 Critical` | `L4` | Encrypted S0 Critical Advisory — Fast Sync / Bootstrap State Integrity Layer (XEL-2026) |
-| [`BBH-2026-0-000113`](../../../findings/BBH-2026-0-000113/REPORT.md) | `S0 Critical` | `L4` | Encrypted S0 Critical Advisory — P2P Chain Synchronization Liveness Layer (XEL-2026) |
-| [`BBH-2026-1-000114`](../../../findings/BBH-2026-1-000114/REPORT.md) | `S1 High` | `L6, L7` | Encrypted S1 High Advisory — Smart Contract VM Storage Gas Metering Layer (XEL-2026) |
-| [`BBH-2026-1-000115`](../../../findings/BBH-2026-1-000115/REPORT.md) | `S1 High` | `L2, L3` | Encrypted S1 High Advisory — DAG Traversal Complexity Layer (XEL-2026) |
-| [`BBH-2026-1-000116`](../../../findings/BBH-2026-1-000116/REPORT.md) | `S1 High` | `L3` | Encrypted S1 High Advisory — BlockDAG Base Selection & Caching Layer (XEL-2026) |
-| [`BBH-2026-1-000117`](../../../findings/BBH-2026-1-000117/REPORT.md) | `S1 High` | `L4` | Encrypted S1 High Advisory — P2P Peer Misbehavior Enforcement Layer (XEL-2026) |
-| [`BBH-2026-1-000118`](../../../findings/BBH-2026-1-000118/REPORT.md) | `S1 High` | `L5` | Encrypted S1 High Advisory — Mempool Pre-Signature Validation & Lock Contention Layer (XEL-2026) |
-| [`BBH-2026-1-000119`](../../../findings/BBH-2026-1-000119/REPORT.md) | `S1 High` | `L8` | Encrypted S1 High Advisory — Storage Snapshot Atomicity Layer (XEL-2026) |
-| [`BBH-2026-1-000120`](../../../findings/BBH-2026-1-000120/REPORT.md) | `S1 High` | `L8` | Encrypted S1 High Advisory — Nested Snapshot & Cache Consistency Layer (XEL-2026) |
-| [`BBH-2026-1-000121`](../../../findings/BBH-2026-1-000121/REPORT.md) | `S1 High` | `L9` | Encrypted S1 High Advisory — RPC Concurrency & Mining Endpoint Exposure Layer (XEL-2026) |
-| [`BBH-2026-1-000122`](../../../findings/BBH-2026-1-000122/REPORT.md) | `S1 High` | `L10` | Encrypted S1 High Advisory — Wallet Reorg Integrity & XSWD Access Control Layer (XEL-2026) |
+| [`BBH-2026-0-000109`](../../../findings/BBH-2026-0-000109/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000110`](../../../findings/BBH-2026-0-000110/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000111`](../../../findings/BBH-2026-0-000111/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000112`](../../../findings/BBH-2026-0-000112/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000113`](../../../findings/BBH-2026-0-000113/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000114`](../../../findings/BBH-2026-1-000114/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000115`](../../../findings/BBH-2026-1-000115/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000116`](../../../findings/BBH-2026-1-000116/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000117`](../../../findings/BBH-2026-1-000117/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000118`](../../../findings/BBH-2026-1-000118/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000119`](../../../findings/BBH-2026-1-000119/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000120`](../../../findings/BBH-2026-1-000120/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000121`](../../../findings/BBH-2026-1-000121/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
+| [`BBH-2026-1-000122`](../../../findings/BBH-2026-1-000122/REPORT.md) | `S1 High` | — | Embargoed (Sealed) |
 | [`BBH-2026-2-000123`](../../../findings/BBH-2026-2-000123/REPORT.md) | `S2 Medium` | `L3, L6` | xelis_daemon: cache-poisoning abort (BlockchainError::NoContractBalance) in get_contract_balance_for_gas when XELIS_ASSET is cached as None |
 | [`BBH-2026-2-000124`](../../../findings/BBH-2026-2-000124/REPORT.md) | `S2 Medium` | `L2, L6` | xelis_daemon: same-block contract transfer + outgoing TX drops output_balance / BalanceType::Both, invalidating queued chained transactions |
 | [`BBH-2026-2-000125`](../../../findings/BBH-2026-2-000125/REPORT.md) | `S2 Medium` | `L4` | xelis_daemon: P2P X25519 key exchange reuses ChaCha20-Poly1305 (key, nonce=0) across both peers, omits was_contributory check, and races on 1 GiB key rotation |

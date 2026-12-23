@@ -10,7 +10,7 @@
 | **Severity** | `S1` — **High** |
 | **Target Repository** | [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) |
 | **Pinned Commit** | `18ef9a0f796bba988ff2ce7220854aa8ae09af6f` (`v1.6.3`) |
-| **Audit Layer(s)** | L1, L5 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T09:29:18Z` -> Unlockable `2026-12-29`) |

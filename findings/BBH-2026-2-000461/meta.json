@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000461",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (CFX-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "CFX-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "215a90dfd24cfc3d4715837b2c5dbf328b0dae43868b8f693f1b46e79b1bb51d",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "b9584d5e206114b41369f7e925139cb863c1a99dc91bc089aba5588eb124f446",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "Conflux-Chain",
+    "repo": "conflux-rust",
+    "url": "https://github.com/Conflux-Chain/conflux-rust",
+    "commit": "642b974a6dd7f679c660d0e6387be601f280a473",
+    "chain_type": "Tree-Graph Hybrid PoW (Octopus) / PoS Finality EVM L1 (Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

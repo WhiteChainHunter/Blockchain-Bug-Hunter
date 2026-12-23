@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000316",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "Encrypted S0 Critical Advisory \u2014 Consensus / System Parameters Validation Layer (ERG-2026)",
+  "title": "S0 Critical \u2014 Sealed (ERG-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,17 +25,13 @@
     "chain_type": "UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala)"
   },
   "audit": {
-    "layers": [
-      "L1",
-      "L5",
-      "L6"
-    ],
-    "economic_tier": "Critical-Consensus",
-    "economic_category": "Consensus / System Parameters Validation Layer",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
-    "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-23)",
-    "fix_phase": "P0-Consensus-Fix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

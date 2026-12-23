@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000278",
   "severity": 1,
   "severity_label": "High",
-  "title": "Encrypted S1 High Advisory \u2014 Consensus / Gas-Limit Policy Layer (QRL-2026)",
+  "title": "S1 High \u2014 Sealed (QRL-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,20 +25,16 @@
     "chain_type": "Post-Quantum EVM L1 (QRL 2.0 / Zond) / ML-DSA-87 / XMSS"
   },
   "audit": {
-    "layers": [
-      "L1",
-      "L5",
-      "L7"
-    ],
-    "economic_tier": "Medium-Indirect",
-    "economic_category": "Consensus / Gas-Limit Policy Layer",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-10)",
-    "estimated_exposure": "Encrypted proof-of-audit commitment pending coordinated disclosure (2027-01-10)",
-    "fix_phase": "P0-Consensus-Fix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported",
+    "status": "reported_private",
     "disclosure_mode": "private_email_disclosure",
     "found_at": "2026-12-22",
     "confirmed_at": "2026-12-22",

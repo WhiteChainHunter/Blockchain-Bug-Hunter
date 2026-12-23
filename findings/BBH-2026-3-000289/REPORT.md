@@ -10,10 +10,10 @@
 | **Severity** | `S3` — **Low** |
 | **Target Repository** | [theQRL/go-qrl](https://github.com/theQRL/go-qrl) |
 | **Pinned Commit** | `7fc537503648d6008f36ab9a8e34bd8ced1c2733` (`v0.3.3`) |
-| **Audit Layer(s)** | L9 |
+| **Audit Layer(s)** | Embargoed |
 | **Disclosure Channel** | Private Coordinated Disclosure ([QRL Security Report](https://theqrl.org/security-report/)) |
 | **Disclosure Window** | 18-day coordinated embargo (Sealed `2026-12-23T06:45:33Z` -> Scheduled Unlock `2027-01-10`) |
-| **Current Status** | `reported` (coordinated private disclosure) |
+| **Current Status** | `reported_private` (coordinated private disclosure) |
 
 ## Cryptographic Commitment & Sealed Payload
 

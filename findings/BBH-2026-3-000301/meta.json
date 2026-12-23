@@ -2,7 +2,7 @@
   "id": "BBH-2026-3-000301",
   "severity": 3,
   "severity_label": "Low",
-  "title": "Encrypted S3 Low Advisory \u2014 Block Timestamp Monotonicity & RPC Layer (PRL-2026)",
+  "title": "S3 Low \u2014 Sealed (PRL-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,16 +25,13 @@
     "chain_type": "ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust)"
   },
   "audit": {
-    "layers": [
-      "L1",
-      "L9"
-    ],
-    "economic_tier": "Low-Hygiene",
-    "economic_category": "Mining & RPC / Strict +1s Monotonicity Collision with +5m MaxTimeOffset & rpcserver Bugs",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P3-Mining-Hygiene"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

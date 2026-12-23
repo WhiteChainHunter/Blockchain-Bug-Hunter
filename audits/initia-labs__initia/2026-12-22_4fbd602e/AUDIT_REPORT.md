@@ -20,8 +20,8 @@
 
 | Finding ID | Severity | Layer(s) | Sealed Advisory |
 | :--- | :---: | :---: | :--- |
-| [`BBH-2026-0-000220`](../../../findings/BBH-2026-0-000220/REPORT.md) | `S0 Critical` | `L1, L7` | Encrypted S0 Critical Advisory — ABCI++ Proposal Sizing & Consensus Liveness Layer (INIT-2026) |
-| [`BBH-2026-0-000221`](../../../findings/BBH-2026-0-000221/REPORT.md) | `S0 Critical` | `L3, L4` | Encrypted S0 Critical Advisory — MoveVM Privileged Root Signer Delegation Layer (INIT-2026) |
+| [`BBH-2026-0-000220`](../../../findings/BBH-2026-0-000220/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000221`](../../../findings/BBH-2026-0-000221/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
 
 ## Verified Clean Highlights
 

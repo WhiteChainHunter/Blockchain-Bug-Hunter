@@ -2,7 +2,7 @@
   "id": "BBH-2026-2-000103",
   "severity": 2,
   "severity_label": "Medium",
-  "title": "Encrypted S2 Medium Advisory \u2014 Auxiliary Stratum Bridge Layer (SOQ-2026)",
+  "title": "S2 Medium \u2014 Sealed (SOQ-2026)",
   "redacted": true,
   "target": {
     "org": "soqucoin",
@@ -12,16 +12,13 @@
     "chain_type": "Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ"
   },
   "audit": {
-    "layers": [
-      "L8",
-      "L9"
-    ],
-    "economic_tier": "Medium-Infra",
-    "economic_category": "Mining Bridge Validation",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "estimated_exposure": "Encrypted pending upstream fix (extended disclosure window until 2027-01-15)",
-    "fix_phase": "P1-Infra-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

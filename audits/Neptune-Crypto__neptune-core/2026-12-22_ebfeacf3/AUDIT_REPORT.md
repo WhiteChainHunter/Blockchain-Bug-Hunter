@@ -16,11 +16,11 @@ Instead of empty placeholders, every advisory below is published as an authentic
 
 | ID | Severity | Layer(s) | Plaintext SHA-256 (Prefix) | Encrypted Envelope | Private Advisory |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`BBH-2026-0-000016`](../../../findings/BBH-2026-0-000016/REPORT.md) | `S0` Critical | L1, L4 | `660ccfd152259df0...` | [`REPORT.enc.json`](../../../findings/BBH-2026-0-000016/REPORT.enc.json) | [`GHSA-5v9g-5w86-mv4h`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-5v9g-5w86-mv4h) |
-| [`BBH-2026-0-000017`](../../../findings/BBH-2026-0-000017/REPORT.md) | `S0` Critical | L1, L5 | `530a3d786a87fb41...` | [`REPORT.enc.json`](../../../findings/BBH-2026-0-000017/REPORT.enc.json) | [`GHSA-8vgc-xcm3-77pv`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-8vgc-xcm3-77pv) |
-| [`BBH-2026-1-000018`](../../../findings/BBH-2026-1-000018/REPORT.md) | `S1` High | L5 | `4909a3a24894391d...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000018/REPORT.enc.json) | [`GHSA-vhpw-4pc5-m9m9`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-vhpw-4pc5-m9m9) |
-| [`BBH-2026-1-000019`](../../../findings/BBH-2026-1-000019/REPORT.md) | `S1` High | L6, L9 | `e6b3cd3a97505f59...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000019/REPORT.enc.json) | [`GHSA-c83h-rg6h-vpcg`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-c83h-rg6h-vpcg) |
-| [`BBH-2026-1-000020`](../../../findings/BBH-2026-1-000020/REPORT.md) | `S1` High | L5 | `99fbe3eb1c0149dc...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000020/REPORT.enc.json) | [`GHSA-rhpv-r8gh-rjf7`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-rhpv-r8gh-rjf7) |
+| [`BBH-2026-0-000016`](../../../findings/BBH-2026-0-000016/REPORT.md) | `S0` Critical | — | `660ccfd152259df0...` | [`REPORT.enc.json`](../../../findings/BBH-2026-0-000016/REPORT.enc.json) | [`GHSA-5v9g-5w86-mv4h`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-5v9g-5w86-mv4h) |
+| [`BBH-2026-0-000017`](../../../findings/BBH-2026-0-000017/REPORT.md) | `S0` Critical | — | `530a3d786a87fb41...` | [`REPORT.enc.json`](../../../findings/BBH-2026-0-000017/REPORT.enc.json) | [`GHSA-8vgc-xcm3-77pv`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-8vgc-xcm3-77pv) |
+| [`BBH-2026-1-000018`](../../../findings/BBH-2026-1-000018/REPORT.md) | `S1` High | — | `4909a3a24894391d...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000018/REPORT.enc.json) | [`GHSA-vhpw-4pc5-m9m9`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-vhpw-4pc5-m9m9) |
+| [`BBH-2026-1-000019`](../../../findings/BBH-2026-1-000019/REPORT.md) | `S1` High | — | `e6b3cd3a97505f59...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000019/REPORT.enc.json) | [`GHSA-c83h-rg6h-vpcg`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-c83h-rg6h-vpcg) |
+| [`BBH-2026-1-000020`](../../../findings/BBH-2026-1-000020/REPORT.md) | `S1` High | — | `99fbe3eb1c0149dc...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000020/REPORT.enc.json) | [`GHSA-rhpv-r8gh-rjf7`](https://github.com/Neptune-Crypto/neptune-core/security/advisories/GHSA-rhpv-r8gh-rjf7) |
 
 ---
 

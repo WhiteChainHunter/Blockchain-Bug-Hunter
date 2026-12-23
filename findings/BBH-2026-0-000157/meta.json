@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000157",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "Encrypted S0 Critical Advisory \u2014 BlitzSync Header Verification Layer (WRT-2026)",
+  "title": "S0 Critical \u2014 Sealed (WRT-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,15 +25,13 @@
     "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
   },
   "audit": {
-    "layers": [
-      "L5"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "P2P / BlitzSync Shared-Batch Poisoning Mass-Ban & Eclipse",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P0-P2P-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

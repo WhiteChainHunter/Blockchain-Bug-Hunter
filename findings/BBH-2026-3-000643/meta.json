@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-3-000643",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "S3 Low \u2014 Sealed (STR-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "STR-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "8ed444640c89df02c68e12eda1e38b63ded8483e7a0a9d4d0fbdc8bfaf103177",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "9c58ec7a015fbd84548b78650c3b209423395e3215f0bf0cce35d6a8f0f98609",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "piplabs",
+    "repo": "story",
+    "url": "https://github.com/piplabs/story",
+    "commit": "6629ed11b5176592a0d4df825c490ac082c3bdd6",
+    "chain_type": "IP-Native EVM + CometBFT L1 PoS (Engine API CL/EL, Go & Solidity)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

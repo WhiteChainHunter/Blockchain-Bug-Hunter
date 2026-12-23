@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-1-000356",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (ALPH-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "ALPH-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "20670e49c11528b191f36f0f37c1c2c6b9da3ae5c978bbae4aaab861ab2b1c5b",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 182,
+    "sealed_at": "2026-12-23T07:22:55Z",
+    "unlock_after": "2027-06-23",
+    "plaintext_sha256": "b593585de48ba4949b1fe0d39ed28ba07744b007d6b29c77fd95e0768e94fa62",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "alephium",
+    "repo": "alephium",
+    "url": "https://github.com/alephium/alephium",
+    "commit": "29da7fe23ccf8e7a07e2c008aa53082c487e264c",
+    "chain_type": "Sharded UTXO / Stateful Smart-Contract L1 PoW (BlockFlow Double-BLAKE3 / Ralph VM, Scala)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-22",
+    "confirmed_at": "2026-12-22",
+    "verified_at": "2026-12-23",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": null,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

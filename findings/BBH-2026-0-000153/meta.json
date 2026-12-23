@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000153",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "Encrypted S0 Critical Advisory \u2014 Transaction Replay Protection & Consensus Layer (WRT-2026)",
+  "title": "S0 Critical \u2014 Sealed (WRT-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,17 +25,13 @@
     "chain_type": "Account-Based L1 PoBW (Janushash CPUxGPU) / BlitzSync / C++23 From-Scratch Node"
   },
   "audit": {
-    "layers": [
-      "L1",
-      "L2",
-      "L6"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "Consensus / Zero-Key Transaction Replay & Chain Split",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P0-Consensus-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "acknowledged",

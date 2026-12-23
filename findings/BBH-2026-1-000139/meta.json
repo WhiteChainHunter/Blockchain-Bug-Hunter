@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000139",
   "severity": 1,
   "severity_label": "High",
-  "title": "Encrypted S1 High Advisory \u2014 P2P Headers Pre-Sync Liveness Layer (LTR-2026)",
+  "title": "S1 High \u2014 Sealed (LTR-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,15 +25,13 @@
     "chain_type": "Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps"
   },
   "audit": {
-    "layers": [
-      "L5"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "P2P Sync / Honest-Chain Abandonment & Peer Banning",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P0-Sync-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

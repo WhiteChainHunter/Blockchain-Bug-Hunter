@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000119",
   "severity": 1,
   "severity_label": "High",
-  "title": "Encrypted S1 High Advisory \u2014 Storage Snapshot Atomicity Layer (XEL-2026)",
+  "title": "S1 High \u2014 Sealed (XEL-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -25,15 +25,13 @@
     "chain_type": "Privacy BlockDAG L1 PoW (XelisHash) / Twisted ElGamal / Bulletproofs+ / Smart Contract VM"
   },
   "audit": {
-    "layers": [
-      "L8"
-    ],
-    "economic_tier": "High-Direct",
-    "economic_category": "Storage / Non-Atomic Crash-Induced Database Corruption",
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted during 7-day coordinated disclosure window",
-    "estimated_exposure": "Encrypted during 7-day coordinated disclosure window",
-    "fix_phase": "P1-Storage-Hotfix"
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",

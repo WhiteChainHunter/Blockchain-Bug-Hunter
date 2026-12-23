@@ -10,7 +10,7 @@
 | **Severity** | `S0` — **Critical** |
 | **Target Repository** | [initia-labs/initia](https://github.com/initia-labs/initia) |
 | **Pinned Commit** | `4fbd602e218b4e902d2c62bedd5d7b1263db47d6` (`v1.4.11+`) |
-| **Audit Layer(s)** | L3, L4 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T09:29:18Z` -> Unlockable `2026-12-29`) |

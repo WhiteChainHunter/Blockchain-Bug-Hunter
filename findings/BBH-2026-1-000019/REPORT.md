@@ -10,7 +10,7 @@
 | **Severity** | `S1` — **High** |
 | **Target Repository** | [Neptune-Crypto/neptune-core](https://github.com/Neptune-Crypto/neptune-core) |
 | **Pinned Commit** | `ebfeacf388ebaae1b48bf5e71dc26595e70de749` |
-| **Audit Layer(s)** | L6, L9 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T03:08:26Z` → Unlockable `2026-12-29`) |

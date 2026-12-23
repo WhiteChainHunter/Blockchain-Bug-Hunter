@@ -86,7 +86,7 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
             fid = f["id"]
             sev = SEV_BADGE[int(f["severity"])]
             proto = f"{f['target']['org']}/{f['target']['repo']}"
-            layers = ", ".join(f["audit"]["layers"])
+            layers = ", ".join(f["audit"]["layers"]) or "—"
             mainnet = "Yes" if f["audit"]["mainnet_reachable"] else "No"
             enc = f.get("encryption") or {}
             if enc.get("sealed"):

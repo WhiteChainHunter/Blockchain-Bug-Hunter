@@ -10,7 +10,7 @@
 | **Severity** | `S1` — **High** |
 | **Target Repository** | [lataris-network/lataris](https://github.com/lataris-network/lataris) |
 | **Pinned Commit** | `30b7fd23e0847b121b5dc3309218edd60523a5a6` (`v0.1.1+`) |
-| **Audit Layer(s)** | L1, L3, L7 |
+| **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **7 days** (Sealed `2026-12-22T08:11:16Z` -> Unlockable `2026-12-29`) |

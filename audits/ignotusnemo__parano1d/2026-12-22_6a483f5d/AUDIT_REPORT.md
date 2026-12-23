@@ -19,8 +19,8 @@
 
 | Finding ID | Severity | Layer(s) | Summary |
 | :--- | :---: | :---: | :--- |
-| [`BBH-2026-0-000064`](../../../findings/BBH-2026-0-000064/REPORT.md) | `S0 Critical` | `L1, L3` | Encrypted S0 Critical Advisory — Consensus & Difficulty Layer (NOID-2026) |
-| [`BBH-2026-0-000065`](../../../findings/BBH-2026-0-000065/REPORT.md) | `S0 Critical` | `L4` | Encrypted S0 Critical Advisory — State Storage & Reorg Layer (NOID-2026) |
+| [`BBH-2026-0-000064`](../../../findings/BBH-2026-0-000064/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
+| [`BBH-2026-0-000065`](../../../findings/BBH-2026-0-000065/REPORT.md) | `S0 Critical` | — | Embargoed (Sealed) |
 | [`BBH-2026-1-000066`](../../../findings/BBH-2026-1-000066/REPORT.md) | `S1 High` | `L6, L7` | noid_poseidon2b: GF(2^16) invariant subfield breaks active mainnet FeedForward Merkle compression in 2^16 calls and contradicts noid_soundness |
 | [`BBH-2026-1-000067`](../../../findings/BBH-2026-1-000067/REPORT.md) | `S1 High` | `L7` | noid_recursive: unconstrained trade payout output ordering in sequential_trade/kernel.rs::bind_payout_actions causes IVC soundness break and consensus split |
 | [`BBH-2026-1-000068`](../../../findings/BBH-2026-1-000068/REPORT.md) | `S1 High` | `L7` | noid_recursive: unconstrained trade funding input ordering in sequential_trade/kernel.rs::project_funding causes IVC soundness break and consensus split |
