@@ -14,16 +14,7 @@
 
 ## 8-Layer Audit Scope
 
-| Layer | Scope | Activation |
-| :---: | :--- | :---: |
-| **`L1`** | **Ledger, State Transition & Value Conservation** — transaction validity, supply/emission conservation, auth/script execution, and VM/host parity | Always |
-| **`L2`** | **Commitments, Canonical Encoding & Snapshot Binding** — header/body/state commitments, canonical serialization, AuxPoW, and snapshot/checkpoint integrity | Always |
-| **`L3`** | **DAA Difficulty Drift, Timestamps & Fork Choice** — difficulty adjustment stability, timestamp/time-warp resistance, chainwork accounting, and fork-choice/finality rules | Always |
-| **`L4`** | **PoW Work-to-Hash Formal Soundness (Lean 4)** — machine-checked verification that PoW computation strictly corresponds to final hash work with no hashrate amplification | PoW chains |
-| **`L5`** | **Node Runtime: Storage, P2P, Mempool, Mining & RPC** — persistence/reorg atomicity, crash/concurrency safety, P2P anti-DoS, mempool, mining/Stratum, and RPC/explorer surfaces | Always |
-| **`L6`** | **Full-Pipeline Computation Precision, Randomness & Entropy** — key/nonce/PRNG entropy, sampling uniformity, truncation/precision fidelity, and deterministic computation | Always |
-| **`L7`** | **Post-Quantum Cryptography (PQC) Quantum-Soundness** — verifying advertised PQC schemes are genuinely quantum-resistant without classical leakage, silent downgrade, or broken migration paths | PQC chains |
-| **`L8`** | **ZK / STARK Circuits & Proof Systems** — constraint systems (AIR/lookup/bus), circuit compiler fidelity, recursion, PCS/FRI, Fiat-Shamir, and nullifier soundness | ZK chains |
+Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value conservation, cryptographic commitments and canonical encoding, DAA difficulty drift, timestamp and fork-choice security, formal Lean 4 PoW work-to-hash soundness, node runtime resilience (storage/reorg, P2P, mempool, mining, and RPC), full-pipeline computation precision and entropy, post-quantum cryptography (PQC) soundness, and ZK/STARK proof systems.
 
 ## Severity & Disclosure Policy
 
