@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:24:13Z",
+  "generated_at": "2026-12-23T07:28:07Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 31,
@@ -21315,19 +21315,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21369,19 +21369,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21423,19 +21423,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21477,19 +21477,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21531,19 +21531,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21585,19 +21585,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21639,19 +21639,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21693,19 +21693,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21747,19 +21747,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21801,19 +21801,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21855,19 +21855,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21909,19 +21909,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21963,19 +21963,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22017,19 +22017,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22071,19 +22071,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22125,19 +22125,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22179,19 +22179,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22233,19 +22233,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22287,19 +22287,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22341,19 +22341,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22395,19 +22395,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22449,19 +22449,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22503,19 +22503,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22557,19 +22557,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -22611,19 +22611,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-v596-xhgr-7pg9",
+        "url": "https://github.com/kaspanet/rusty-kaspa/security/advisories/GHSA-v596-xhgr-7pg9",
         "fix_pr": null,
         "fix_commit": null
       },
