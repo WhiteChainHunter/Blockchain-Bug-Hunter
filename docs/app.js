@@ -22,6 +22,62 @@
 
   const STATUS_LABELS = Object.fromEntries(STATUSES.map((s) => [s.code, s.label]));
 
+  const PROJECT_META = {
+    "lunfardo314/proxima": { ticker: "PROX", name: "Proxima", icon: "./icons/prox.svg" },
+    "Neptune-Crypto/neptune-core": { ticker: "XNT", name: "Neptune", icon: "./icons/xnt.png" },
+    "z0-Network/z0": { ticker: "Z0", name: "z0 Network", icon: "./icons/z0.png" },
+    "ignotusnemo/parano1d": { ticker: "NOID", name: "Parano1d", icon: "./icons/noid.svg" },
+    "soqucoin/soqucoin": { ticker: "SOQ", name: "Soqucoin", icon: "./icons/soq.png" },
+    "xelis-project/xelis-blockchain": { ticker: "XEL", name: "XELIS", icon: "./icons/xel.png" },
+    "lataris-network/lataris": { ticker: "LTR", name: "Lataris", icon: "./icons/ltr.png" },
+    "warthog-network/core": { ticker: "WART", name: "Warthog", icon: "./icons/wart.png" },
+    "scruple-money/scruple": { ticker: "XSL", name: "Scruple", icon: "./icons/xsl.png" },
+    "iriumlabs/irium": { ticker: "IRM", name: "Irium", icon: "./icons/irm.png" },
+    "initia-labs/initia": { ticker: "INIT", name: "Initia", icon: "./icons/init.png" },
+    "pearl-research-labs/pearl": { ticker: "PRL", name: "Pearl", icon: "./icons/prl.png" },
+    "Tenrai-Technologies-Official/tenrai": { ticker: "TRAI", name: "Tenrai", icon: "./icons/trai.png" },
+    "theQRL/go-qrl": { ticker: "QRL", name: "QRL 2.0", icon: "./icons/qrl.png" },
+    "ergoplatform/ergo": { ticker: "ERG", name: "Ergo", icon: "./icons/erg.png" },
+    "alephium/alephium": { ticker: "ALPH", name: "Alephium", icon: "./icons/alph.png" },
+    "nervosnetwork/ckb": { ticker: "CKB", name: "Nervos", icon: "./icons/ckb.png" },
+    "nockchain/nockchain": { ticker: "NOCK", name: "Nockchain", icon: "./icons/nock.png" },
+    "Conflux-Chain/conflux-rust": { ticker: "CFX", name: "Conflux", icon: "./icons/cfx.png" },
+    "kaspanet/rusty-kaspa": { ticker: "KAS", name: "Kaspa", icon: "./icons/kas.png" },
+    "stacks-network/stacks-core": { ticker: "STX", name: "Stacks", icon: "./icons/stx.png" },
+    "availproject/avail": { ticker: "AVAIL", name: "Avail", icon: "./icons/avail.png" },
+    "babylonlabs-io/babylon": { ticker: "BABY", name: "Babylon", icon: "./icons/baby.png" },
+    "category-labs/monad-bft": { ticker: "MON", name: "Monad", icon: "./icons/mon.svg" },
+    "sei-protocol/sei-chain": { ticker: "SEI", name: "Sei", icon: "./icons/sei.png" },
+    "tari-project/tari": { ticker: "XTM", name: "Tari", icon: "./icons/xtm.png" },
+    "chainwayxyz/citrea": { ticker: "cBTC", name: "Citrea", icon: "./icons/cbtc.png" },
+    "piplabs/story": { ticker: "IP", name: "Story", icon: "./icons/ip.png" },
+    "berachain/beacon-kit": { ticker: "BERA", name: "Berachain", icon: "./icons/bera.png" },
+    "aleo-labs-protocol/snarkOS": { ticker: "ALEO", name: "Aleo", icon: "./icons/aleo.png" },
+    "Quantova/Quantova-Chain": { ticker: "QTOV", name: "Quantova", icon: "./icons/qtov.png" },
+    "SilasEigen/neb": { ticker: "NEB", name: "NEB", icon: "./icons/neb.png" },
+    "blocknetprivacy/core": { ticker: "BNT", name: "Blocknet", icon: "./icons/bnt.png" },
+  };
+
+  function getProjectMeta(org, repo) {
+    const full = `${org}/${repo}`;
+    const hit = PROJECT_META[full];
+    if (hit) return hit;
+    const raw = (repo || org || "?").replace(/[^a-zA-Z0-9]/g, "");
+    return {
+      ticker: raw.slice(0, 4).toUpperCase() || "L1",
+      name: repo || org || full,
+      icon: "",
+    };
+  }
+
+  function projectIconHtml(meta, sizeCls = "proj-ico-sm") {
+    if (meta && meta.icon) {
+      return `<span class="proj-ico ${sizeCls}"><img src="${esc(meta.icon)}" alt="${esc(meta.ticker)}" loading="lazy" decoding="async" /></span>`;
+    }
+    const abbr = esc((meta && meta.ticker ? meta.ticker : "?").slice(0, 3));
+    return `<span class="proj-ico ${sizeCls} proj-ico-fallback" aria-hidden="true">${abbr}</span>`;
+  }
+
   const state = {
     data: null,
     search: "",
@@ -324,6 +380,7 @@
 
     const stats = projects.map((p) => {
       const fullName = `${p.org}/${p.repo}`;
+      const meta = getProjectMeta(p.org, p.repo);
       const counts = [0, 0, 0, 0, 0];
       let total = 0;
       findings.forEach((f) => {
@@ -332,10 +389,10 @@
           total += 1;
         }
       });
-      return { repo: p.repo, fullName, counts, total };
+      return { repo: p.repo, fullName, meta, counts, total };
     });
 
-    stats.sort((a, b) => b.total - a.total || b.counts[0] - a.counts[0] || a.fullName.localeCompare(b.fullName));
+    stats.sort((a, b) => b.total - a.total || b.counts[0] - a.counts[0] || a.meta.ticker.localeCompare(b.meta.ticker));
     const top = stats.slice(0, 6);
     const maxTotal = Math.max(top[0].total, 1);
 
@@ -348,8 +405,8 @@
         return `<div class="top-proj-seg" style="width:${w}%; background:${sev.color}" title="${sev.label}: ${c}"></div>`;
       }).join("");
       return `
-        <div class="top-proj-row ${active}" data-top-project="${esc(item.fullName)}" title="Filter ${esc(item.fullName)}">
-          <span class="top-proj-name">${esc(item.repo)}</span>
+        <div class="top-proj-row ${active}" data-top-project="${esc(item.fullName)}" title="Filter ${esc(item.meta.ticker)} · ${esc(item.meta.name)} (${esc(item.fullName)})">
+          <span class="top-proj-name">${projectIconHtml(item.meta, "proj-ico-sm")}<span>${esc(item.meta.ticker)}</span><span class="top-proj-sub">${esc(item.meta.name)}</span></span>
           <div class="top-proj-track">${segs}</div>
           <span class="top-proj-count">${item.total}</span>
         </div>
@@ -366,15 +423,18 @@
 
   function populateProjectSelect(data) {
     const sel = document.getElementById("project-filter");
-    const projects = (data.projects || []).slice().sort((a, b) =>
-      `${a.org}/${a.repo}`.localeCompare(`${b.org}/${b.repo}`)
-    );
+    const projects = (data.projects || []).slice().sort((a, b) => {
+      const ma = getProjectMeta(a.org, a.repo);
+      const mb = getProjectMeta(b.org, b.repo);
+      return ma.ticker.localeCompare(mb.ticker) || `${a.org}/${a.repo}`.localeCompare(`${b.org}/${b.repo}`);
+    });
     sel.innerHTML =
       `<option value="">All Projects</option>` +
       projects
         .map((p) => {
           const full = `${p.org}/${p.repo}`;
-          return `<option value="${esc(full)}">${esc(full)}</option>`;
+          const m = getProjectMeta(p.org, p.repo);
+          return `<option value="${esc(full)}">${esc(m.ticker)} — ${esc(m.name)} (${esc(full)})</option>`;
         })
         .join("");
     sel.value = state.project;
@@ -403,9 +463,12 @@
     if (state.scope === "resolved" && !["fixed", "disclosed"].includes(f.lifecycle.status)) return false;
     const q = state.search.trim().toLowerCase();
     if (q) {
+      const pm = getProjectMeta(f.target.org, f.target.repo);
       const hay = [
         f.id,
         f.title,
+        pm.ticker,
+        pm.name,
         f.target.org,
         f.target.repo,
         (f.upstream && f.upstream.fix_release) || "",
@@ -460,10 +523,11 @@
         `<button type="button" class="qpill ${allProjActive}" data-quick-proj="">All Projects <span class="qpill-count">${baseForProj.length}</span></button>` +
         sortedProjects.map((p) => {
           const full = `${p.org}/${p.repo}`;
+          const m = getProjectMeta(p.org, p.repo);
           const c = pCounts[full] || 0;
           const active = state.project === full ? "is-active" : "";
           const zero = c === 0 && !active ? "is-zero" : "";
-          return `<button type="button" class="qpill ${active} ${zero}" data-quick-proj="${esc(full)}" title="Filter ${esc(full)}">${esc(p.repo)} <span class="qpill-count">${c}</span></button>`;
+          return `<button type="button" class="qpill ${active} ${zero}" data-quick-proj="${esc(full)}" title="Filter ${esc(m.ticker)} · ${esc(m.name)} (${esc(full)})">${projectIconHtml(m, "proj-ico-xs")}<span>${esc(m.ticker)}</span> <span class="qpill-count">${c}</span></button>`;
         }).join("");
 
       projBar.querySelectorAll("[data-quick-proj]").forEach((btn) => {
@@ -515,6 +579,7 @@
 
   function renderProjectCard(p, data, inactive) {
     const fullName = `${p.org}/${p.repo}`;
+    const meta = getProjectMeta(p.org, p.repo);
     const pFindings = (data.findings || []).filter(
       (f) => f.target.org === p.org && f.target.repo === p.repo
     );
@@ -563,12 +628,19 @@
     return `
       <article class="project-card ${active} ${inactive ? "is-inactive" : ""}">
         <div class="project-top">
-          <div class="project-title-wrap">
-            <div class="project-name" title="${esc(fullName)}">${esc(fullName)}</div>
-            <div class="project-chain" title="${esc(p.chain_type)}">${esc(p.chain_type)}</div>
+          <div class="project-head-left">
+            ${projectIconHtml(meta, "proj-ico-lg")}
+            <div class="project-title-wrap">
+              <div class="project-name" title="${esc(meta.ticker)} · ${esc(meta.name)} (${esc(fullName)})">
+                <span class="project-ticker">${esc(meta.ticker)}</span>
+                <span class="project-label">${esc(meta.name)}</span>
+              </div>
+              <div class="project-repo-sub" title="${esc(fullName)}">${esc(fullName)}</div>
+            </div>
           </div>
           ${projectStatusPill(p.status)}
         </div>
+        <div class="project-chain" title="${esc(p.chain_type)}">${esc(p.chain_type)}</div>
         <div class="project-meta">
           <code>${esc((p.audited_commit || "").slice(0, 8))}</code>
           <span>·</span>
@@ -631,7 +703,8 @@
     const psf = state.projectSevFilter;
 
     const projects = allProjects.filter((p) => {
-      if (pq && !`${p.org}/${p.repo} ${p.chain_type} ${p.release_tag || ""} ${p.repo_updated_at || ""}`.toLowerCase().includes(pq)) {
+      const m = getProjectMeta(p.org, p.repo);
+      if (pq && !`${m.ticker} ${m.name} ${p.org}/${p.repo} ${p.chain_type} ${p.release_tag || ""} ${p.repo_updated_at || ""}`.toLowerCase().includes(pq)) {
         return false;
       }
       if (psf) {
@@ -709,7 +782,9 @@
     if (state.sortKey === "severity") {
       cmp = (a.severity ?? 9) - (b.severity ?? 9);
     } else if (state.sortKey === "project") {
-      cmp = `${a.target.org}/${a.target.repo}`.localeCompare(`${b.target.org}/${b.target.repo}`);
+      const ma = getProjectMeta(a.target.org, a.target.repo);
+      const mb = getProjectMeta(b.target.org, b.target.repo);
+      cmp = ma.ticker.localeCompare(mb.ticker) || `${a.target.org}/${a.target.repo}`.localeCompare(`${b.target.org}/${b.target.repo}`);
     } else if (state.sortKey === "mainnet") {
       cmp = Number(Boolean(b.audit && b.audit.mainnet_reachable)) - Number(Boolean(a.audit && a.audit.mainnet_reachable));
     } else if (state.sortKey === "status") {
@@ -733,7 +808,9 @@
 
     const chips = [];
     if (state.project !== "") {
-      chips.push({ key: "project", val: state.project, label: `Project: ${state.project}` });
+      const [po, pr] = state.project.split("/");
+      const pm = getProjectMeta(po, pr);
+      chips.push({ key: "project", val: state.project, label: `Project: ${pm.ticker} · ${pm.name}` });
     }
     Array.from(state.severities).sort().forEach((s) => {
       const sevObj = SEVERITIES[Number(s)];
@@ -857,11 +934,12 @@
             ? ` · <a class="fix-link" href="${esc(fixReleaseUrl)}" target="_blank" rel="noopener">Fix ${esc(fixRelease || "Release")} ↗</a>`
             : "";
 
+        const pm = getProjectMeta(f.target.org, f.target.repo);
         return `
           <tr>
             <td class="col-id"><code>${esc(f.id)}</code></td>
             <td class="col-sev"><span class="pill ${sev.pill}">${sev.label}</span></td>
-            <td class="col-proj"><a href="${esc(f.target.url)}" target="_blank" rel="noopener">${esc(f.target.org)}/${esc(f.target.repo)}</a></td>
+            <td class="col-proj"><a class="proj-cell-link" href="${esc(f.target.url)}" target="_blank" rel="noopener" title="${esc(pm.ticker)} · ${esc(pm.name)} (${esc(f.target.org)}/${esc(f.target.repo)})">${projectIconHtml(pm, "proj-ico-sm")}<span class="proj-cell-ticker">${esc(pm.ticker)}</span><span class="proj-cell-name">${esc(pm.name)}</span></a></td>
             <td class="col-summary">${titleCell}</td>
             <td class="cell-center">${mainnet}</td>
             <td class="col-status">${statusPill(f.lifecycle.status, f.redacted)}</td>
