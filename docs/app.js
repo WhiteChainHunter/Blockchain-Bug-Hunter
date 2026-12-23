@@ -56,6 +56,13 @@
     "Quantova/Quantova-Chain": { ticker: "QTOV", name: "Quantova", icon: "./icons/qtov.png" },
     "SilasEigen/neb": { ticker: "NEB", name: "NEB", icon: "./icons/neb.png" },
     "blocknetprivacy/core": { ticker: "BNT", name: "Blocknet", icon: "./icons/bnt.png" },
+    "btcqproof/bitcoin": { ticker: "BTCQ", name: "BTCQ", icon: "./icons/btcq.svg" },
+    "rime-network/rime": { ticker: "RIME", name: "Rime", icon: "./icons/rime.png" },
+    "bimbochainnetwork-gif/BimboChain-Node-Miner": { ticker: "BMC", name: "BimboChain", icon: "./icons/bmc.png" },
+    "neuralblockco/neuralblock": { ticker: "NEU", name: "NeuralBlock", icon: "./icons/neu.png" },
+    "CrimsonLuckyLabs/Canary-Coin": { ticker: "CANARY", name: "Canary", icon: "./icons/canary.png" },
+    "powmachina/powmachina": { ticker: "POWM", name: "PowMachina", icon: "./icons/powm.png" },
+    "armaxcore/armaxcoin": { ticker: "ARMX", name: "ArmaxCore", icon: "./icons/armx.png" },
   };
 
   function getProjectMeta(org, repo) {
