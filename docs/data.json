@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:00:21Z",
+  "generated_at": "2026-12-23T07:09:40Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 15,
@@ -12602,7 +12602,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12611,9 +12611,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -12660,7 +12660,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12669,9 +12669,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -12718,7 +12718,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12727,9 +12727,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -12776,7 +12776,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12785,9 +12785,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -12835,7 +12835,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12844,9 +12844,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -12893,7 +12893,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12902,9 +12902,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -12950,7 +12950,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -12959,9 +12959,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13007,7 +13007,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13016,9 +13016,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13064,7 +13064,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13073,9 +13073,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13121,7 +13121,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13130,9 +13130,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13179,7 +13179,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13188,9 +13188,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13237,7 +13237,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13246,9 +13246,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13294,7 +13294,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13303,9 +13303,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13351,7 +13351,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13360,9 +13360,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13407,7 +13407,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13416,9 +13416,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13463,7 +13463,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13472,9 +13472,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13520,7 +13520,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "private_email_disclosure",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
@@ -13529,9 +13529,9 @@
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "security_email",
-        "ghsa_id": null,
-        "url": "https://ergoblockchain.org",
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25gf-rqmf-vc94",
+        "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -13577,7 +13577,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13621,7 +13623,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13665,7 +13669,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13709,7 +13715,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13753,7 +13761,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13797,7 +13807,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13841,7 +13853,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13885,7 +13899,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13929,7 +13945,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -13972,7 +13990,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -14017,7 +14037,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -14060,7 +14082,9 @@
         "issue_number": 3032,
         "url": "https://github.com/ergoplatform/ergo/issues/3032",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -14103,7 +14127,9 @@
         "issue_number": 3033,
         "url": "https://github.com/ergoplatform/ergo/issues/3033",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -14147,7 +14173,9 @@
         "issue_number": 3033,
         "url": "https://github.com/ergoplatform/ergo/issues/3033",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -14191,7 +14219,9 @@
         "issue_number": 3033,
         "url": "https://github.com/ergoplatform/ergo/issues/3033",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     },
@@ -14234,7 +14264,9 @@
         "issue_number": 3033,
         "url": "https://github.com/ergoplatform/ergo/issues/3033",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+        "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
       },
       "related_kill_chains": []
     }

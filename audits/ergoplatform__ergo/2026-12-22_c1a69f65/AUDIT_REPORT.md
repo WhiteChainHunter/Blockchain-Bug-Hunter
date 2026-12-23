@@ -1,7 +1,7 @@
 # Ergo (`ergoplatform/ergo`) 10-Layer Protocol Security Audit Report
 
 > **Coordinated Disclosure & Proof-of-Audit Notice**: Purely defensive 10-layer white-box security audit of `ergoplatform/ergo` (`v6.0.8` / `master`, pinned commit `c1a69f65df2228ce26b7d1c2360b472ef79fc55c`). Across **33 verified findings** (`7 S0 Critical`, `10 S1 High`, `12 S2 Medium`, `3 S3 Low`, `1 S4 Info`):
-> - **All 17 `S0`/`S1` findings (`BBH-2026-0-000315`..`BBH-2026-1-000331`)** are strictly embargoed and sealed below as authenticated **AES-256-GCM** ciphertexts under 128-byte master key **`ERG-2026`** (fingerprint `SHA-256`: `6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6`) as a zero-disclosure timestamped proof-of-audit commitment while private coordinated disclosure proceeds through Ergo's official security channel. Scheduled unlock: **`2027-01-23`** (or earlier upon official patch release; extendable upon maintainer acknowledgement).
+> - **All 17 `S0`/`S1` findings (`BBH-2026-0-000315`..`BBH-2026-1-000331`)** are strictly embargoed and sealed below as authenticated **AES-256-GCM** ciphertexts under 128-byte master key **`ERG-2026`** (fingerprint `SHA-256`: `6f5b955b667ad50c60ac21813db5cfd437fc71c4cfb723a708fb583e5a3343d6`) as a zero-disclosure timestamped proof-of-audit commitment while private coordinated disclosure proceeds via `ergoplatform/ergo` GitHub Private Vulnerability Reporting ([GHSA-25gf-rqmf-vc94](https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94)). Scheduled unlock: **`2027-01-23`** (or earlier upon official patch release; extendable upon maintainer acknowledgement).
 > - **All 16 `S2`/`S3`/`S4` findings (`BBH-2026-2-000332`..`BBH-2026-4-000347`)** are published defensively in plaintext and reported via bundled upstream GitHub Issues [ergoplatform/ergo#3032](https://github.com/ergoplatform/ergo/issues/3032) (`S2` Medium) and [ergoplatform/ergo#3033](https://github.com/ergoplatform/ergo/issues/3033) (`S3` Low & `S4` Info).
 
 ## Scope & Metadata
@@ -13,8 +13,8 @@
 | **Protocol Architecture** | UTXO / ErgoScript (Sigma) L1 PoW (Autolykos v2 / NIPoPoW / AVL+, Scala) |
 | **Audit Date** | `2026-12-22` (verified `2026-12-23`) |
 | **Applicable Layers** | `L1`–`L10` |
-| **S0/S1 Disclosure Channel** | Private Coordinated Disclosure ([Ergo Platform](https://ergoblockchain.org)) — Sealed (`ERG-2026`, unlock `2027-01-23`) |
-| **S2–S4 Disclosure Channel** | Public GitHub Issues ([#3032](https://github.com/ergoplatform/ergo/issues/3032), [#3033](https://github.com/ergoplatform/ergo/issues/3033)) |
+| **S0/S1 Disclosure Channel** | GitHub Private Vulnerability Reporting ([GHSA-25gf-rqmf-vc94](https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94)) — Sealed (`ERG-2026`, unlock `2027-01-23`) |
+| **S2–S4 Disclosure Channel** | Public GitHub Issues ([#3032](https://github.com/ergoplatform/ergo/issues/3032), [#3033](https://github.com/ergoplatform/ergo/issues/3033)) & Companion PVR ([GHSA-qjg9-pvww-3gxw](https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw)) |
 | **Total Verified Findings** | **33** (`7 S0` · `10 S1` · `12 S2` · `3 S3` · `1 S4`) |
 
 ## Sealed `S0`/`S1` Advisories (17 Encrypted Under `ERG-2026` · Unlockable `2027-01-23`)

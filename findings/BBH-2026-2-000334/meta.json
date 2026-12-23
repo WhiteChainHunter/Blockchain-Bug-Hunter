@@ -38,7 +38,9 @@
     "issue_number": 3032,
     "url": "https://github.com/ergoplatform/ergo/issues/3032",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": null,
+    "mirror_ghsa_id": "GHSA-qjg9-pvww-3gxw",
+    "mirror_ghsa_url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-qjg9-pvww-3gxw"
   },
   "related_kill_chains": []
 }

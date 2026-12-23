@@ -39,7 +39,7 @@
   },
   "lifecycle": {
     "status": "reported_private",
-    "disclosure_mode": "private_email_disclosure",
+    "disclosure_mode": "private_advisory",
     "found_at": "2026-12-22",
     "confirmed_at": "2026-12-22",
     "verified_at": "2026-12-23",
@@ -48,9 +48,9 @@
     "disclosed_at": null
   },
   "upstream": {
-    "channel": "security_email",
-    "ghsa_id": null,
-    "url": "https://ergoblockchain.org",
+    "channel": "github_private_advisory",
+    "ghsa_id": "GHSA-25gf-rqmf-vc94",
+    "url": "https://github.com/ergoplatform/ergo/security/advisories/GHSA-25gf-rqmf-vc94",
     "fix_pr": null,
     "fix_commit": null
   },
