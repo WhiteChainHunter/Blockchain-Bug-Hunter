@@ -11,7 +11,8 @@
 | **Target Repository** | [berachain/beacon-kit](https://github.com/berachain/beacon-kit) |
 | **Pinned Commit** | `bde089a0331ea00af859361451ad950b93d4bbdd` (`v1.5.2`) |
 | **Embargo Window** | 182 days (Sealed `2026-12-23T07:22:55Z` -> Scheduled Unlock `2027-06-23`) |
-| **Current Status** | `embargoed` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (Advisory ID withheld during embargo) |
+| **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload
 

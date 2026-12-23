@@ -11,7 +11,8 @@
 | **Target Repository** | [availproject/avail](https://github.com/availproject/avail) |
 | **Pinned Commit** | `c2501a130b21e920ce43818c817d33a3c1493256` (`v2.4.0.1`) |
 | **Embargo Window** | 182 days (Sealed `2026-12-23T07:22:55Z` -> Scheduled Unlock `2027-06-23`) |
-| **Current Status** | `embargoed` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (Advisory ID withheld during embargo) |
+| **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload
 

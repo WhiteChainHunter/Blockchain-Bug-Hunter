@@ -11,7 +11,8 @@
 | **Target Repository** | [piplabs/story](https://github.com/piplabs/story) |
 | **Pinned Commit** | `6629ed11b5176592a0d4df825c490ac082c3bdd6` (`v1.8.1`) |
 | **Embargo Window** | 182 days (Sealed `2026-12-23T07:22:55Z` -> Scheduled Unlock `2027-06-23`) |
-| **Current Status** | `embargoed` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (Advisory ID withheld during embargo) |
+| **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload
 
