@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:28:07Z",
+  "generated_at": "2026-12-23T07:32:27Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 31,
@@ -14241,19 +14241,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14295,19 +14295,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14349,19 +14349,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14403,19 +14403,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14457,19 +14457,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14511,19 +14511,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14565,19 +14565,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14619,19 +14619,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14673,19 +14673,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14727,19 +14727,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14781,19 +14781,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14835,19 +14835,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14889,19 +14889,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14943,19 +14943,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -14997,19 +14997,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15051,19 +15051,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15105,19 +15105,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15159,19 +15159,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15213,19 +15213,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15267,19 +15267,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15321,19 +15321,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15375,19 +15375,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15429,19 +15429,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15483,19 +15483,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15537,19 +15537,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15591,19 +15591,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15645,19 +15645,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15699,19 +15699,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15753,19 +15753,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15807,19 +15807,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15861,19 +15861,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15915,19 +15915,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -15969,19 +15969,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16023,19 +16023,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16077,19 +16077,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16131,19 +16131,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16185,19 +16185,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16239,19 +16239,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4p9q-gfgq-47m9",
+        "url": "https://github.com/alephium/alephium/security/advisories/GHSA-4p9q-gfgq-47m9",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16293,19 +16293,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16347,19 +16347,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16401,19 +16401,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16455,19 +16455,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16509,19 +16509,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16563,19 +16563,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16617,19 +16617,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16671,19 +16671,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16725,19 +16725,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16779,19 +16779,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16833,19 +16833,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16887,19 +16887,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16941,19 +16941,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -16995,19 +16995,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17049,19 +17049,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17103,19 +17103,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17157,19 +17157,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17211,19 +17211,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17265,19 +17265,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17319,19 +17319,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17373,19 +17373,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17427,19 +17427,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17481,19 +17481,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17535,19 +17535,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17589,19 +17589,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17643,19 +17643,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17697,19 +17697,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17751,19 +17751,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17805,19 +17805,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17859,19 +17859,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17913,19 +17913,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-jp4v-mwm3-xx84",
+        "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19317,19 +19317,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19371,19 +19371,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19425,19 +19425,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19479,19 +19479,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19533,19 +19533,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19587,19 +19587,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19641,19 +19641,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19695,19 +19695,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19749,19 +19749,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19803,19 +19803,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19857,19 +19857,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19911,19 +19911,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -19965,19 +19965,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20019,19 +20019,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20073,19 +20073,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20127,19 +20127,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20181,19 +20181,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20235,19 +20235,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20289,19 +20289,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20343,19 +20343,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20397,19 +20397,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20451,19 +20451,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20505,19 +20505,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20559,19 +20559,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20613,19 +20613,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20667,19 +20667,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20721,19 +20721,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20775,19 +20775,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20829,19 +20829,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20883,19 +20883,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20937,19 +20937,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -20991,19 +20991,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21045,19 +21045,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21099,19 +21099,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21153,19 +21153,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21207,19 +21207,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -21261,19 +21261,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3r75-g96q-v48f",
+        "url": "https://github.com/Conflux-Chain/conflux-rust/security/advisories/GHSA-3r75-g96q-v48f",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28119,19 +28119,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28173,19 +28173,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28227,19 +28227,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28281,19 +28281,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28335,19 +28335,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28389,19 +28389,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28443,19 +28443,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28497,19 +28497,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28551,19 +28551,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28605,19 +28605,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28659,19 +28659,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28713,19 +28713,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28767,19 +28767,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28821,19 +28821,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28875,19 +28875,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28929,19 +28929,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -28983,19 +28983,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-3hxv-4359-mvwj",
+        "url": "https://github.com/tari-project/tari/security/advisories/GHSA-3hxv-4359-mvwj",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -31791,19 +31791,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -31845,19 +31845,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -31899,19 +31899,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -31953,19 +31953,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32007,19 +32007,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32061,19 +32061,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32115,19 +32115,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32169,19 +32169,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32223,19 +32223,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32277,19 +32277,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32331,19 +32331,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32385,19 +32385,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32439,19 +32439,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32493,19 +32493,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32547,19 +32547,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32601,19 +32601,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32655,19 +32655,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32709,19 +32709,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32763,19 +32763,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32817,19 +32817,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32871,19 +32871,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32925,19 +32925,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -32979,19 +32979,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33033,19 +33033,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33087,19 +33087,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33141,19 +33141,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33195,19 +33195,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33249,19 +33249,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-4g8c-5prg-m8qg",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS/security/advisories/GHSA-4g8c-5prg-m8qg",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33303,19 +33303,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33357,19 +33357,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33411,19 +33411,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33465,19 +33465,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33519,19 +33519,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33573,19 +33573,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33627,19 +33627,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33681,19 +33681,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33735,19 +33735,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33789,19 +33789,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33843,19 +33843,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33897,19 +33897,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -33951,19 +33951,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34005,19 +34005,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34059,19 +34059,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34113,19 +34113,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34167,19 +34167,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34221,19 +34221,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34275,19 +34275,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34329,19 +34329,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34383,19 +34383,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34437,19 +34437,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34491,19 +34491,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34545,19 +34545,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34599,19 +34599,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34653,19 +34653,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -34707,19 +34707,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-qvhr-65c4-qgfc",
+        "url": "https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc",
         "fix_pr": null,
         "fix_commit": null
       },
