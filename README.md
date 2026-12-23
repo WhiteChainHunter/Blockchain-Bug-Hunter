@@ -190,7 +190,7 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-0-000504`](./findings/BBH-2026-0-000504/REPORT.md) | `S0` Critical | `stacks-network/stacks-core` | — | Yes | Encrypted (`STX-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-0-000529`](./findings/BBH-2026-0-000529/REPORT.md) | `S0` Critical | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-0-000530`](./findings/BBH-2026-0-000530/REPORT.md) | `S0` Critical | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-0-000544`](./findings/BBH-2026-0-000544/REPORT.md) | `S0` Critical | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
+| [`BBH-2026-0-000544`](./findings/BBH-2026-0-000544/REPORT.md) | `S0` Critical | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
 | [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/20a6f3a0b5117925641883e3be1ad6d07c19b000) |
 | [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | Yes | Public | `wontfix` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd) |
@@ -330,8 +330,8 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-1-000531`](./findings/BBH-2026-1-000531/REPORT.md) | `S1` High | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-1-000532`](./findings/BBH-2026-1-000532/REPORT.md) | `S1` High | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-1-000533`](./findings/BBH-2026-1-000533/REPORT.md) | `S1` High | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-1-000545`](./findings/BBH-2026-1-000545/REPORT.md) | `S1` High | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-1-000546`](./findings/BBH-2026-1-000546/REPORT.md) | `S1` High | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
+| [`BBH-2026-1-000545`](./findings/BBH-2026-1-000545/REPORT.md) | `S1` High | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-1-000546`](./findings/BBH-2026-1-000546/REPORT.md) | `S1` High | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
 | [`BBH-2026-1-000560`](./findings/BBH-2026-1-000560/REPORT.md) | `S1` High | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-1-000561`](./findings/BBH-2026-1-000561/REPORT.md) | `S1` High | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-1-000562`](./findings/BBH-2026-1-000562/REPORT.md) | `S1` High | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
@@ -519,11 +519,11 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-2-000538`](./findings/BBH-2026-2-000538/REPORT.md) | `S2` Medium | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-2-000539`](./findings/BBH-2026-2-000539/REPORT.md) | `S2` Medium | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-2-000540`](./findings/BBH-2026-2-000540/REPORT.md) | `S2` Medium | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-2-000547`](./findings/BBH-2026-2-000547/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-2-000548`](./findings/BBH-2026-2-000548/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-2-000549`](./findings/BBH-2026-2-000549/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-2-000550`](./findings/BBH-2026-2-000550/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-2-000551`](./findings/BBH-2026-2-000551/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
+| [`BBH-2026-2-000547`](./findings/BBH-2026-2-000547/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-2-000548`](./findings/BBH-2026-2-000548/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-2-000549`](./findings/BBH-2026-2-000549/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-2-000550`](./findings/BBH-2026-2-000550/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-2-000551`](./findings/BBH-2026-2-000551/REPORT.md) | `S2` Medium | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
 | [`BBH-2026-2-000564`](./findings/BBH-2026-2-000564/REPORT.md) | `S2` Medium | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-2-000565`](./findings/BBH-2026-2-000565/REPORT.md) | `S2` Medium | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-2-000566`](./findings/BBH-2026-2-000566/REPORT.md) | `S2` Medium | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
@@ -688,13 +688,13 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-3-000526`](./findings/BBH-2026-3-000526/REPORT.md) | `S3` Low | `stacks-network/stacks-core` | — | Yes | Encrypted (`STX-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-3-000541`](./findings/BBH-2026-3-000541/REPORT.md) | `S3` Low | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-3-000542`](./findings/BBH-2026-3-000542/REPORT.md) | `S3` Low | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000552`](./findings/BBH-2026-3-000552/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000553`](./findings/BBH-2026-3-000553/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000554`](./findings/BBH-2026-3-000554/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000555`](./findings/BBH-2026-3-000555/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000556`](./findings/BBH-2026-3-000556/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000557`](./findings/BBH-2026-3-000557/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-3-000558`](./findings/BBH-2026-3-000558/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
+| [`BBH-2026-3-000552`](./findings/BBH-2026-3-000552/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-3-000553`](./findings/BBH-2026-3-000553/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-3-000554`](./findings/BBH-2026-3-000554/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-3-000555`](./findings/BBH-2026-3-000555/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-3-000556`](./findings/BBH-2026-3-000556/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-3-000557`](./findings/BBH-2026-3-000557/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-3-000558`](./findings/BBH-2026-3-000558/REPORT.md) | `S3` Low | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
 | [`BBH-2026-3-000572`](./findings/BBH-2026-3-000572/REPORT.md) | `S3` Low | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-3-000573`](./findings/BBH-2026-3-000573/REPORT.md) | `S3` Low | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-3-000574`](./findings/BBH-2026-3-000574/REPORT.md) | `S3` Low | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
@@ -774,7 +774,7 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-4-000527`](./findings/BBH-2026-4-000527/REPORT.md) | `S4` Info | `stacks-network/stacks-core` | — | Yes | Encrypted (`STX-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-4-000528`](./findings/BBH-2026-4-000528/REPORT.md) | `S4` Info | `stacks-network/stacks-core` | — | Yes | Encrypted (`STX-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-4-000543`](./findings/BBH-2026-4-000543/REPORT.md) | `S4` Info | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `embargoed` | Pending |
-| [`BBH-2026-4-000559`](./findings/BBH-2026-4-000559/REPORT.md) | `S4` Info | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `embargoed` | Pending |
+| [`BBH-2026-4-000559`](./findings/BBH-2026-4-000559/REPORT.md) | `S4` Info | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
 | [`BBH-2026-4-000584`](./findings/BBH-2026-4-000584/REPORT.md) | `S4` Info | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-4-000585`](./findings/BBH-2026-4-000585/REPORT.md) | `S4` Info | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |
 | [`BBH-2026-4-000586`](./findings/BBH-2026-4-000586/REPORT.md) | `S4` Info | `category-labs/monad-bft` | — | Yes | Encrypted (`MON-2026` · 2027-06-23) | `embargoed` | Pending |

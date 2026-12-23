@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:49:18Z",
+  "generated_at": "2026-12-23T08:06:11Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 31,
@@ -24825,19 +24825,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -24879,19 +24879,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -24933,19 +24933,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -24987,19 +24987,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25041,19 +25041,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25095,19 +25095,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25149,19 +25149,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25203,19 +25203,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25257,19 +25257,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25311,19 +25311,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25365,19 +25365,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25419,19 +25419,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25473,19 +25473,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25527,19 +25527,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25581,19 +25581,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -25635,19 +25635,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-25vw-8q7v-42pq",
+        "url": "https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq",
         "fix_pr": null,
         "fix_commit": null
       },
