@@ -17470,19 +17470,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17524,19 +17524,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17578,19 +17578,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17632,19 +17632,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17686,19 +17686,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17740,19 +17740,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17794,19 +17794,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17848,19 +17848,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17902,19 +17902,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -17956,19 +17956,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18010,19 +18010,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18064,19 +18064,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18118,19 +18118,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18172,19 +18172,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18226,19 +18226,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18280,19 +18280,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18334,19 +18334,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18388,19 +18388,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18442,19 +18442,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18496,19 +18496,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18550,19 +18550,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18604,19 +18604,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18658,19 +18658,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18712,19 +18712,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
@@ -18766,19 +18766,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "embargoed",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
-        "reported_at": null,
+        "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": null,
-        "ghsa_id": null,
-        "url": null,
+        "channel": "github_private_advisory",
+        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
+        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
         "fix_pr": null,
         "fix_commit": null
       },
