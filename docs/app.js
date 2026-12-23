@@ -1387,11 +1387,14 @@
       return;
     }
 
-    const sorted = sponsors.slice().sort((a, b) => {
-      const diff = (Number(b.amount_usd) || 0) - (Number(a.amount_usd) || 0);
-      if (diff !== 0) return diff;
-      return String(b.date || "").localeCompare(String(a.date || ""));
-    });
+    const hasUsd = sponsors.some((s) => s.amount_usd != null);
+    const sorted = hasUsd
+      ? sponsors.slice().sort((a, b) => {
+          const diff = (Number(b.amount_usd) || 0) - (Number(a.amount_usd) || 0);
+          if (diff !== 0) return diff;
+          return String(b.date || "").localeCompare(String(a.date || ""));
+        })
+      : sponsors.slice();
 
     tbody.innerHTML = sorted
       .map((s, idx) => {
@@ -1401,7 +1404,9 @@
           ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`
           : esc(s.name);
         const assetKey = String(s.asset || "").toLowerCase();
-        const ico = coinIcon(assetKey);
+        const ico = s.icon
+          ? `<img src="${esc(s.icon)}" alt="${esc(s.asset || s.chain || "")}" loading="lazy" decoding="async" />`
+          : coinIcon(assetKey);
         const amountDisplay = s.amount
           ? esc(s.amount)
           : s.amount_usd != null

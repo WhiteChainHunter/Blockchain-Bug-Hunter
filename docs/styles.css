@@ -1269,11 +1269,14 @@ a.fix-link:hover { color: #14532d; text-decoration-color: var(--emerald); }
   color: var(--ink);
   white-space: nowrap;
 }
-.token-pill svg {
+.token-pill svg,
+.token-pill img {
   width: 15px;
   height: 15px;
   display: block;
   flex: none;
+  object-fit: contain;
+  border-radius: 2px;
 }
 .token-pill-more {
   padding: 3px 7px;
