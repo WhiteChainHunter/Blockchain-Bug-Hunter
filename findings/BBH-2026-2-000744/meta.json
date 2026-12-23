@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000744",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "NEB-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T09:24:38Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "aa33fab609bed6a2893de54e670ee227c015d078f7c9b6b42a1becec598df86b",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "SilasEigen",
+    "repo": "neb",
+    "url": "https://github.com/SilasEigen/neb",
+    "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+    "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

@@ -34227,6 +34227,2976 @@
         "fix_commit": null
       },
       "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000728",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "e9c97f4d3d5f02646f74a994d4f15010e07bac760b5666fb80b4d40f3f66107b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000729",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "18d75a93dfe5daee918d1445b63c9d74418ee3266ab73073e8e0c932b7c895f7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000730",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "2f0a054d15196d3ab271ffeb1017cd81daf851beead955e6d47dd362617cc567",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000731",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "b97b5e3402034d09686aca5c5e3453a85e8bf27b9c17ad97058a5ed4ad5f6221",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000732",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "ef54c24a6b14cdddb97ed1cc48e2a006c879d40cc375dd4eee0e8b23a1a45399",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000733",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "f69a7b708c54c104c59f89d920de1aad549740eb5ddd34293dbea6780b7db50a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000734",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "22108e4e7a93ca2c9652a0027291542a45582817f5d29c69b8a70e7ee00759f5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000735",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "19733aeae51099939f0870d87be433334f1b31dc3035d1dbc6ff4b854ab6ba9e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000736",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "c1585b040bc26cccf92429935150c133636aa3549c69777e3e10b46aee24f114",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000737",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "aa39d01bb98061ed958d1000534461eb846092fbfcd99bc449b7c81dc2c9757e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000738",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "76740aed93161db7b6c7bfa83de2c01ee18f44857f5f353aeec84be33730eec5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000739",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "4647dd8374e8db39ac334e7080f070e554dcf8b98b2fc979ea834c51a5466d65",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000740",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "2470dba70a1a5b2f9a27c4be2324570d2327ca4d78f5fa20eab13fe1940c7f9b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000741",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "53f1d6050938529326c051aa2beeef862da1d33ccd71a192dec826d716c7f968",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000742",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "2cdca7ae704462ffa3b66ffb5fa175f9e968c5dda74d6f7bd21f899cc00b3a84",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000743",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "47ee6ca8f5e6c24bbfc72e9f21bf55e7cef75103175810937a4a7645dfe22f3d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000744",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "aa33fab609bed6a2893de54e670ee227c015d078f7c9b6b42a1becec598df86b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000745",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "6c6fad2335a272fd4547670d5c564a433be29d56c93b47121c1022fa26dd2259",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000746",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "e7396328ef1eb689f232e708fe40330e6ddb228b956d2a11077797723f47ae5c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000747",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "d0de4f53cd88572da12a8c037df4db0e87f09fdd2ccbcc989ce6c90f15deb290",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000748",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "66e799428915604464f1ee90c1d0fb6fe68eb7bb11fa29a53220f964993d5c89",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000749",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "d176f0f2aaa5353bbb8970dcf04d78bfe65b370e93d9e7cd55d03d358930ed79",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000750",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "f25232c6f6d6933fecf9deb5f6277e9a0b6a2096d22dd63f97e87ee3fe1bb5e0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000751",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "9383385c606900095d02bbc1cd3f91b5e5959aa43f2f729d93bb206252071f44",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000752",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "S4 Info \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "25500fd3a6200a99197373ab00eb40a800245b9dca0799121f972202439acdb9",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000753",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "S4 Info \u2014 Sealed (NEB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4c96f48e77abca4a58e85fecb4248bc8baf73a0fe80e0b1351423d17b54fa55f",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "711fa2b6c9fe06f1a22600c453756de7a032885c6b18342fe6dce014460d50cc",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SilasEigen",
+        "repo": "neb",
+        "url": "https://github.com/SilasEigen/neb",
+        "commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+        "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000754",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "bcd41405ae09fd4d8759a803ceaf0e26b0b24d080fca82fc01db49f3b4a3b6f2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000755",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "6c22b5eb04a08ac007307f0b285509caad465dab4aa25e913ba8735fd2ecd43a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000756",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "5fa0d88f831b2c9ac6d36d078dfe9b16cb5571708a36808db85fb9cda73f1a59",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000757",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "2783ba4ecea516673542086e64fc1d980aee65006f0116aaf98bfa1e7403d4a2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000758",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "b1d558401023df4b76f079de5e18b5b2c02b5deb3fd1aeac94127bbc50775111",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000759",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "de0ca3e185a55563af440f5b63a09037edb1e35a353ecb63d6d8a9b7746e9245",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000760",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "1efa9b5ec2065861235d514c853ce0f52060d389d92ab9e10d35e1c180e379ea",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000761",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "fac6db38cf8ee19631b2908b607e0af79c7e254487a3490dc60fb99102b5df57",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000762",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "f3d708aed4da8f93f47c791409552c0d8e95c3136ed7831f77d63d430ce2644f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000763",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "42d4c7e5cf1e1bd7270d81bbb32954e6c078ce58aef276289af3a738c0f98248",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000764",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "213d5d15f7729771d844f508c05ad874e7e56b99cd5a32151e8a3afa348abca3",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000765",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "ed315837e447613a310c155e112d265a3b276d3200e7d0c88bef2541fa96ef28",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000766",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "ace482ede18c5aad014a46368737463abea1ce53426302c2338e5a77b141a86b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000767",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "368b960cacbcbddc47437e1b08942fd2789fc7bc909ed9c8fac3bfd5f14312df",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000768",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "7fc048718dece391bcb62d0d3d69c5a9f8353ddeefb836e5d4daa24761f06e6d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000769",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "0d6c20c07b9f96f092e99a06898405d8d5774e5285dffd1d0e20f92bc3397c5e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000770",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "22841721d612e91278aaa172f09a37c805ec8de31ac582ac34b7dd8321eee0f5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000771",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "a5a199e0cb793386ce58b809f0a4567aff8c31cc7e5672e4666c6e56ae44566f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000772",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "29f95fa12976c9f24e3362da233ae9fffa08aacfe61a31bb1e574b148e105278",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000773",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "529390a538bbdfb7a6ab668c85ab28dc32daf2eda5874da077fe538da148979b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000774",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "290442d50adf3d7278969e483a4acfb0e2e976fab6eaba4c288b8c117671e6fc",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000775",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "8901ea0a8b4db308e06761cd57e8794129e37488b1f9070a7949855f8b73ae8f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000776",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "2afe0c1a8cf8a397de7edd378fc2360bc07499ed8636f9694509b0708572f8c6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000777",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "51d6213dbd4c722a21c68a35b511c1f923ddb1d003d580534e65298fe04b3462",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000778",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "52696fd3f359f03fddc32b4bf66a456864019023e32f599146b9c2f91a39cb92",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000779",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "8bcf23d7508e186994ee475d50ada3bbe184ac8b14bc0f958181d81375ca5dd7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000780",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "53e5167374f7cd885b524d603f54933f283c42a4ed77cdae682ffb9820929b24",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000781",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "8099bddbfebe1e925fdc16e33eba74829011d915a86105a8079168df50113200",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-000782",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "S4 Info \u2014 Sealed (BNT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BNT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-23T09:24:38Z",
+        "unlock_after": "2027-01-07",
+        "plaintext_sha256": "955b492a22b28817f8a08a5dfae4fee6bc27e8bd271b08779e2c3c2f225e7717",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "blocknetprivacy",
+        "repo": "core",
+        "url": "https://github.com/blocknetprivacy/core",
+        "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+        "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-23",
+        "confirmed_at": "2026-12-23",
+        "verified_at": "2026-12-23",
+        "reported_at": "2026-12-23",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_issue",
+        "ghsa_id": null,
+        "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
     }
   ]
 }

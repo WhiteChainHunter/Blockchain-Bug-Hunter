@@ -467,6 +467,36 @@
       "repo_pushed_at": "2026-12-22T12:37:36Z",
       "repo_default_commit_at": "2026-12-22",
       "repo_archived": false
+    },
+    {
+      "org": "SilasEigen",
+      "repo": "neb",
+      "url": "https://github.com/SilasEigen/neb",
+      "chain_type": "Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA)",
+      "audited_commit": "3950ddad91b69abd40a4da73cc2f4d1cab35f81f",
+      "release_tag": "main",
+      "audited_at": "2026-12-23",
+      "status": "audited",
+      "audit_report_path": "audits/SilasEigen__neb/2026-12-23_3950ddad/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-20",
+      "repo_pushed_at": "2026-12-20T12:04:34Z",
+      "repo_default_commit_at": "2026-12-20",
+      "repo_archived": false
+    },
+    {
+      "org": "blocknetprivacy",
+      "repo": "core",
+      "url": "https://github.com/blocknetprivacy/core",
+      "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)",
+      "audited_commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+      "release_tag": "master",
+      "audited_at": "2026-12-23",
+      "status": "audited",
+      "audit_report_path": "audits/blocknetprivacy__core/2026-12-23_79b763a5/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-12",
+      "repo_pushed_at": "2026-12-13T04:15:25Z",
+      "repo_default_commit_at": "2026-12-12",
+      "repo_archived": false
     }
   ]
 }

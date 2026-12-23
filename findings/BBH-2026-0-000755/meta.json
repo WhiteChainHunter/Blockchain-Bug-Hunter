@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-0-000755",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "S0 Critical \u2014 Sealed (BNT-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "BNT-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "eb966820d30dc68ac7bdd75de128ec76274787023fa5c22ef5f3ab4a6f7b9927",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-23T09:24:38Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "6c22b5eb04a08ac007307f0b285509caad465dab4aa25e913ba8735fd2ecd43a",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "blocknetprivacy",
+    "repo": "core",
+    "url": "https://github.com/blocknetprivacy/core",
+    "commit": "79b763a53c8d8dac085f35ddacae547b742697bd",
+    "chain_type": "Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-23",
+    "confirmed_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "reported_at": "2026-12-23",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_issue",
+    "ghsa_id": null,
+    "url": "https://github.com/blocknetprivacy/blocknet/issues/18",
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

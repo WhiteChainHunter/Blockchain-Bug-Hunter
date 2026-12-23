@@ -79,7 +79,7 @@ Blockchain-Bug-Hunter/
 
 | Audited Projects | Total Verified Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed (Official) | Acknowledged | Fixed / Disclosed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **31** | **664** | **70** | **172** | **227** | **166** | **29** | **14** | **33** | **158** |
+| **33** | **719** | **76** | **186** | **248** | **177** | **32** | **14** | **33** | **158** |
 
 ### Audited Protocols
 
@@ -116,6 +116,8 @@ Blockchain-Bug-Hunter/
 | [berachain/beacon-kit](https://github.com/berachain/beacon-kit) | Proof-of-Liquidity EVM + CometBFT Modular Consensus L1 (BeaconKit, Go) | `bde089a033` | 2026-12-14 | 2026-12-22 | `audited` | [Audit Report](./audits/berachain__beacon-kit/2026-12-22_bde089a0/AUDIT_REPORT.md) |
 | [aleo-labs-protocol/snarkOS](https://github.com/aleo-labs-protocol/snarkOS) | Zero-Knowledge L1 PoS/BFT (Narwhal-Bullshark / snarkVM, Rust) | `6333e04110` | 2026-12-23 | 2026-12-22 | `audited` | [Audit Report](./audits/aleo-labs-protocol__snarkOS/2026-12-22_6333e041/AUDIT_REPORT.md) |
 | [Quantova/Quantova-Chain](https://github.com/Quantova/Quantova-Chain) | Post-Quantum L1 PoS/BFT (ML-DSA / EVM / Cross-Chain Bridge, Rust) | `8e5c22896c` | 2026-12-22 | 2026-12-22 | `audited` | [Audit Report](./audits/Quantova__Quantova-Chain/2026-12-22_8e5c2289/AUDIT_REPORT.md) |
+| [SilasEigen/neb](https://github.com/SilasEigen/neb) | Useful-Work ML-PoW L1 (nebhash-v2 / KEP1 CNN / ASERT / Post-Quantum Locks & SHA-512 STARK, Rust & C/CUDA) | `3950ddad91` | 2026-12-20 | 2026-12-23 | `audited` | [Audit Report](./audits/SilasEigen__neb/2026-12-23_3950ddad/AUDIT_REPORT.md) |
+| [blocknetprivacy/core](https://github.com/blocknetprivacy/core) | Privacy UTXO L1 PoW (Argon2id 2 GiB / LWMA / Ristretto255 CLSAG RingCT / Bulletproofs / Dandelion++, Go & Rust) | `79b763a53c` | 2026-12-12 | 2026-12-23 | `audited` | [Audit Report](./audits/blocknetprivacy__core/2026-12-23_79b763a5/AUDIT_REPORT.md) |
 
 ### Verified Findings Index
 
@@ -191,6 +193,12 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-0-000529`](./findings/BBH-2026-0-000529/REPORT.md) | `S0` Critical | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `reported_private` | Pending |
 | [`BBH-2026-0-000530`](./findings/BBH-2026-0-000530/REPORT.md) | `S0` Critical | `availproject/avail` | — | Yes | Encrypted (`AVL-2026` · 2027-06-23) | `reported_private` | Pending |
 | [`BBH-2026-0-000544`](./findings/BBH-2026-0-000544/REPORT.md) | `S0` Critical | `babylonlabs-io/babylon` | — | Yes | Encrypted (`BAB-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/babylonlabs-io/babylon/security/advisories/GHSA-25vw-8q7v-42pq) |
+| [`BBH-2026-0-000728`](./findings/BBH-2026-0-000728/REPORT.md) | `S0` Critical | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-0-000729`](./findings/BBH-2026-0-000729/REPORT.md) | `S0` Critical | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-0-000754`](./findings/BBH-2026-0-000754/REPORT.md) | `S0` Critical | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-0-000755`](./findings/BBH-2026-0-000755/REPORT.md) | `S0` Critical | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-0-000756`](./findings/BBH-2026-0-000756/REPORT.md) | `S0` Critical | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-0-000757`](./findings/BBH-2026-0-000757/REPORT.md) | `S0` Critical | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
 | [`BBH-2026-1-000009`](./findings/BBH-2026-1-000009/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/20a6f3a0b5117925641883e3be1ad6d07c19b000) |
 | [`BBH-2026-1-000010`](./findings/BBH-2026-1-000010/REPORT.md) | `S1` High | `lunfardo314/proxima` | L3 | Yes | Public | `wontfix` | [Link](https://github.com/lunfardo314/proxima/issues/77) |
 | [`BBH-2026-1-000011`](./findings/BBH-2026-1-000011/REPORT.md) | `S1` High | `lunfardo314/proxima` | L2 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd) |
@@ -363,6 +371,20 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-1-000704`](./findings/BBH-2026-1-000704/REPORT.md) | `S1` High | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
 | [`BBH-2026-1-000705`](./findings/BBH-2026-1-000705/REPORT.md) | `S1` High | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
 | [`BBH-2026-1-000706`](./findings/BBH-2026-1-000706/REPORT.md) | `S1` High | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
+| [`BBH-2026-1-000730`](./findings/BBH-2026-1-000730/REPORT.md) | `S1` High | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-1-000731`](./findings/BBH-2026-1-000731/REPORT.md) | `S1` High | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-1-000732`](./findings/BBH-2026-1-000732/REPORT.md) | `S1` High | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-1-000733`](./findings/BBH-2026-1-000733/REPORT.md) | `S1` High | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-1-000734`](./findings/BBH-2026-1-000734/REPORT.md) | `S1` High | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-1-000735`](./findings/BBH-2026-1-000735/REPORT.md) | `S1` High | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-1-000758`](./findings/BBH-2026-1-000758/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000759`](./findings/BBH-2026-1-000759/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000760`](./findings/BBH-2026-1-000760/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000761`](./findings/BBH-2026-1-000761/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000762`](./findings/BBH-2026-1-000762/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000763`](./findings/BBH-2026-1-000763/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000764`](./findings/BBH-2026-1-000764/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-1-000765`](./findings/BBH-2026-1-000765/REPORT.md) | `S1` High | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
 | [`BBH-2026-2-000001`](./findings/BBH-2026-2-000001/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L1 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/72) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/ed1524aa5d081e96e656d490d24c453e96ec20a5) |
 | [`BBH-2026-2-000015`](./findings/BBH-2026-2-000015/REPORT.md) | `S2` Medium | `lunfardo314/proxima` | L3, L5 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/77) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/9e3b72fa3693a87a5b9f15a67feab150cd6d6db6) |
 | [`BBH-2026-2-000049`](./findings/BBH-2026-2-000049/REPORT.md) | `S2` Medium | `z0-Network/z0` | L4 | Yes | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
@@ -590,6 +612,27 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-2-000714`](./findings/BBH-2026-2-000714/REPORT.md) | `S2` Medium | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
 | [`BBH-2026-2-000715`](./findings/BBH-2026-2-000715/REPORT.md) | `S2` Medium | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
 | [`BBH-2026-2-000716`](./findings/BBH-2026-2-000716/REPORT.md) | `S2` Medium | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
+| [`BBH-2026-2-000736`](./findings/BBH-2026-2-000736/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000737`](./findings/BBH-2026-2-000737/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000738`](./findings/BBH-2026-2-000738/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000739`](./findings/BBH-2026-2-000739/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000740`](./findings/BBH-2026-2-000740/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000741`](./findings/BBH-2026-2-000741/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000742`](./findings/BBH-2026-2-000742/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000743`](./findings/BBH-2026-2-000743/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000744`](./findings/BBH-2026-2-000744/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000745`](./findings/BBH-2026-2-000745/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000746`](./findings/BBH-2026-2-000746/REPORT.md) | `S2` Medium | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-2-000766`](./findings/BBH-2026-2-000766/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000767`](./findings/BBH-2026-2-000767/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000768`](./findings/BBH-2026-2-000768/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000769`](./findings/BBH-2026-2-000769/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000770`](./findings/BBH-2026-2-000770/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000771`](./findings/BBH-2026-2-000771/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000772`](./findings/BBH-2026-2-000772/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000773`](./findings/BBH-2026-2-000773/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000774`](./findings/BBH-2026-2-000774/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-2-000775`](./findings/BBH-2026-2-000775/REPORT.md) | `S2` Medium | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
 | [`BBH-2026-3-000002`](./findings/BBH-2026-3-000002/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L4 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/73) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/ed1524aa5d081e96e656d490d24c453e96ec20a5) |
 | [`BBH-2026-3-000003`](./findings/BBH-2026-3-000003/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/74) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/ed1524aa5d081e96e656d490d24c453e96ec20a5) |
 | [`BBH-2026-3-000004`](./findings/BBH-2026-3-000004/REPORT.md) | `S3` Low | `lunfardo314/proxima` | L1, L4 | Yes | Public | `fixed` | [Link](https://github.com/lunfardo314/proxima/issues/75) · [Fix `v1.9.7`](https://github.com/lunfardo314/proxima/commit/8feb84f6c9a22f3b66bed13823a8e7ba0c77e1cd) |
@@ -756,6 +799,17 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-3-000725`](./findings/BBH-2026-3-000725/REPORT.md) | `S3` Low | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
 | [`BBH-2026-3-000726`](./findings/BBH-2026-3-000726/REPORT.md) | `S3` Low | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
 | [`BBH-2026-3-000727`](./findings/BBH-2026-3-000727/REPORT.md) | `S3` Low | `Quantova/Quantova-Chain` | — | Yes | Encrypted (`QTV-2026` · 2027-06-23) | `reported_private` | [Link](https://github.com/Quantova/Quantova-Chain/security/advisories/GHSA-qvhr-65c4-qgfc) |
+| [`BBH-2026-3-000747`](./findings/BBH-2026-3-000747/REPORT.md) | `S3` Low | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-3-000748`](./findings/BBH-2026-3-000748/REPORT.md) | `S3` Low | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-3-000749`](./findings/BBH-2026-3-000749/REPORT.md) | `S3` Low | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-3-000750`](./findings/BBH-2026-3-000750/REPORT.md) | `S3` Low | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-3-000751`](./findings/BBH-2026-3-000751/REPORT.md) | `S3` Low | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-3-000776`](./findings/BBH-2026-3-000776/REPORT.md) | `S3` Low | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-3-000777`](./findings/BBH-2026-3-000777/REPORT.md) | `S3` Low | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-3-000778`](./findings/BBH-2026-3-000778/REPORT.md) | `S3` Low | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-3-000779`](./findings/BBH-2026-3-000779/REPORT.md) | `S3` Low | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-3-000780`](./findings/BBH-2026-3-000780/REPORT.md) | `S3` Low | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
+| [`BBH-2026-3-000781`](./findings/BBH-2026-3-000781/REPORT.md) | `S3` Low | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
 | [`BBH-2026-4-000033`](./findings/BBH-2026-4-000033/REPORT.md) | `S4` Info | `Neptune-Crypto/neptune-core` | L4, L9 | No | Public | `issue_opened` | [Link](https://github.com/Neptune-Crypto/neptune-core/issues/1009) |
 | [`BBH-2026-4-000063`](./findings/BBH-2026-4-000063/REPORT.md) | `S4` Info | `z0-Network/z0` | L7 | No | Public | `disclosed` | [Link](https://github.com/z0-Network/z0/issues/10) |
 | [`BBH-2026-4-000091`](./findings/BBH-2026-4-000091/REPORT.md) | `S4` Info | `ignotusnemo/parano1d` | L10, L7 | No | Public | `disclosed` | [Link](https://github.com/ignotusnemo/parano1d/security/advisories/GHSA-gpjh-25x7-6qxh) |
@@ -785,5 +839,8 @@ Blockchain-Bug-Hunter/
 | [`BBH-2026-4-000670`](./findings/BBH-2026-4-000670/REPORT.md) | `S4` Info | `berachain/beacon-kit` | — | Yes | Encrypted (`BERA-2026` · 2027-06-23) | `reported_private` | Pending |
 | [`BBH-2026-4-000671`](./findings/BBH-2026-4-000671/REPORT.md) | `S4` Info | `berachain/beacon-kit` | — | Yes | Encrypted (`BERA-2026` · 2027-06-23) | `reported_private` | Pending |
 | [`BBH-2026-4-000672`](./findings/BBH-2026-4-000672/REPORT.md) | `S4` Info | `berachain/beacon-kit` | — | Yes | Encrypted (`BERA-2026` · 2027-06-23) | `reported_private` | Pending |
+| [`BBH-2026-4-000752`](./findings/BBH-2026-4-000752/REPORT.md) | `S4` Info | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-4-000753`](./findings/BBH-2026-4-000753/REPORT.md) | `S4` Info | `SilasEigen/neb` | — | Yes | Encrypted (`NEB-2026` · 2027-01-07) | `reported_private` | Pending |
+| [`BBH-2026-4-000782`](./findings/BBH-2026-4-000782/REPORT.md) | `S4` Info | `blocknetprivacy/core` | — | Yes | Encrypted (`BNT-2026` · 2027-01-07) | `reported_private` | [Link](https://github.com/blocknetprivacy/blocknet/issues/18) |
 
 <!-- END_AUTO_DASHBOARD -->
