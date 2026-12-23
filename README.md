@@ -38,7 +38,7 @@
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **40** | **851** | **94** | **220** | **292** | **207** | **38** | **25** | **33** | **670** |
+| **40** | **851** | **94** | **220** | **292** | **207** | **38** | **33** | **33** | **670** |
 
 > Browse, search, and filter all **851 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -54,7 +54,7 @@
 | [xelis-project/xelis-blockchain](https://github.com/xelis-project/xelis-blockchain) | `db59b5c2` | **27** (`S0:5 S1:9`) | 14 Sealed (`2026-12-29`) | [Report](./audits/xelis-project__xelis-blockchain/2026-12-22_db59b5c2/AUDIT_REPORT.md) |
 | [lataris-network/lataris](https://github.com/lataris-network/lataris) | `30b7fd23` | **17** (`S0:1 S1:4`) | 5 Sealed (`2026-12-29`) | [Report](./audits/lataris-network__lataris/2026-12-22_30b7fd23/AUDIT_REPORT.md) |
 | [warthog-network/core](https://github.com/warthog-network/core) | `96faef49` | **26** (`S0:9 S1:7`) | 16 Ack · 16 Sealed (`2026-12-29`) | [Report](./audits/warthog-network__core/2026-12-22_96faef49/AUDIT_REPORT.md) |
-| [scruple-money/scruple](https://github.com/scruple-money/scruple) | `10c44fbd` | **8** (`S1:3`) | Public | [Report](./audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md) |
+| [scruple-money/scruple](https://github.com/scruple-money/scruple) | `10c44fbd` | **8** (`S1:3`) | **8 Fixed** | [Report](./audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md) · [Fix `v0.1.1`](https://github.com/scruple-money/scruple/releases/tag/v0.1.1) |
 | [iriumlabs/irium](https://github.com/iriumlabs/irium) | `f125a779` | **33** (`S0:8 S1:12`) | Public | [Report](./audits/iriumlabs__irium/2026-12-22_f125a779/AUDIT_REPORT.md) |
 | [initia-labs/initia](https://github.com/initia-labs/initia) | `4fbd602e` | **2** (`S0:2`) | Sealed (`2026-12-29`) | [Report](./audits/initia-labs__initia/2026-12-22_4fbd602e/AUDIT_REPORT.md) |
 | [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | `18ef9a0f` | **11** (`S1:3`) | Sealed (`2026-12-29`) | [Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |

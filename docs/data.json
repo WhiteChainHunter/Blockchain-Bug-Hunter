@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:59:17Z",
+  "generated_at": "2026-12-23T13:15:52Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 40,
@@ -23,7 +23,7 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 25,
+    "fixed": 33,
     "acknowledged": 33,
     "pvr_submitted": 513,
     "false_positive": 1,
@@ -163,8 +163,10 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md",
+      "fix_release": "v0.1.1",
+      "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1",
       "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T15:09:55Z",
+      "repo_pushed_at": "2026-12-22T20:50:30Z",
       "repo_default_commit_at": "2026-12-22",
       "repo_archived": false
     },
@@ -5490,20 +5492,22 @@
         "fix_phase": "P0-Wallet-Hotfix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/56",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -5534,20 +5538,22 @@
         "fix_phase": "P0-P2P-Hotfix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/56",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -5578,20 +5584,22 @@
         "fix_phase": "P0-Mempool-Hotfix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/56",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8694,20 +8702,22 @@
         "fix_phase": "P1-P2P-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/57",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8737,20 +8747,22 @@
         "fix_phase": "P1-Wallet-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/57",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11749,20 +11761,22 @@
         "fix_phase": "P2-Miner-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/58",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11791,20 +11805,22 @@
         "fix_phase": "P2-Wallet-Hygiene"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/58",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -12610,20 +12626,22 @@
         "fix_phase": "P3-Cleanup"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/scruple-money/scruple/issues/59",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/scruple-money/scruple/pull/60",
+        "fix_commit": "6af6417dea3ddac8fe21c26cd0edcbadab0a3178",
+        "fix_release": "v0.1.1",
+        "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },

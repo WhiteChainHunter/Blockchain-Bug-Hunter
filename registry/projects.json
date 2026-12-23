@@ -133,8 +133,10 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md",
+      "fix_release": "v0.1.1",
+      "fix_release_url": "https://github.com/scruple-money/scruple/releases/tag/v0.1.1",
       "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T15:09:55Z",
+      "repo_pushed_at": "2026-12-22T20:50:30Z",
       "repo_default_commit_at": "2026-12-22",
       "repo_archived": false
     },
