@@ -34,7 +34,7 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported_private",
+    "status": "acknowledged",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-22",
     "confirmed_at": "2026-12-22",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:28:38Z",
+  "generated_at": "2026-12-24T03:21:10Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 41,
@@ -24,8 +24,8 @@
       "L10": 29
     },
     "fixed": 33,
-    "acknowledged": 33,
-    "pvr_submitted": 563,
+    "acknowledged": 38,
+    "pvr_submitted": 558,
     "false_positive": 1,
     "fixed_or_disclosed": 157,
     "embargoed_private": 691
@@ -1629,7 +1629,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
@@ -4924,7 +4924,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
@@ -4978,7 +4978,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
@@ -5032,7 +5032,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
@@ -5086,7 +5086,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
