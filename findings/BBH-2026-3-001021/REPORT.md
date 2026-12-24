@@ -11,8 +11,8 @@
 | **Target Repository** | [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) |
 | **Pinned Commit** | `5c7db9293eb0d141931707a785d77efddf066f63` (`v1.3.0-3`) |
 | **Embargo Window** | 1 month / 31 days (Sealed `2026-12-24T06:05:44Z` -> Scheduled Unlock `2027-01-24`) |
-| **Disclosure Channel** | Coordinated private disclosure (GitHub PVR currently disabled; channel request pending) |
-| **Current Status** | `embargoed` |
+| **Disclosure Channel** | Coordinated private disclosure via official development email (redacted during embargo) |
+| **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload
 

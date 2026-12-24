@@ -11,8 +11,8 @@
 | **Target Repository** | [super-quantum/qubitcoin](https://github.com/super-quantum/qubitcoin) |
 | **Pinned Commit** | `6c4f95a4c9b8975526fc7cb2eb32c721ab178cde` (`main`) |
 | **Embargo Window** | 1 month / 31 days (Sealed `2026-12-24T06:05:44Z` -> Scheduled Unlock `2027-01-24`) |
-| **Disclosure Channel** | Coordinated private disclosure (GitHub Issues & PVR disabled; vendor contact pending) |
-| **Current Status** | `embargoed` |
+| **Disclosure Channel** | Coordinated private disclosure via official security email (redacted during embargo) |
+| **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload
 

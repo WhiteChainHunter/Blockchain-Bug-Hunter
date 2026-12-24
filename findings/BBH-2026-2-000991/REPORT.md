@@ -11,8 +11,8 @@
 | **Target Repository** | [nexa/nexa](https://gitlab.com/nexa/nexa) |
 | **Pinned Commit** | `da0262d4297a7c10595e985b4e7c4f7ba0178f3e` (`dev (tailstorm-k40)`) |
 | **Embargo Window** | 1 month / 31 days (Sealed `2026-12-24T06:05:44Z` -> Scheduled Unlock `2027-01-24`) |
-| **Disclosure Channel** | Coordinated private disclosure via official SECURITY.md channel (pending send) |
-| **Current Status** | `embargoed` |
+| **Disclosure Channel** | Coordinated private disclosure via official SECURITY.md security email |
+| **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload
 

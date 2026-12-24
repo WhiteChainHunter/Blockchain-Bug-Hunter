@@ -34,17 +34,17 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "embargoed",
+    "status": "reported_private",
     "disclosure_mode": "encrypted_embargo",
     "found_at": "2026-12-24",
     "confirmed_at": "2026-12-24",
     "verified_at": "2026-12-24",
-    "reported_at": null,
+    "reported_at": "2026-12-24",
     "fixed_at": null,
     "disclosed_at": null
   },
   "upstream": {
-    "channel": "pending_disclosure",
+    "channel": "security_email",
     "ghsa_id": null,
     "url": null,
     "fix_pr": null,
