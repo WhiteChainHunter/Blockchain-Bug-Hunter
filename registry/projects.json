@@ -621,6 +621,21 @@
       "repo_pushed_at": "2026-12-21T14:13:17Z",
       "repo_default_commit_at": "2026-12-17",
       "repo_archived": false
+    },
+    {
+      "org": "tensorcash",
+      "repo": "bcore",
+      "url": "https://git.tensorcash.org/tensorcash/bcore",
+      "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)",
+      "audited_commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+      "release_tag": "public/v1.2.7rc1",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/tensorcash__bcore/2026-12-24_089f4030/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T20:56:42Z",
+      "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
     }
   ]
 }

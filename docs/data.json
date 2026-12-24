@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T03:21:10Z",
+  "generated_at": "2026-12-24T03:39:51Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 41,
-    "total_findings": 872,
+    "total_projects": 42,
+    "total_findings": 902,
     "by_severity": {
-      "0": 94,
-      "1": 226,
-      "2": 302,
-      "3": 212,
+      "0": 103,
+      "1": 239,
+      "2": 309,
+      "3": 213,
       "4": 38
     },
     "by_layer": {
@@ -28,7 +28,7 @@
     "pvr_submitted": 558,
     "false_positive": 1,
     "fixed_or_disclosed": 157,
-    "embargoed_private": 691
+    "embargoed_private": 721
   },
   "projects": [
     {
@@ -650,6 +650,21 @@
       "repo_updated_at": "2026-12-21",
       "repo_pushed_at": "2026-12-21T14:13:17Z",
       "repo_default_commit_at": "2026-12-17",
+      "repo_archived": false
+    },
+    {
+      "org": "tensorcash",
+      "repo": "bcore",
+      "url": "https://git.tensorcash.org/tensorcash/bcore",
+      "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)",
+      "audited_commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+      "release_tag": "public/v1.2.7rc1",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/tensorcash__bcore/2026-12-24_089f4030/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T20:56:42Z",
+      "repo_default_commit_at": "2026-12-23",
       "repo_archived": false
     }
   ],
@@ -46001,6 +46016,1596 @@
         "fix_pr": null,
         "fix_commit": null,
         "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000936",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "cb814a19d9f3d7575abf329f6b43c80a99675d3fff237875ef3ffaabeafc72e5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000937",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "bad435f2cb11ca97ad027b828b06f102cfb4d0bcf2a713f6c988de293fce5ee5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000938",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "29de199ae833aed4e200cec7cc999d50a239a3f880cef208334692af468a2990",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000939",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "a3d93508ecc5154babd87ff1865a1e226289fb8c6aedb5f323fc126b787a3976",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000940",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "e2bf2531952692298501d94270d4b76af271f7862ba6d29e9c0dd69a2fef98fa",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000941",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "23806eccd28d233d029f8eb1d88fe2b5306b511506283ff02751effbc2d21726",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000942",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "f1637fc0dc4be24ebd7a6208218efc2efdf513d0175b6f05506b45db763859d3",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000943",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "5b5fda0594908bc1c13a1b0d18740d1b60efba04c04061ddb77ee906c830eabf",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000944",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "34803cd2f8d394fd3681f7d5c9c3bdbffbfb014b0e96ef97a2ac1afae2a13883",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000945",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "ba1becac93931ac68c1a22fcc6bfa3764f3ace277bcbe0325e46842c41b38b42",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000946",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "2b3cc65554b141d0f26842fe5a82e65b087bc1bfc944b9bcb7d67d3cc6d8632a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000947",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "1cbadd73c585e61770d40529b7c87252d5adeaa922145c83085caa6cde9d633b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000948",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "f368f5d32307b9b9c0ed3500aa6b174c3b3c09c2a1c7e66165659037c16ff2f4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000949",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "dd8f8ac0d44b4fa20996c6e85c6cfb4379a98abb9f740b86c044890b8bc93e60",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000950",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "56083c6923b74a9d26513e1a36b6d31c285d026ebf0a77bb21dcec73325c51ca",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000951",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "420bc087052a98b2991bcfea5ac08a7ad4c2f39883d845843129d67c29757cff",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000952",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "8f158346fca256e2a5c3aada2dca2f208173499bb7ca891e7a5da083782bdb10",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000953",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "3b2b139da9d04ba2e38525c0ebc3a03a9a3a37395fc5b1855fa204e7b0ef49e7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000954",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "5b1e1d6847fecd9ba59bba6acfc361ddb0993acca6e602609ef7394e470c2885",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000955",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "8568d7892d797ed4dcc81dc2c0540bff27b056c5b54ca49e0ca0ac937f9dd541",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000956",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "347f093c1819120bde61d7b4e31f72e5fc88d0c654cd103b41ac2fb8137e4bc3",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000957",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "b5efe9c3aa6c8f4f3a474b5d4c4d0199e17035aa2a8a2040116177fb92971ba7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000958",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "feab924ff2f7ecb8cb83a082ac0b5f6af07a40a99fa9eb01a0c9d92723b0d2c2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000959",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "43a69f06042abb88d9821455deb6543d16cabc2cfa01df69ee52e3fc36546c88",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000960",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "226d476ddb40e132d331b084892f3312af3d84bdb39cfa525aa454be47543edd",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000961",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "02d617794b8d238cb9a4aca1bfbd555181daa18a01ae77c66ecd706955ca3029",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000962",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "32e0f27d0ee739f90b5bf49d5324133821124ffce1f3ce197d4231ee554a9c45",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000963",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "2b3b9a9db3108a380c237aa1f0196bbc8a03fe694376bb88f963588fa7da3014",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000964",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "4168dde18fc69c1ecda34269727bc983b54dd4429189b6233453b2f3e6c1f73c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-000965",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (TSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "6d7b9debd5369745255b22ff62c2b8dcc7220bbdb7ed24c91ece517ad84d2a5b",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 15,
+        "sealed_at": "2026-12-24T03:39:51Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "09a718ef9e5c87260c16ce7e62af658717a491e2005598757b2398fa9a5bed42",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tensorcash",
+        "repo": "bcore",
+        "url": "https://git.tensorcash.org/tensorcash/bcore",
+        "commit": "089f4030e11bc1b44fa3f09066f49ced2d7828df",
+        "chain_type": "AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": "2026-12-24",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
       },
       "related_kill_chains": []
     }

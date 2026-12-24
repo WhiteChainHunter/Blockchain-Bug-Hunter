@@ -83,6 +83,7 @@
     "powmachina/powmachina": { ticker: "POWM", name: "PowMachina", icon: "./icons/powm.png" },
     "armaxcore/armaxcoin": { ticker: "ARMX", name: "ArmaxCore", icon: "./icons/armx.png" },
     "Quantus-Network/chain": { ticker: "QTC", name: "Quantus", icon: "./icons/qtc.png" },
+    "tensorcash/bcore": { ticker: "TSC", name: "TensorCash", icon: "./icons/tsc.png" },
   };
 
   function getProjectMeta(org, repo) {
