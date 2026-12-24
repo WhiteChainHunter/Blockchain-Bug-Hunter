@@ -11,7 +11,7 @@
 | **Target Repository** | [tensorcash/bcore](https://git.tensorcash.org/tensorcash/bcore) |
 | **Pinned Commit** | `089f4030e11bc1b44fa3f09066f49ced2d7828df` (`public/v1.2.7rc1`) |
 | **Embargo Window** | 15 days (Sealed `2026-12-24T03:39:51Z` -> Scheduled Unlock `2027-01-08`) |
-| **Disclosure Channel** | Coordinated private disclosure (channel request pending) |
+| **Disclosure Channel** | Private security email disclosure (per SECURITY.md) |
 | **Current Status** | `reported_private` |
 
 ## Cryptographic Commitment & Sealed Payload

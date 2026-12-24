@@ -35,7 +35,7 @@
   },
   "lifecycle": {
     "status": "reported_private",
-    "disclosure_mode": "encrypted_embargo",
+    "disclosure_mode": "private_email_disclosure",
     "found_at": "2026-12-24",
     "confirmed_at": "2026-12-24",
     "verified_at": "2026-12-24",

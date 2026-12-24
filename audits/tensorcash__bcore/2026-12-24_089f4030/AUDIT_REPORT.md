@@ -10,7 +10,7 @@
 | **Pinned Commit** | `089f4030e11bc1b44fa3f09066f49ced2d7828df` (`public/v1.2.7rc1`) |
 | **Protocol Architecture** | AI Proof-of-Inference & VDF PoW L1 (Llama/vLLM PoI + Wesolowski VDF / Staged ASERT / ML-DSA Witness v2 / Groth16 KYC Assets, C++/Go/Python) |
 | **Audit Date** | `2026-12-24` |
-| **Disclosure Channel** | Coordinated private disclosure (channel request pending) |
+| **Disclosure Channel** | Private security email disclosure (per SECURITY.md) |
 | **Embargo Window** | 15 days — Encrypted (`TSC-2026`), scheduled unlock **`2027-01-08`** |
 | **Total Verified Findings** | **30** (`9 S0` · `13 S1` · `7 S2` · `1 S3` — **all sealed**) |
 

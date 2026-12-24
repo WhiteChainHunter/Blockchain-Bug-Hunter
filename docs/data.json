@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:39:51Z",
+  "generated_at": "2026-12-24T04:14:24Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 42,
@@ -46056,7 +46056,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46109,7 +46109,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46162,7 +46162,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46215,7 +46215,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46268,7 +46268,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46321,7 +46321,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46374,7 +46374,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46427,7 +46427,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46480,7 +46480,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46533,7 +46533,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46586,7 +46586,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46639,7 +46639,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46692,7 +46692,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46745,7 +46745,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46798,7 +46798,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46851,7 +46851,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46904,7 +46904,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -46957,7 +46957,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47010,7 +47010,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47063,7 +47063,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47116,7 +47116,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47169,7 +47169,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47222,7 +47222,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47275,7 +47275,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47328,7 +47328,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47381,7 +47381,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47434,7 +47434,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47487,7 +47487,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47540,7 +47540,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
@@ -47593,7 +47593,7 @@
       },
       "lifecycle": {
         "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
         "verified_at": "2026-12-24",
