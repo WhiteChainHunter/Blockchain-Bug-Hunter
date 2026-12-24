@@ -42,9 +42,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **42** | **902** | **103** | **239** | **309** | **213** | **38** | **33** | **38** | **721** |
+| **46** | **983** | **114** | **268** | **339** | **224** | **38** | **33** | **38** | **802** |
 
-> Browse, search, and filter all **902 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
+> Browse, search, and filter all **983 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
 ### Audited Protocols
 
@@ -92,6 +92,10 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [armaxcore/armaxcoin](https://github.com/armaxcore/armaxcoin) | `926fc8cc` | **13** (`S0:1 S1:3`) | Sealed (`2027-01-07`) | [Report](./audits/armaxcore__armaxcoin/2026-12-23_926fc8cc/AUDIT_REPORT.md) |
 | [Quantus-Network/chain](https://github.com/Quantus-Network/chain) | `2415b81d` | **21** (`S1:6`) | Sealed (`2027-01-24`) | [Report](./audits/Quantus-Network__chain/2026-12-24_2415b81d/AUDIT_REPORT.md) |
 | [tensorcash/bcore](https://git.tensorcash.org/tensorcash/bcore) | `089f4030` | **30** (`S0:9 S1:13`) | Sealed (`2027-01-08`) | [Report](./audits/tensorcash__bcore/2026-12-24_089f4030/AUDIT_REPORT.md) |
+| [super-quantum/qubitcoin](https://github.com/super-quantum/qubitcoin) | `6c4f95a4` | **10** (`S0:2 S1:5`) | Sealed (`2027-01-24`) | [Report](./audits/super-quantum__qubitcoin/2026-12-24_6c4f95a4/AUDIT_REPORT.md) |
+| [nexa/nexa](https://gitlab.com/nexa/nexa) | `da0262d4` | **28** (`S0:4 S1:8`) | Sealed (`2027-01-24`) | [Report](./audits/nexa__nexa/2026-12-24_da0262d4/AUDIT_REPORT.md) |
+| [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) | `5c7db929` | **19** (`S1:9`) | Sealed (`2027-01-24`) | [Report](./audits/VerusCoin__VerusCoin/2026-12-24_5c7db929/AUDIT_REPORT.md) |
+| [gonka-ai/gonka](https://github.com/gonka-ai/gonka) | `214728f7` | **24** (`S0:5 S1:7`) | Sealed (`2027-01-24`) | [Report](./audits/gonka-ai__gonka/2026-12-24_214728f7/AUDIT_REPORT.md) |
 
 ### Full Findings Index
 

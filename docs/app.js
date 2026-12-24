@@ -84,6 +84,10 @@
     "armaxcore/armaxcoin": { ticker: "ARMX", name: "ArmaxCore", icon: "./icons/armx.png" },
     "Quantus-Network/chain": { ticker: "QTC", name: "Quantus", icon: "./icons/qtc.png" },
     "tensorcash/bcore": { ticker: "TSC", name: "TensorCash", icon: "./icons/tsc.png" },
+    "super-quantum/qubitcoin": { ticker: "QBIT", name: "Qubitcoin", icon: "./icons/qbit.png" },
+    "nexa/nexa": { ticker: "NEXA", name: "Nexa", icon: "./icons/nexa.png" },
+    "VerusCoin/VerusCoin": { ticker: "VRSC", name: "VerusCoin", icon: "./icons/vrsc.png" },
+    "gonka-ai/gonka": { ticker: "GNK", name: "Gonka", icon: "./icons/gnk.png" },
   };
 
   function getProjectMeta(org, repo) {

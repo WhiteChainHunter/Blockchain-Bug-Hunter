@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-2-000973",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (QBIT-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "QBIT-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-24T06:05:44Z",
+    "unlock_after": "2027-01-24",
+    "plaintext_sha256": "b97a9c755ca810a39516c84979f9f056b0a69ff508ca2b95fff4e923f5092ad7",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "super-quantum",
+    "repo": "qubitcoin",
+    "url": "https://github.com/super-quantum/qubitcoin",
+    "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+    "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": false,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-24",
+    "confirmed_at": "2026-12-24",
+    "verified_at": "2026-12-24",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "pending_disclosure",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

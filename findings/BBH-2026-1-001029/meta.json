@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-1-001029",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (GNK-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "GNK-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-24T06:05:44Z",
+    "unlock_after": "2027-01-24",
+    "plaintext_sha256": "a21217b806f512eb73af10fd3d16a0c014804122eb271964c8b833ea154cf106",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "gonka-ai",
+    "repo": "gonka",
+    "url": "https://github.com/gonka-ai/gonka",
+    "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+    "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-24",
+    "confirmed_at": "2026-12-24",
+    "verified_at": "2026-12-24",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "pending_disclosure",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

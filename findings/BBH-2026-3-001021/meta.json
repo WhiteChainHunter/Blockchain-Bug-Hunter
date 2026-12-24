@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-3-001021",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "S3 Low \u2014 Sealed (VRSC-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "VRSC-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-24T06:05:44Z",
+    "unlock_after": "2027-01-24",
+    "plaintext_sha256": "ced958b56414a36c616cc0cbea0df30c12bbb4947cc49fe6d8935731afbab85b",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "VerusCoin",
+    "repo": "VerusCoin",
+    "url": "https://github.com/VerusCoin/VerusCoin",
+    "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+    "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-24",
+    "confirmed_at": "2026-12-24",
+    "verified_at": "2026-12-24",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "pending_disclosure",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

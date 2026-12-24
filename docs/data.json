@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T04:14:24Z",
+  "generated_at": "2026-12-24T06:05:44Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 42,
-    "total_findings": 902,
+    "total_projects": 46,
+    "total_findings": 983,
     "by_severity": {
-      "0": 103,
-      "1": 239,
-      "2": 309,
-      "3": 213,
+      "0": 114,
+      "1": 268,
+      "2": 339,
+      "3": 224,
       "4": 38
     },
     "by_layer": {
@@ -28,7 +28,7 @@
     "pvr_submitted": 558,
     "false_positive": 1,
     "fixed_or_disclosed": 157,
-    "embargoed_private": 721
+    "embargoed_private": 802
   },
   "projects": [
     {
@@ -665,6 +665,66 @@
       "repo_updated_at": "2026-12-23",
       "repo_pushed_at": "2026-12-23T20:56:42Z",
       "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
+    },
+    {
+      "org": "super-quantum",
+      "repo": "qubitcoin",
+      "url": "https://github.com/super-quantum/qubitcoin",
+      "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)",
+      "audited_commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+      "release_tag": "main",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/super-quantum__qubitcoin/2026-12-24_6c4f95a4/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-10-29",
+      "repo_pushed_at": "2026-10-29T20:35:09Z",
+      "repo_default_commit_at": "2026-10-29",
+      "repo_archived": false
+    },
+    {
+      "org": "nexa",
+      "repo": "nexa",
+      "url": "https://gitlab.com/nexa/nexa",
+      "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)",
+      "audited_commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+      "release_tag": "dev (tailstorm-k40)",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/nexa__nexa/2026-12-24_da0262d4/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T17:33:27Z",
+      "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
+    },
+    {
+      "org": "VerusCoin",
+      "repo": "VerusCoin",
+      "url": "https://github.com/VerusCoin/VerusCoin",
+      "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)",
+      "audited_commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+      "release_tag": "v1.3.0-3",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/VerusCoin__VerusCoin/2026-12-24_5c7db929/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-20",
+      "repo_pushed_at": "2026-12-20T05:20:38Z",
+      "repo_default_commit_at": "2026-12-20",
+      "repo_archived": false
+    },
+    {
+      "org": "gonka-ai",
+      "repo": "gonka",
+      "url": "https://github.com/gonka-ai/gonka",
+      "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)",
+      "audited_commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+      "release_tag": "v0.2.18+",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/gonka-ai__gonka/2026-12-24_214728f7/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-21",
+      "repo_pushed_at": "2026-12-21T22:55:08Z",
+      "repo_default_commit_at": "2026-12-21",
       "repo_archived": false
     }
   ],
@@ -47603,6 +47663,4299 @@
       },
       "upstream": {
         "channel": "security_email",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000966",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "9d03a88e5b662d6880aa03e5454ad1c36780decc9a374786c853c528e96fc8cb",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000967",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "d329dd9bc8714598bb2c08f9ffb698b8ccb01d60c3ebdf7df707e7a76255837b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000968",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "3b46329308b02237da8de08883b68e65433ff6d57f1b9b4c2b03d52853f80943",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000969",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e86dc2462a17380549f97872e81fe9a4d2c32b3e1d66089eaa5c3a511d1d44ee",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000970",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "751cbbf450a90a66b22d3c99cfb13885c1fe013bc7d0f0835509a988b2a462cf",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000971",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "8836fdacca553a220064cceee88fef55fc75ce1931e57b35a6416afd818befe2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000972",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "038b5555c7ed36a30f5013b8511f1785934c03afa69c1fb379ccdd6fab12d735",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000973",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "b97a9c755ca810a39516c84979f9f056b0a69ff508ca2b95fff4e923f5092ad7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000974",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "d8699cbbc5922e4107545edf4732d6531d9a6239dd6586b40bb52fb1f10f96a6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000975",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QBIT-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QBIT-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "3882b513ac594db9b06464b21f00fee00bd77d8287ea43da0fcdd8ba987c3028",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "badb6ee5a8c6000a194573e164ac450479ac986541ed6670c5db9fa26339adad",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "super-quantum",
+        "repo": "qubitcoin",
+        "url": "https://github.com/super-quantum/qubitcoin",
+        "commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+        "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000976",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "70afd7185791331d75e4f6a5d0d3102e110838aefc140a3928933b7be1216da0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000977",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "bbe008994fc66b6955ab0397f4da8b52e940e647ab52e84b95867b7c749c069f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000978",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "b0d32a6e9fd97dd83f3e3a216099b00bd8ce6d935602b285c92fa5ae3ac7fc85",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-000979",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "57f3e7bc0285dfb5ef75c021f1ab5d80ebeb28c1386102b938999d67f28c7956",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000980",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "b6d1a367216d3d322d7d6e549f3f55179138dbd0fb3709c40a8d5c970dee9970",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000981",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "79d66c17c24a03a3c73dd283559bba1f45c5510679c439d4eb1b7302ab3183a3",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000982",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "ec04f152e0217d67651cc1d1a7640a2601109e7a7471448834cf570d7752048b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000983",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "5107fd8483da8fae0bca27d182b5a81ae31431d6d52336b0fd9c1ec5706c564f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000984",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "c2f0b3c8f671cabed92915238a290f65b867b9a2906fe46fa7536688b2f4fd16",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000985",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "ba0898fa0d1870acbd10cd1872543740e838205c5058c28bbe8cc39e0c4794c7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000986",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "1f5ebf94f3fae8bb2613d90fbe9d95f426b4855c7dc60d04c14c577288106a66",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-000987",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "0d3df01fed9bb4d1bb3e7247aff0320ebc8419690f9236ae8a453fcad060f168",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000988",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "4eb311675c029c26ce41722286b75d33a585fa143650045f9fc24e5477155947",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000989",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e207d85f4954a6b5375d93eb3d0c81e62859afc3832e107e84cdf50cba465d71",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000990",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "4a4e23caea86beb71dfff24af29ef7e60f3752151e1d56beaf6a846afb4d3ae6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000991",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "5023f9627638dd8f8a3dd35956ee4792b26af48eb2fec31f08020193ca414c85",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000992",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "5bade19b8ab032aee76b904f12da671e2296352355eddc9e4f4506f716eccb4a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000993",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "8acc11af095716fdd3cb3df794f2ba15902612051013a8ae28b74a4b66103c78",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000994",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "0225d9ce7f3e41711912ea8a9fe2640e5df6dec06c1d9f5cc17ac5e1b4269879",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000995",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "2d2ec5df1beafb818db5fb8fc91b8285204c93e71112932be12c6dd9aef540c1",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000996",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "a116fab36cff76915d4d1c5213c6427ba2509a0742746c2080db03dc68cf0126",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000997",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "f766e7eb67d749b7b6f508979d9816076276bf65be131e30856f76635570c4dd",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000998",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "900a1e93435acb45080aa3ed25f73c9bb03f0f9c7bae7e1cb9f80f81195bed27",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-000999",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "09e1dbfe7f700ad63ce66a6aa313db72d701c366197ab3f360f28a8639fefff6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001000",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "b657c62bc9a461b25bd8b4358eb7d114a4024e6982ec09be194079749ee158ad",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001001",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "46b3118074ca6b796c48af98e3e8ee4811c44b3099d0fe738edcc2e7ddca33ac",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001002",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "0a2deb38939c6d04fc01e461e2ce1bfd27b48543dfe1c75547d6b1fddbbde4fa",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001003",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (NEXA-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "NEXA-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "c33b2352f11f85afd486276aea9d14ccdf78fca5b421ce1334c3b0858f9c0ece",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "nexa",
+        "repo": "nexa",
+        "url": "https://gitlab.com/nexa/nexa",
+        "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+        "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001004",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "2fb0343d0056c49cd33a64b9b0ac431ae1d81708e5ac9d33e16932b60f169b1a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001005",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "5000b59735ba820d089634cb81efca7733a2a127eecd0671e36c29001b07b880",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001006",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "b30ef723ed0a20ab55c34645d1b17de14e2024b361a19797a34e3918756856bd",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001007",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "649fa101b9e144d2a0ce2d13d3f716676b1e08b9a8f64db159b06c4b9284b4f1",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001008",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "16956abf9bc64cf92076b52db773c40bcb99b13ab32ad3731cf30960a53405e2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001009",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "2f1e3daf53b0b1ce6efbb47489e110e584617542370c9798178dceacaf576c78",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001010",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "af3575ab5fdf4211ded6a8fdb333b89686d62e9a97c928cb5121b7d557bbfeee",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001011",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "c6898927f79ea6ec4649f6dbc785adbe1dd575e0f2a02fc767fb3c206b963b49",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001012",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "9d57f3894e56e97afc162cbcf490923fa186f5d86ecc2db6aa58f403e9b10330",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001013",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e774759b209d83a3b1b9a3a8379eccb6dd4b03c6e1bd748e07a8d2e26d776a7d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001014",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "0e152610cd6b6a2eeb57beda6aa03bad21a3451b49945c19d5cbe471eacfd97b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001015",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "06d5bf7fc65463a40e8255540ea9f40fc4794e9739424dd67385785af4a63994",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001016",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "2271d685ff4248efd251a529797543a904eed641cf3b0bbb90a9d69974ad30ff",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001017",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "89db24a3d54f834058f96c6363d38fafd3372655e564395b5ced2d2e8fdf8de0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001018",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "844aee79a48200db998efde4881dd2f00a6e2842093e97d1711451558b89d45a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001019",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "9dcd98b026024c041bdb167e24adc982e5b72db2a999f6dcd7b123457a150eb7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001020",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "d4b5a92d7246c7849e38f0482013366b12a195de9a9834a9a9ea99789be246a7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001021",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "ced958b56414a36c616cc0cbea0df30c12bbb4947cc49fe6d8935731afbab85b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001022",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (VRSC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "VRSC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c8ef818a89fc4fc51a543c79c58613a24021bbaafb3665d3bdf24b7ded7bc9bb",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "931bef1aaee4140b5e6859725555189ed7f6c87aa3bee364b9561172b7ae736e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "VerusCoin",
+        "repo": "VerusCoin",
+        "url": "https://github.com/VerusCoin/VerusCoin",
+        "commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+        "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001023",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "2892615036ab8c5c4759842b6d574956cec9bc39b1c14519e0ceb8d3d00f0bb4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001024",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e0025b8e297d77422b9392b44b49147fe1e7f38dcff32aa4b1c5618fe9011cc0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001025",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "4ccec32faef09bdc3de06135bcf0854091b5665cbdd4918b58d034ba2298595e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001026",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "31bc93dd4882cfed53f85279ab56e1537c78559cab6c9f57ad75c59bd2561b2b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001027",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "966c68b5036a236c818b46a0b7bc73839c35f853592e81d806e7136cc1c5c0c7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001028",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "b4af0a940ebfac25ef58ad646ad25aef60958f9a56ee473783ccb3a532a63df2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001029",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "a21217b806f512eb73af10fd3d16a0c014804122eb271964c8b833ea154cf106",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001030",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "28a24dc39f091d70993c6cee16740b2661f811ee2d6f8c588d0e01687339e225",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001031",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "2dd31ba2720a80b38dc2dd58161d835b1d282009f702bfe0750f69fd3cbed519",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001032",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "19cabfd15c840657e53024f0a42ce5e653e60f22282504ff2e6bdb3fe2c503b7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001033",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "d65ee29d8a3a4f3ac68c80a98266cbbc31adce9bf27808e462c4e8bbebf75170",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001034",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "52be4f20803a6c60308f7cce79647d53c4e77b2710a696dafb00ffb9cdc7eb80",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001035",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "c2dec48937949a8bfa1ff57110373fd7a76ed498a0305e19448537da13406e6b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001036",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "e5c55205c51b795ac08346db9105a15cfb406d5222ccbe73454c3d842c3ecb87",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001037",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "a2aca9c31a66eea062beb7a4fd848c5665c2d13333b4ee9e21ecf24199d855cc",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001038",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "0eb6901d911588da3bd03bf95aa6580bfa7588d1df80da9a4592b14a1856c205",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001039",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "eb9db575832271090e33811f1587a64e22e89b8775cce050e18392a465ef1449",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001040",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "d653297f41fbcaaa49adb469d832245e058671e41dd10f03c286cb952dd41dca",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001041",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "f3e66a57c6f80e83d819e1db692cbb8728b228e390830a3d6e7f40649b6bfe2d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001042",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "ee3b3edb94c87fdb46d3af94d992cd51af7711846c8b8d44499135103ca14c87",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001043",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "5e2e9c0b4d705d686214e8896ff420b7c991e0892e88050ea7ac816b89f497fe",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001044",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "895de7f44480a6f491e947bc72164e39c3feb40a4c88bda03f3feedfeaf930a3",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001045",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "6c88237013d5f5072cc0d4e943e09401478a3af879295f95836d6ad0227491ee",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001046",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (GNK-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "GNK-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5793ffbc5b416ee054fe193825295bb0e45b591e651cf382daf9f833074bf811",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-24T06:05:44Z",
+        "unlock_after": "2027-01-24",
+        "plaintext_sha256": "ea479fc5b01176ae444269b642a5ab78327366d62f4e533212a4085af791b701",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "gonka-ai",
+        "repo": "gonka",
+        "url": "https://github.com/gonka-ai/gonka",
+        "commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+        "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-24",
+        "confirmed_at": "2026-12-24",
+        "verified_at": "2026-12-24",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
         "url": null,
         "fix_pr": null,
         "fix_commit": null

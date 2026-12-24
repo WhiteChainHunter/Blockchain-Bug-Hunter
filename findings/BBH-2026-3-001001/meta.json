@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-3-001001",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "S3 Low \u2014 Sealed (NEXA-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "NEXA-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "8c433aa827355e708a63d50a1bd253cab1b2643bb7f4d0512e808f885391873d",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-24T06:05:44Z",
+    "unlock_after": "2027-01-24",
+    "plaintext_sha256": "46b3118074ca6b796c48af98e3e8ee4811c44b3099d0fe738edcc2e7ddca33ac",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "nexa",
+    "repo": "nexa",
+    "url": "https://gitlab.com/nexa/nexa",
+    "commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+    "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-24",
+    "confirmed_at": "2026-12-24",
+    "verified_at": "2026-12-24",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "pending_disclosure",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

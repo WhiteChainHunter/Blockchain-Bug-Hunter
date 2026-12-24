@@ -636,6 +636,66 @@
       "repo_pushed_at": "2026-12-23T20:56:42Z",
       "repo_default_commit_at": "2026-12-23",
       "repo_archived": false
+    },
+    {
+      "org": "super-quantum",
+      "repo": "qubitcoin",
+      "url": "https://github.com/super-quantum/qubitcoin",
+      "chain_type": "Quantum-Simulated PoW Bitcoin-Fork L1 (QHash 16-Qubit CUDA + deqode Stabilizer Decoding / Multi-Task ASERT, C++20)",
+      "audited_commit": "6c4f95a4c9b8975526fc7cb2eb32c721ab178cde",
+      "release_tag": "main",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/super-quantum__qubitcoin/2026-12-24_6c4f95a4/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-10-29",
+      "repo_pushed_at": "2026-10-29T20:35:09Z",
+      "repo_default_commit_at": "2026-10-29",
+      "repo_archived": false
+    },
+    {
+      "org": "nexa",
+      "repo": "nexa",
+      "url": "https://gitlab.com/nexa/nexa",
+      "chain_type": "UTXO PoW L1 (NexaPow Schnorr / Native Group Tokens / Script Templates / Tailstorm k=40 / Vendored Falcon-512, C++17)",
+      "audited_commit": "da0262d4297a7c10595e985b4e7c4f7ba0178f3e",
+      "release_tag": "dev (tailstorm-k40)",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/nexa__nexa/2026-12-24_da0262d4/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T17:33:27Z",
+      "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
+    },
+    {
+      "org": "VerusCoin",
+      "repo": "VerusCoin",
+      "url": "https://github.com/VerusCoin/VerusCoin",
+      "chain_type": "Hybrid 50% PoW / 50% PoS Multi-Chain L1 (VerusHash 2.3 V9 / PBaaS / Fractional Reserve AMM / VerusID Vault / Sapling ZK, C++17)",
+      "audited_commit": "5c7db9293eb0d141931707a785d77efddf066f63",
+      "release_tag": "v1.3.0-3",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/VerusCoin__VerusCoin/2026-12-24_5c7db929/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-20",
+      "repo_pushed_at": "2026-12-20T05:20:38Z",
+      "repo_default_commit_at": "2026-12-20",
+      "repo_archived": false
+    },
+    {
+      "org": "gonka-ai",
+      "repo": "gonka",
+      "url": "https://github.com/gonka-ai/gonka",
+      "chain_type": "Decentralized AI Inference & Training Cosmos SDK L1 (Proof-of-Compute v2/v3 SMST / Ethereum BLS Threshold Bridge / MLNode vLLM, Go & Python)",
+      "audited_commit": "214728f71a1b9040a55d124f2534df4ab24b9e36",
+      "release_tag": "v0.2.18+",
+      "audited_at": "2026-12-24",
+      "status": "audited",
+      "audit_report_path": "audits/gonka-ai__gonka/2026-12-24_214728f7/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-21",
+      "repo_pushed_at": "2026-12-21T22:55:08Z",
+      "repo_default_commit_at": "2026-12-21",
+      "repo_archived": false
     }
   ]
 }
