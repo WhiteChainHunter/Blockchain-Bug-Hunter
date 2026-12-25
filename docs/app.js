@@ -89,6 +89,19 @@
     "VerusCoin/VerusCoin": { ticker: "VRSC", name: "VerusCoin", icon: "./icons/vrsc.png" },
     "gonka-ai/gonka": { ticker: "GNK", name: "Gonka", icon: "./icons/gnk.png" },
     "zecnero/zecnerod": { ticker: "ZMR", name: "Zecnero", icon: "./icons/zmr.png" },
+    "ZcashFoundation/zebra": { ticker: "ZEC", name: "Zcash (Zebra)", icon: "./icons/zec.png" },
+    "etclabscore/core-geth": { ticker: "ETC", name: "Ethereum Classic (CoreGeth)", icon: "./icons/etc.png" },
+    "dashpay/dash": { ticker: "DASH", name: "Dash", icon: "./icons/dash.png" },
+    "decred/dcrd": { ticker: "DCR", name: "Decred", icon: "./icons/dcr.png" },
+    "DigiByte-Core/digibyte": { ticker: "DGB", name: "DigiByte", icon: "./icons/dgb.png" },
+    "qubic/core": { ticker: "QUBIC", name: "Qubic", icon: "./icons/qubic.png" },
+    "SiaFoundation/core": { ticker: "SC", name: "Siacoin", icon: "./icons/sc.png" },
+    "firoorg/firo": { ticker: "FIRO", name: "Firo", icon: "./icons/firo.png" },
+    "dominant-strategies/go-quai": { ticker: "QUAI", name: "Quai Network", icon: "./icons/quai.png" },
+    "pqabelian/abec": { ticker: "ABEL", name: "Abelian", icon: "./icons/abel.png" },
+    "tidecoin/tidecoin": { ticker: "TDC", name: "Tidecoin", icon: "./icons/tdc.png" },
+    "BeamMW/beam": { ticker: "BEAM", name: "Beam", icon: "./icons/beam.png" },
+    "HathorNetwork/hathor-core": { ticker: "HTR", name: "Hathor Network", icon: "./icons/htr.png" },
   };
 
   function getProjectMeta(org, repo) {

@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-3-001124",
+  "severity": 3,
+  "severity_label": "Low",
+  "title": "S3 Low \u2014 Sealed (ABEL-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "ABEL-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-25T14:18:22Z",
+    "unlock_after": "2027-01-25",
+    "plaintext_sha256": "55decdf98d8ffe03cd532c7fc7a9c2d9a3d360ee1dddce05d2da13d56c172c74",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "pqabelian",
+    "repo": "abec",
+    "url": "https://github.com/pqabelian/abec",
+    "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+    "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "embargoed",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-25",
+    "confirmed_at": "2026-12-25",
+    "verified_at": "2026-12-25",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "pending_disclosure",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

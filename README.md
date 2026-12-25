@@ -42,9 +42,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **47** | **997** | **115** | **271** | **348** | **225** | **38** | **50** | **33** | **816** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **50** | **33** | **901** |
 
-> Browse, search, and filter all **997 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
+> Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
 ### Audited Protocols
 
@@ -97,6 +97,19 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) | `5c7db929` | **19** (`S1:9`) | Sealed (`2027-01-24`) | [Report](./audits/VerusCoin__VerusCoin/2026-12-24_5c7db929/AUDIT_REPORT.md) |
 | [gonka-ai/gonka](https://github.com/gonka-ai/gonka) | `214728f7` | **24** (`S0:5 S1:7`) | Sealed (`2027-01-24`) | [Report](./audits/gonka-ai__gonka/2026-12-24_214728f7/AUDIT_REPORT.md) |
 | [zecnero/zecnerod](https://gitlab.com/zecnero/zecnerod) | `55528353` | **14** (`S0:1 S1:3`) | Sealed (`2027-01-01`) | [Report](./audits/zecnero__zecnerod/2026-12-25_55528353/AUDIT_REPORT.md) |
+| [ZcashFoundation/zebra](https://github.com/ZcashFoundation/zebra) | `42a0218c` | **4** (`S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/ZcashFoundation__zebra/2026-12-25_42a0218c/AUDIT_REPORT.md) |
+| [etclabscore/core-geth](https://github.com/etclabscore/core-geth) | `3d6f5039` | **5** (`S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/etclabscore__core-geth/2026-12-25_3d6f5039/AUDIT_REPORT.md) |
+| [dashpay/dash](https://github.com/dashpay/dash) | `042fd8e5` | **5** | Sealed (`2027-01-25`) | [Report](./audits/dashpay__dash/2026-12-25_042fd8e5/AUDIT_REPORT.md) |
+| [decred/dcrd](https://github.com/decred/dcrd) | `fb1f4b70` | **5** (`S1:3`) | Sealed (`2027-01-25`) | [Report](./audits/decred__dcrd/2026-12-25_fb1f4b70/AUDIT_REPORT.md) |
+| [DigiByte-Core/digibyte](https://github.com/DigiByte-Core/digibyte) | `c5449487` | **4** (`S0:1 S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/DigiByte-Core__digibyte/2026-12-25_c5449487/AUDIT_REPORT.md) |
+| [qubic/core](https://github.com/qubic/core) | `9078b911` | **10** (`S0:6 S1:4`) | Sealed (`2027-01-25`) | [Report](./audits/qubic__core/2026-12-25_9078b911/AUDIT_REPORT.md) |
+| [SiaFoundation/core](https://github.com/SiaFoundation/core) | `c88061c7` | **12** (`S0:2 S1:6`) | Sealed (`2027-01-25`) | [Report](./audits/SiaFoundation__core/2026-12-25_c88061c7/AUDIT_REPORT.md) |
+| [firoorg/firo](https://github.com/firoorg/firo) | `001f74e4` | **5** (`S0:3 S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/firoorg__firo/2026-12-25_001f74e4/AUDIT_REPORT.md) |
+| [dominant-strategies/go-quai](https://github.com/dominant-strategies/go-quai) | `6561a9f8` | **7** (`S0:1 S1:4`) | Sealed (`2027-01-25`) | [Report](./audits/dominant-strategies__go-quai/2026-12-25_6561a9f8/AUDIT_REPORT.md) |
+| [pqabelian/abec](https://github.com/pqabelian/abec) | `35799bed` | **7** (`S1:5`) | Sealed (`2027-01-25`) | [Report](./audits/pqabelian__abec/2026-12-25_35799bed/AUDIT_REPORT.md) |
+| [tidecoin/tidecoin](https://github.com/tidecoin/tidecoin) | `e4d42b37` | **7** (`S0:1 S1:1`) | Sealed (`2027-01-25`) | [Report](./audits/tidecoin__tidecoin/2026-12-25_e4d42b37/AUDIT_REPORT.md) |
+| [BeamMW/beam](https://github.com/BeamMW/beam) | `86a60bd5` | **6** (`S0:1 S1:4`) | Sealed (`2027-01-25`) | [Report](./audits/BeamMW__beam/2026-12-25_86a60bd5/AUDIT_REPORT.md) |
+| [HathorNetwork/hathor-core](https://github.com/HathorNetwork/hathor-core) | `4c66c73c` | **8** (`S0:4 S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/HathorNetwork__hathor-core/2026-12-25_4c66c73c/AUDIT_REPORT.md) |
 
 ### Full Findings Index
 

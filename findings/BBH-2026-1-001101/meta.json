@@ -1,0 +1,55 @@
+{
+  "id": "BBH-2026-1-001101",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (SC-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "SC-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-25T14:18:08Z",
+    "unlock_after": "2027-01-25",
+    "plaintext_sha256": "5c217d57cc1b5000fe11d5e9182c9452037ccbd90ad3d0a7af3e5f241346d4a7",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "SiaFoundation",
+    "repo": "core",
+    "url": "https://github.com/SiaFoundation/core",
+    "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+    "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-25",
+    "confirmed_at": "2026-12-25",
+    "verified_at": "2026-12-25",
+    "reported_at": "2026-12-25",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null,
+    "pvr_submitted": true
+  },
+  "related_kill_chains": []
+}

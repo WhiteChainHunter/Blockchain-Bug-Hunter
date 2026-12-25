@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T04:37:49Z",
+  "generated_at": "2026-12-25T14:18:32Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
-    "total_projects": 47,
-    "total_findings": 997,
+    "total_projects": 60,
+    "total_findings": 1082,
     "by_severity": {
-      "0": 115,
-      "1": 271,
-      "2": 348,
-      "3": 225,
-      "4": 38
+      "0": 134,
+      "1": 308,
+      "2": 367,
+      "3": 234,
+      "4": 39
     },
     "by_layer": {
       "L1": 44,
@@ -25,10 +25,10 @@
     },
     "fixed": 50,
     "acknowledged": 33,
-    "pvr_submitted": 582,
+    "pvr_submitted": 660,
     "false_positive": 1,
     "fixed_or_disclosed": 162,
-    "embargoed_private": 816
+    "embargoed_private": 901
   },
   "projects": [
     {
@@ -742,6 +742,201 @@
       "repo_updated_at": "2026-12-24",
       "repo_pushed_at": "2026-12-24T22:35:09Z",
       "repo_default_commit_at": "2026-12-24",
+      "repo_archived": false
+    },
+    {
+      "org": "ZcashFoundation",
+      "repo": "zebra",
+      "url": "https://github.com/ZcashFoundation/zebra",
+      "chain_type": "Privacy PoW L1 (Equihash 200,9 / Digishield v3 / Sapling & Orchard Halo2, Rust)",
+      "audited_commit": "42a0218c6989c665aa28cce9c634e9777cbb8bc8",
+      "release_tag": "main (NU6.1\u2013NU8)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/ZcashFoundation__zebra/2026-12-25_42a0218c/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-24",
+      "repo_pushed_at": "2026-12-24T17:10:35Z",
+      "repo_default_commit_at": "2026-12-22",
+      "repo_archived": false
+    },
+    {
+      "org": "etclabscore",
+      "repo": "core-geth",
+      "url": "https://github.com/etclabscore/core-geth",
+      "chain_type": "EVM PoW L1 (ETCHash ECIP-1099 / ECIP-1017 Monetary Policy, Go)",
+      "audited_commit": "3d6f5039a58c6176d91ffff0c93f6d19a18752ec",
+      "release_tag": "v1.12.24-unstable (Spiral)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/etclabscore__core-geth/2026-12-25_3d6f5039/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-24",
+      "repo_pushed_at": "2026-12-24T13:39:11Z",
+      "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
+    },
+    {
+      "org": "dashpay",
+      "repo": "dash",
+      "url": "https://github.com/dashpay/dash",
+      "chain_type": "Hybrid PoW + LLMQ Masternode L1 (X11 / DGWv3 / ChainLocks / InstantSend, C++20)",
+      "audited_commit": "042fd8e5b31847ba850fb12407f8db4a170514c8",
+      "release_tag": "v23.x",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/dashpay__dash/2026-12-25_042fd8e5/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-25",
+      "repo_pushed_at": "2026-12-25T05:16:47Z",
+      "repo_default_commit_at": "2026-12-25",
+      "repo_archived": false
+    },
+    {
+      "org": "decred",
+      "repo": "dcrd",
+      "url": "https://github.com/decred/dcrd",
+      "chain_type": "Hybrid PoW + PoS L1 (BLAKE3 PoW / Ticket Voting / CoinShuffle++ MixPool, Go)",
+      "audited_commit": "fb1f4b708dc40e67070aef3dcc0008c31491e8a3",
+      "release_tag": "v2.1.x",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/decred__dcrd/2026-12-25_fb1f4b70/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-15",
+      "repo_pushed_at": "2026-12-15T04:27:05Z",
+      "repo_default_commit_at": "2026-12-15",
+      "repo_archived": false
+    },
+    {
+      "org": "DigiByte-Core",
+      "repo": "digibyte",
+      "url": "https://github.com/DigiByte-Core/digibyte",
+      "chain_type": "5-Algo Multi-PoW UTXO L1 (SHA256D/Scrypt/Skein/Qubit/OdoPoW / MultiShield V4 / DigiDollar, C++)",
+      "audited_commit": "c5449487c59e09171847255213d2d7b90122207b",
+      "release_tag": "v9.26.x (develop)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/DigiByte-Core__digibyte/2026-12-25_c5449487/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-17",
+      "repo_pushed_at": "2026-12-17T00:22:52Z",
+      "repo_default_commit_at": "2026-10-07",
+      "repo_archived": false
+    },
+    {
+      "org": "qubic",
+      "repo": "core",
+      "url": "https://github.com/qubic/core",
+      "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)",
+      "audited_commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+      "release_tag": "v1.318.0 (Epoch 245)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/qubic__core/2026-12-25_9078b911/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T07:57:45Z",
+      "repo_default_commit_at": "2026-12-23",
+      "repo_archived": false
+    },
+    {
+      "org": "SiaFoundation",
+      "repo": "core",
+      "url": "https://github.com/SiaFoundation/core",
+      "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)",
+      "audited_commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+      "release_tag": "v2 (core + coreutils)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/SiaFoundation__core/2026-12-25_c88061c7/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-21",
+      "repo_pushed_at": "2026-12-21T15:04:23Z",
+      "repo_default_commit_at": "2026-12-21",
+      "repo_archived": false
+    },
+    {
+      "org": "firoorg",
+      "repo": "firo",
+      "url": "https://github.com/firoorg/firo",
+      "chain_type": "Privacy PoW + LLMQ L1 (FiroPoW / Spark ZK / Lelantus / ChainLocks, C++)",
+      "audited_commit": "001f74e4feb1e1f48da2975ce5b1da38a4949bc3",
+      "release_tag": "v0.14.15+",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/firoorg__firo/2026-12-25_001f74e4/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-23",
+      "repo_pushed_at": "2026-12-23T11:18:24Z",
+      "repo_default_commit_at": "2026-12-22",
+      "repo_archived": false
+    },
+    {
+      "org": "dominant-strategies",
+      "repo": "go-quai",
+      "url": "https://github.com/dominant-strategies/go-quai",
+      "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)",
+      "audited_commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+      "release_tag": "main (Soap / PoEM)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/dominant-strategies__go-quai/2026-12-25_6561a9f8/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-11-13",
+      "repo_pushed_at": "2026-11-13T19:45:26Z",
+      "repo_default_commit_at": "2026-11-13",
+      "repo_archived": false
+    },
+    {
+      "org": "pqabelian",
+      "repo": "abec",
+      "url": "https://github.com/pqabelian/abec",
+      "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)",
+      "audited_commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+      "release_tag": "Aconcagua (main)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/pqabelian__abec/2026-12-25_35799bed/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-10-12",
+      "repo_pushed_at": "2026-10-12T05:41:27Z",
+      "repo_default_commit_at": "2026-10-12",
+      "repo_archived": false
+    },
+    {
+      "org": "tidecoin",
+      "repo": "tidecoin",
+      "url": "https://github.com/tidecoin/tidecoin",
+      "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)",
+      "audited_commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+      "release_tag": "main (AuxPoW/PQC)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/tidecoin__tidecoin/2026-12-25_e4d42b37/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-17",
+      "repo_pushed_at": "2026-12-17T08:28:55Z",
+      "repo_default_commit_at": "2026-12-16",
+      "repo_archived": false
+    },
+    {
+      "org": "BeamMW",
+      "repo": "beam",
+      "url": "https://github.com/BeamMW/beam",
+      "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)",
+      "audited_commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+      "release_tag": "master (BeamHashIII / BVM)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/BeamMW__beam/2026-12-25_86a60bd5/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-16",
+      "repo_pushed_at": "2026-12-16T09:20:48Z",
+      "repo_default_commit_at": "2026-12-16",
+      "repo_archived": false
+    },
+    {
+      "org": "HathorNetwork",
+      "repo": "hathor-core",
+      "url": "https://github.com/HathorNetwork/hathor-core",
+      "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)",
+      "audited_commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+      "release_tag": "master (Nano Contracts / OCB)",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/HathorNetwork__hathor-core/2026-12-25_4c66c73c/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-04",
+      "repo_pushed_at": "2026-12-04T18:58:06Z",
+      "repo_default_commit_at": "2026-11-16",
       "repo_archived": false
     }
   ],
@@ -52776,6 +52971,4589 @@
         "url": null,
         "fix_pr": null,
         "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001061",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ZEC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ZEC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "f97e79e5e89b09adaa4b790f78049aa0f833976bc7d4b853dc644f4bb9d5c290",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:52Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "db3d15febfe213c61d1d89ba1633b72e506e9322df70cede23f2330bedaef974",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ZcashFoundation",
+        "repo": "zebra",
+        "url": "https://github.com/ZcashFoundation/zebra",
+        "commit": "42a0218c6989c665aa28cce9c634e9777cbb8bc8",
+        "chain_type": "Privacy PoW L1 (Equihash 200,9 / Digishield v3 / Sapling & Orchard Halo2, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001062",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ZEC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ZEC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "f97e79e5e89b09adaa4b790f78049aa0f833976bc7d4b853dc644f4bb9d5c290",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:52Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "91378478892b76672345bba2a73c2b1d7c4a247905b5504db84d986c36dd8e20",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ZcashFoundation",
+        "repo": "zebra",
+        "url": "https://github.com/ZcashFoundation/zebra",
+        "commit": "42a0218c6989c665aa28cce9c634e9777cbb8bc8",
+        "chain_type": "Privacy PoW L1 (Equihash 200,9 / Digishield v3 / Sapling & Orchard Halo2, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001063",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (ZEC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ZEC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "f97e79e5e89b09adaa4b790f78049aa0f833976bc7d4b853dc644f4bb9d5c290",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:52Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "6990c4ccb9ade69600c2e8ab0c4a3684c070f97fbe85128e84fe9b50d8461c1c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ZcashFoundation",
+        "repo": "zebra",
+        "url": "https://github.com/ZcashFoundation/zebra",
+        "commit": "42a0218c6989c665aa28cce9c634e9777cbb8bc8",
+        "chain_type": "Privacy PoW L1 (Equihash 200,9 / Digishield v3 / Sapling & Orchard Halo2, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001064",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (ZEC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ZEC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "f97e79e5e89b09adaa4b790f78049aa0f833976bc7d4b853dc644f4bb9d5c290",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:52Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "b290624c7c9fcd92e06e232ccdeb16c566f41c34ae401937ba298cac5d23561b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "ZcashFoundation",
+        "repo": "zebra",
+        "url": "https://github.com/ZcashFoundation/zebra",
+        "commit": "42a0218c6989c665aa28cce9c634e9777cbb8bc8",
+        "chain_type": "Privacy PoW L1 (Equihash 200,9 / Digishield v3 / Sapling & Orchard Halo2, Rust)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001065",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ETC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ETC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "265593fad21f5c22c075c3080b2019fd00637fbf0efe1634b3e9655b3c35c023",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:55Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "c93e2c0cb94843527eae56a7d3430724cdcf6bce6906a273815109a84e086e12",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "etclabscore",
+        "repo": "core-geth",
+        "url": "https://github.com/etclabscore/core-geth",
+        "commit": "3d6f5039a58c6176d91ffff0c93f6d19a18752ec",
+        "chain_type": "EVM PoW L1 (ETCHash ECIP-1099 / ECIP-1017 Monetary Policy, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001066",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ETC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ETC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "265593fad21f5c22c075c3080b2019fd00637fbf0efe1634b3e9655b3c35c023",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:55Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "5fa8479c4c63fc1ab5d0e62ccd862dd2781c98beaa5bdc2dfcc9439d82e1fd55",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "etclabscore",
+        "repo": "core-geth",
+        "url": "https://github.com/etclabscore/core-geth",
+        "commit": "3d6f5039a58c6176d91ffff0c93f6d19a18752ec",
+        "chain_type": "EVM PoW L1 (ETCHash ECIP-1099 / ECIP-1017 Monetary Policy, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001067",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (ETC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ETC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "265593fad21f5c22c075c3080b2019fd00637fbf0efe1634b3e9655b3c35c023",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:55Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "4ac4404a31301ee863036d3f780ddc8bc0440c3e449f2153b926a390bef83c52",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "etclabscore",
+        "repo": "core-geth",
+        "url": "https://github.com/etclabscore/core-geth",
+        "commit": "3d6f5039a58c6176d91ffff0c93f6d19a18752ec",
+        "chain_type": "EVM PoW L1 (ETCHash ECIP-1099 / ECIP-1017 Monetary Policy, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001068",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (ETC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ETC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "265593fad21f5c22c075c3080b2019fd00637fbf0efe1634b3e9655b3c35c023",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:55Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "cee25821b5d2cfa90d73f0f986c42d4a21cf20d9e13b3292eb2e393b225bf705",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "etclabscore",
+        "repo": "core-geth",
+        "url": "https://github.com/etclabscore/core-geth",
+        "commit": "3d6f5039a58c6176d91ffff0c93f6d19a18752ec",
+        "chain_type": "EVM PoW L1 (ETCHash ECIP-1099 / ECIP-1017 Monetary Policy, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001069",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (ETC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ETC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "265593fad21f5c22c075c3080b2019fd00637fbf0efe1634b3e9655b3c35c023",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:55Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "1a16305b1def33fa0fd4c77bfef750cd5ab9e55f12be4b37df0c52fd1e8322e3",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "etclabscore",
+        "repo": "core-geth",
+        "url": "https://github.com/etclabscore/core-geth",
+        "commit": "3d6f5039a58c6176d91ffff0c93f6d19a18752ec",
+        "chain_type": "EVM PoW L1 (ETCHash ECIP-1099 / ECIP-1017 Monetary Policy, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001070",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (DASH-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DASH-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8b35ab3dd836f3bdd86d33d2c965d9f3db8abcafc03daa4399ab986524d10f91",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:57Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "729f0f8da2d45ca0848dd6a38a6afdb9a2d13e8019e2125e6511d3780d6584e2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dashpay",
+        "repo": "dash",
+        "url": "https://github.com/dashpay/dash",
+        "commit": "042fd8e5b31847ba850fb12407f8db4a170514c8",
+        "chain_type": "Hybrid PoW + LLMQ Masternode L1 (X11 / DGWv3 / ChainLocks / InstantSend, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001071",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (DASH-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DASH-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8b35ab3dd836f3bdd86d33d2c965d9f3db8abcafc03daa4399ab986524d10f91",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:57Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "e4ad72313d199ff706b6deb05f7a9643d515892455e0166706e8d32903a1d522",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dashpay",
+        "repo": "dash",
+        "url": "https://github.com/dashpay/dash",
+        "commit": "042fd8e5b31847ba850fb12407f8db4a170514c8",
+        "chain_type": "Hybrid PoW + LLMQ Masternode L1 (X11 / DGWv3 / ChainLocks / InstantSend, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001072",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (DASH-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DASH-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8b35ab3dd836f3bdd86d33d2c965d9f3db8abcafc03daa4399ab986524d10f91",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:57Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "b12f8a698b00a57473ac63b19e50c56c91148710d47bc6234ad0eb178668304b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dashpay",
+        "repo": "dash",
+        "url": "https://github.com/dashpay/dash",
+        "commit": "042fd8e5b31847ba850fb12407f8db4a170514c8",
+        "chain_type": "Hybrid PoW + LLMQ Masternode L1 (X11 / DGWv3 / ChainLocks / InstantSend, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001073",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (DASH-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DASH-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8b35ab3dd836f3bdd86d33d2c965d9f3db8abcafc03daa4399ab986524d10f91",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:57Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "aeebef8f8f86aba21b6c9c9b10abbc8b2cad2963c3841a2b30b3a891838a2c20",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dashpay",
+        "repo": "dash",
+        "url": "https://github.com/dashpay/dash",
+        "commit": "042fd8e5b31847ba850fb12407f8db4a170514c8",
+        "chain_type": "Hybrid PoW + LLMQ Masternode L1 (X11 / DGWv3 / ChainLocks / InstantSend, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001074",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (DASH-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DASH-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8b35ab3dd836f3bdd86d33d2c965d9f3db8abcafc03daa4399ab986524d10f91",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:17:57Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "081060af4b4070191b613e2c796fd24fc943e3263aa4b5235b888b4af1338f77",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dashpay",
+        "repo": "dash",
+        "url": "https://github.com/dashpay/dash",
+        "commit": "042fd8e5b31847ba850fb12407f8db4a170514c8",
+        "chain_type": "Hybrid PoW + LLMQ Masternode L1 (X11 / DGWv3 / ChainLocks / InstantSend, C++20)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001075",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (DCR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DCR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5a3ac0a133521b43ee3fbf73ccf3a368d6bd7466427a9359394759df99cdc4b2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:00Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "a667e21ad13133cd00077dab947a8bda500fdc9beabd1587c396b10c252d78b9",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "decred",
+        "repo": "dcrd",
+        "url": "https://github.com/decred/dcrd",
+        "commit": "fb1f4b708dc40e67070aef3dcc0008c31491e8a3",
+        "chain_type": "Hybrid PoW + PoS L1 (BLAKE3 PoW / Ticket Voting / CoinShuffle++ MixPool, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001076",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (DCR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DCR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5a3ac0a133521b43ee3fbf73ccf3a368d6bd7466427a9359394759df99cdc4b2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:00Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "2324950ef85e59f6962fbd28440c469ad51f0f695b6485ef24a40836670f76e5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "decred",
+        "repo": "dcrd",
+        "url": "https://github.com/decred/dcrd",
+        "commit": "fb1f4b708dc40e67070aef3dcc0008c31491e8a3",
+        "chain_type": "Hybrid PoW + PoS L1 (BLAKE3 PoW / Ticket Voting / CoinShuffle++ MixPool, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001077",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (DCR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DCR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5a3ac0a133521b43ee3fbf73ccf3a368d6bd7466427a9359394759df99cdc4b2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:00Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "07cbd718c72c54f91a694138e960c82c8d1412fa7480d00e9f548731f23407eb",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "decred",
+        "repo": "dcrd",
+        "url": "https://github.com/decred/dcrd",
+        "commit": "fb1f4b708dc40e67070aef3dcc0008c31491e8a3",
+        "chain_type": "Hybrid PoW + PoS L1 (BLAKE3 PoW / Ticket Voting / CoinShuffle++ MixPool, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001078",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (DCR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DCR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5a3ac0a133521b43ee3fbf73ccf3a368d6bd7466427a9359394759df99cdc4b2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:00Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "a9f77a96ca3cfade1b7d5a68feaf8e276454a529655fffea5e6d281fd957d0a1",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "decred",
+        "repo": "dcrd",
+        "url": "https://github.com/decred/dcrd",
+        "commit": "fb1f4b708dc40e67070aef3dcc0008c31491e8a3",
+        "chain_type": "Hybrid PoW + PoS L1 (BLAKE3 PoW / Ticket Voting / CoinShuffle++ MixPool, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001079",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (DCR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DCR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "5a3ac0a133521b43ee3fbf73ccf3a368d6bd7466427a9359394759df99cdc4b2",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:00Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "2da898e9aad06337d699a8b847036437e9e281257cbb5cc19e70e5eb78059bfa",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "decred",
+        "repo": "dcrd",
+        "url": "https://github.com/decred/dcrd",
+        "commit": "fb1f4b708dc40e67070aef3dcc0008c31491e8a3",
+        "chain_type": "Hybrid PoW + PoS L1 (BLAKE3 PoW / Ticket Voting / CoinShuffle++ MixPool, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001080",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (DGB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DGB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "07e34b9d61e46b25f809fde7a58fc33375f5641e4ea369c9c9f229b746159457",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:02Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "4e6439defa6b6b7c6334373d80b49b8a3a004b5e188ec41e77341684fcd78804",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "DigiByte-Core",
+        "repo": "digibyte",
+        "url": "https://github.com/DigiByte-Core/digibyte",
+        "commit": "c5449487c59e09171847255213d2d7b90122207b",
+        "chain_type": "5-Algo Multi-PoW UTXO L1 (SHA256D/Scrypt/Skein/Qubit/OdoPoW / MultiShield V4 / DigiDollar, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001081",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (DGB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DGB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "07e34b9d61e46b25f809fde7a58fc33375f5641e4ea369c9c9f229b746159457",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:02Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "0e9d2c084595afb7971b4c5e9a31b68ad5498aa53fa97f617fb648a888b48c8f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "DigiByte-Core",
+        "repo": "digibyte",
+        "url": "https://github.com/DigiByte-Core/digibyte",
+        "commit": "c5449487c59e09171847255213d2d7b90122207b",
+        "chain_type": "5-Algo Multi-PoW UTXO L1 (SHA256D/Scrypt/Skein/Qubit/OdoPoW / MultiShield V4 / DigiDollar, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001082",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (DGB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DGB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "07e34b9d61e46b25f809fde7a58fc33375f5641e4ea369c9c9f229b746159457",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:02Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "530db2fc4ca617c34c59066499bda1f4cb54de6e10ca074952bb93fb1dc1b184",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "DigiByte-Core",
+        "repo": "digibyte",
+        "url": "https://github.com/DigiByte-Core/digibyte",
+        "commit": "c5449487c59e09171847255213d2d7b90122207b",
+        "chain_type": "5-Algo Multi-PoW UTXO L1 (SHA256D/Scrypt/Skein/Qubit/OdoPoW / MultiShield V4 / DigiDollar, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001083",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (DGB-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "DGB-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "07e34b9d61e46b25f809fde7a58fc33375f5641e4ea369c9c9f229b746159457",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:02Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "b7004995a38a08c5ea60ec8fbeae9c027f1520a6bcd231f6df2118f1b83c21e9",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "DigiByte-Core",
+        "repo": "digibyte",
+        "url": "https://github.com/DigiByte-Core/digibyte",
+        "commit": "c5449487c59e09171847255213d2d7b90122207b",
+        "chain_type": "5-Algo Multi-PoW UTXO L1 (SHA256D/Scrypt/Skein/Qubit/OdoPoW / MultiShield V4 / DigiDollar, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001084",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "98f734d38e12bce68b78014b4fa9b0173416057246d81df7ee2ee25fd962484a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001085",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "cd45669c765d20ddd5000cfe29efac2ef721f699efcb1f03ebdd6f0b02690b5e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001086",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "69bc39e4f3791ed4c4a7a02cef0dc6352207f1c19250136fe92c834adadd165b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001087",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "083b318061c198260b40a261fed01b374934ffd9cb5877917e2b2eb373a50405",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001088",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "5d59b59e6dbc24c33e07092811a54acf67efae56cb0eaf8221259befc215a7ef",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001089",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "42e0e639150db13634c1eac6a4e16dea380a197105defd230cea01a910b48c33",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001090",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "22aa9d69e90bd99eeda00c1add7f9e9a59082025bf3502e5dc75127cb7e37791",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001091",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "6c0de10b23090c454a129d50b043fd045cde8ec5602b5683b95066a9df3aba99",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001092",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "e23bbde50845c526bf70f704ea9f4c69ff5856cbd65f71179bd556b815acf6a4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001093",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUBIC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUBIC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "41c091ea3bf986182ca0a005e722b742ab57e7d27fdbdfbffa321831e0753789",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:07Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "aa8f6668af06a756a03ec4250acfeae30deac17d62261c4b36f8b237bc16b06c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "qubic",
+        "repo": "core",
+        "url": "https://github.com/qubic/core",
+        "commit": "9078b911e31e4d98c433a81fa54a0eb87ee13e24",
+        "chain_type": "676-Computor Quorum Useful-PoW L1 (Bpp9000 / PredictionPhase / FourQ SchnorrQ / QPI / OracleEngine, Bare-Metal C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001094",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "b185b3280500bc2e26d1f89c81f8226786a99f3f108e1cf623994c920cd82b52",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001095",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "507e9002aa415310b82a09d859eb6ad6d1b4968fa47b98bdcd102445faa64c23",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001096",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "6db6e09cfffe0f9a593810b13ebff86af33060e5f8042290c18b03269294b030",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001097",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "2f4a19db29b9e29d3bb9b1f6be11df31acac1167bc6f7fe07b3285c985010ac5",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001098",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "69f658fec05d5d6563b00843055c7e35f69259441e29a1bfbdfaec06e04f8134",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001099",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "b6b3d1be3cd1dfaee1762f189e1a069d9a70d232b63d791b28fadb84a28c6d71",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001100",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "17662f0271939bb90da1e461131ae8b0ce30b6c93f79c4d0d518d0ea79f86b35",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001101",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "5c217d57cc1b5000fe11d5e9182c9452037ccbd90ad3d0a7af3e5f241346d4a7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001102",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "f952e6bca64ff1f07260e059921621a8f97bf9f6066b6259b4f0a9258e5dd3c4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001103",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "73716636898a735defed3b7879fbbfbd731402e0fc00984aa362f9eb4f9b0f04",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001104",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "058cddf633fec7e6ae2cbb4a5badb2631afbb91db83799910abc9bb0d8f5e8d4",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001105",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (SC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "SC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "38d1b6bbd494e44a4c3aca77addeee888b4945f72f13c8a93f6d21349ca65201",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:08Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "a080993e5995eec511f1c30fc1cf80fbfc61b7f83085e5a2161fd8c83f108bba",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "SiaFoundation",
+        "repo": "core",
+        "url": "https://github.com/SiaFoundation/core",
+        "commit": "c88061c7db72b7ff6977dc2e4707394105991411",
+        "chain_type": "Decentralized Storage PoW L1 (BLAKE2b / Oak DAA / V2 File Contracts / RHP4, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001106",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (FIRO-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "FIRO-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "ef545272aade02d4e957521174487a074da7a56d56f71846eb4f6130613ab7aa",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:13Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "5c0892616cba62f527b0b47634fc9daaeb55f39b53887950b7ab184a15b4dff6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "firoorg",
+        "repo": "firo",
+        "url": "https://github.com/firoorg/firo",
+        "commit": "001f74e4feb1e1f48da2975ce5b1da38a4949bc3",
+        "chain_type": "Privacy PoW + LLMQ L1 (FiroPoW / Spark ZK / Lelantus / ChainLocks, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001107",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (FIRO-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "FIRO-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "ef545272aade02d4e957521174487a074da7a56d56f71846eb4f6130613ab7aa",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:13Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "e5f892588613c166cc95546caea52877f6cd5ed451e9f2d62e0e9826ec2d0763",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "firoorg",
+        "repo": "firo",
+        "url": "https://github.com/firoorg/firo",
+        "commit": "001f74e4feb1e1f48da2975ce5b1da38a4949bc3",
+        "chain_type": "Privacy PoW + LLMQ L1 (FiroPoW / Spark ZK / Lelantus / ChainLocks, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001108",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (FIRO-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "FIRO-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "ef545272aade02d4e957521174487a074da7a56d56f71846eb4f6130613ab7aa",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:13Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "fee5359055dfdb41458709bae040d8732ec9d9e435973dc25ff2c108b3f38aaf",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "firoorg",
+        "repo": "firo",
+        "url": "https://github.com/firoorg/firo",
+        "commit": "001f74e4feb1e1f48da2975ce5b1da38a4949bc3",
+        "chain_type": "Privacy PoW + LLMQ L1 (FiroPoW / Spark ZK / Lelantus / ChainLocks, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001109",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (FIRO-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "FIRO-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "ef545272aade02d4e957521174487a074da7a56d56f71846eb4f6130613ab7aa",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:13Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "8bd01363f05a67233487abc652801949d9934b4870804658f57e76d04896093f",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "firoorg",
+        "repo": "firo",
+        "url": "https://github.com/firoorg/firo",
+        "commit": "001f74e4feb1e1f48da2975ce5b1da38a4949bc3",
+        "chain_type": "Privacy PoW + LLMQ L1 (FiroPoW / Spark ZK / Lelantus / ChainLocks, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001110",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (FIRO-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "FIRO-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "ef545272aade02d4e957521174487a074da7a56d56f71846eb4f6130613ab7aa",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:13Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "957ce93be68fdf2dd358e837a8de2a9d2c8b1c270e293746279716a6a5e6a3bb",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "firoorg",
+        "repo": "firo",
+        "url": "https://github.com/firoorg/firo",
+        "commit": "001f74e4feb1e1f48da2975ce5b1da38a4949bc3",
+        "chain_type": "Privacy PoW + LLMQ L1 (FiroPoW / Spark ZK / Lelantus / ChainLocks, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001111",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "97d9defd3479c2f4d29d4989a9f3beb3a291faa195d6a4803fe87ca4950dd628",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001112",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "6645bda133cecaf79b8fb6e3809d3efafe223e3e21c239ae7095ddafbf9fc8f7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001113",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "6761a291a0590fe2ba398459f02d6230a53acf4bd482d4b29b91c9bf12c94c6a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001114",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "57e2d752004133fb52a49c77bca948cb413e35572b851cf9e176961857d7f68b",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001115",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "7d31aad9b935596c0cc1d8159030df77d023f4322e11deac266cdd0fa91cd63d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001116",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "2701e28ea069bd63774bfe7679827ddca2fa96c4016362b14375bcd76e50bc7a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001117",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (QUAI-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "QUAI-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:19Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "3890939f7e191647d08750e54f0871e6ce1c6859c3bd0a83e883991fc5796492",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "dominant-strategies",
+        "repo": "go-quai",
+        "url": "https://github.com/dominant-strategies/go-quai",
+        "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+        "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001118",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "c30e1cc046b1973912b38a6047f08d2faae7597c135bc06e136e422383fe0e3c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001119",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "737f7153dff97278430d31fbf729b653d72e088325cc731aabef1771ef192d32",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001120",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "e8e7e2f2163db9b9a7fcf50710cdbf91e3bd5d6488a500268a3c3222c536116e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001121",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "d8a93e54b246ff060907f39b8e9977d63b7bc76129b42b3652c9f056f0d454cf",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001122",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "34a7f7efedb8c4ad8b74e524b728f177a598d01940a1aaeebd5d8a88a4340a85",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001123",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "1291a715802e33d27262acfb53b274f912dd20fa8d3e6a107ecc32c543d6fb80",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001124",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (ABEL-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "ABEL-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "c6b4c06d2b8eb14162dafb6144b32c18cf7621352bb6e62988ef001208c2daab",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:22Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "55decdf98d8ffe03cd532c7fc7a9c2d9a3d360ee1dddce05d2da13d56c172c74",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "pqabelian",
+        "repo": "abec",
+        "url": "https://github.com/pqabelian/abec",
+        "commit": "35799bed12f326b10df8227aa93646c563d79cb7",
+        "chain_type": "Post-Quantum Lattice Privacy Dual-PoW L1 (Ethash+SHA3 Aconcagua / PQRingCTX / CT-AUT, Go)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "embargoed",
+        "disclosure_mode": "encrypted_embargo",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "pending_disclosure",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001125",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "180446cae21c7e58d45f1d5235beb2c88ae3a770d757abb396ac088399252916",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001126",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "4f0057a8bafe81ca007e80497625735567a0e613b3949b6f756bf601817f7da8",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001127",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "942207bcb1da50fe7cc5413be90eb53abdc3cc41caa98c4a3669554aa1fa516e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001128",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "2a404ae779157f6aac217d770ba7e56c447fa6ece7c33ad80704c1c8892faa42",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001129",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "5e150bff0de6fa8a80898220281a21481b221622e4f7a338f70739be218f0d26",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001130",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "6c0141c7b6cffabcc32152a93ff9bc0b70adfcf43ad0651179af6a4f26221028",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-4-001131",
+      "severity": 4,
+      "severity_label": "Info",
+      "title": "S4 Info \u2014 Sealed (TDC-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "TDC-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "8970c1e09cc468ff26e7b01a862ce16d1c8bd06dddb9a6c87898e2b30829f207",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:24Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "f27be14459b434d339bf1d17569c8015d6067a1e6f680148f8b29a61e1fb273c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "tidecoin",
+        "repo": "tidecoin",
+        "url": "https://github.com/tidecoin/tidecoin",
+        "commit": "e4d42b37913c7cfc89e507130724e90dff466328",
+        "chain_type": "Post-Quantum UTXO PoW L1 (Yespower + Scrypt AuxPoW / Falcon-512 PQC, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001132",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BEAM-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BEAM-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "439823782b27a06f8e5477619935556bd08fbd0927c0918f59ad428e482fe11a",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:26Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "3aff4a7f73d9c1c90f283558fbf057ce698ff90be8e970b499e207bbcdfcfcbe",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "BeamMW",
+        "repo": "beam",
+        "url": "https://github.com/BeamMW/beam",
+        "commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+        "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001133",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BEAM-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BEAM-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "439823782b27a06f8e5477619935556bd08fbd0927c0918f59ad428e482fe11a",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:26Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "7d4b5b805eeb5e19db9247b8b73c84e4a589536c3f99e66c2c5956d9ee7dbee2",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "BeamMW",
+        "repo": "beam",
+        "url": "https://github.com/BeamMW/beam",
+        "commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+        "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001134",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BEAM-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BEAM-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "439823782b27a06f8e5477619935556bd08fbd0927c0918f59ad428e482fe11a",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:26Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "c1fec1474aee28867923052ea73a7f158d0cf8340521d4de2062e938aaa696f0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "BeamMW",
+        "repo": "beam",
+        "url": "https://github.com/BeamMW/beam",
+        "commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+        "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001135",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BEAM-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BEAM-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "439823782b27a06f8e5477619935556bd08fbd0927c0918f59ad428e482fe11a",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:26Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "348c95e492d0b251aed08d59bff2fe9fe93edc9f977051c88a5ac93cf5f91b25",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "BeamMW",
+        "repo": "beam",
+        "url": "https://github.com/BeamMW/beam",
+        "commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+        "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001136",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BEAM-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BEAM-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "439823782b27a06f8e5477619935556bd08fbd0927c0918f59ad428e482fe11a",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:26Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "c3f8f11dc225471d3f0e07ad97e41120f4cec2b049c63e31568c6fae9f4de971",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "BeamMW",
+        "repo": "beam",
+        "url": "https://github.com/BeamMW/beam",
+        "commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+        "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-3-001137",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BEAM-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BEAM-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "439823782b27a06f8e5477619935556bd08fbd0927c0918f59ad428e482fe11a",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:26Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "8d059d4242ddf945ac23df2635abcbfcb8452fc7d0a5a2e743f6fa1fe4cac5e8",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "BeamMW",
+        "repo": "beam",
+        "url": "https://github.com/BeamMW/beam",
+        "commit": "86a60bd5a2d388e28b00379dc98e68994d78961c",
+        "chain_type": "MimbleWimble + Lelantus-MW Privacy PoW L1 (BeamHashIII / Bulletproofs / ShaderVM Wasm, C++)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001138",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "016e882ceda79224e691f14e0b7cb29774b4188c4cc3d753853f466d0f4d707a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001139",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "f4b26b1d62302e5ce3ac740a4f78d2529dd9cbf745eddacebd9d250646e04381",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001140",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "eec426574175f9db451351c6b6957c71b9de408b7d0cfafe7da0f150832ae63a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-0-001141",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "fd5b464bd51d43a6e460fd17e1c2a7772f87e651ce783af1dcf61688421ebae0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001142",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "079993154970b66112eccb7a0cb547ed486f8409952540b4078ee6f63193a40d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-1-001143",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "40112138c2d39e98939d42be7eb59902505669ca49f361c9b930693d45588893",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001144",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "cd8288a6c4ab3e5c83321a6b63c5585509a20ce96da65df577d256ace14c8a1d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2026-2-001145",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (HTR-2026)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "HTR-2026",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "778e97981c693721e24964a749530691f8f304ee89be0a7157e39c81293ccafc",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 31,
+        "sealed_at": "2026-12-25T14:18:29Z",
+        "unlock_after": "2027-01-25",
+        "plaintext_sha256": "39cabd474f69da11d73d584b71d5396a56c9a69f340d2e8d8c106d78ffb583b8",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "HathorNetwork",
+        "repo": "hathor-core",
+        "url": "https://github.com/HathorNetwork/hathor-core",
+        "commit": "4c66c73c428fd30fc354223f8f2ed316d6af311e",
+        "chain_type": "Block-DAG PoW + Merged-Mining L1 (SHA-256d AuxPoW / Nano Contracts / On-Chain Blueprints, Python)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "reported_private",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2026-12-25",
+        "confirmed_at": "2026-12-25",
+        "verified_at": "2026-12-25",
+        "reported_at": "2026-12-25",
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     }

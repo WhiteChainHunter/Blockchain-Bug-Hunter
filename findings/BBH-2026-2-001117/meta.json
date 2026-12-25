@@ -1,0 +1,55 @@
+{
+  "id": "BBH-2026-2-001117",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (QUAI-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "QUAI-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "2bf06f0650bf1263514862590910662d31c7b11fa2982c0a0f755996918063a7",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 31,
+    "sealed_at": "2026-12-25T14:18:19Z",
+    "unlock_after": "2027-01-25",
+    "plaintext_sha256": "3890939f7e191647d08750e54f0871e6ce1c6859c3bd0a83e883991fc5796492",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "dominant-strategies",
+    "repo": "go-quai",
+    "url": "https://github.com/dominant-strategies/go-quai",
+    "commit": "6561a9f89a027fb5b76fbe75ecf48ffe93c8370d",
+    "chain_type": "Merged-Mined Multi-Algo Dual-Token PoEM L1 (ProgPoW/KawPoW/SHA/Scrypt / Quai+Qi / ETX, Go)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-25",
+    "confirmed_at": "2026-12-25",
+    "verified_at": "2026-12-25",
+    "reported_at": "2026-12-25",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "github_private_advisory",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null,
+    "pvr_submitted": true
+  },
+  "related_kill_chains": []
+}
