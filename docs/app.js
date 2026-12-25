@@ -88,6 +88,7 @@
     "nexa/nexa": { ticker: "NEXA", name: "Nexa", icon: "./icons/nexa.png" },
     "VerusCoin/VerusCoin": { ticker: "VRSC", name: "VerusCoin", icon: "./icons/vrsc.png" },
     "gonka-ai/gonka": { ticker: "GNK", name: "Gonka", icon: "./icons/gnk.png" },
+    "zecnero/zecnerod": { ticker: "ZMR", name: "Zecnero", icon: "./icons/zmr.png" },
   };
 
   function getProjectMeta(org, repo) {

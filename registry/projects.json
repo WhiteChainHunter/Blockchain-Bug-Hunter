@@ -698,6 +698,21 @@
       "repo_pushed_at": "2026-12-21T22:55:08Z",
       "repo_default_commit_at": "2026-12-21",
       "repo_archived": false
+    },
+    {
+      "org": "zecnero",
+      "repo": "zecnerod",
+      "url": "https://gitlab.com/zecnero/zecnerod",
+      "chain_type": "Shielded-by-Rule Orchard-Only Privacy PoW L1 (Zebra Fork / RandomX v2 rx/zecnero2 / ASERT aserti3-2d / Halo2 Orchard, Rust & Go)",
+      "audited_commit": "555283537f451f742ba244f65ff5292735c238c2",
+      "release_tag": "mainnet-v1.0.2",
+      "audited_at": "2026-12-25",
+      "status": "audited",
+      "audit_report_path": "audits/zecnero__zecnerod/2026-12-25_55528353/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-24",
+      "repo_pushed_at": "2026-12-24T22:35:09Z",
+      "repo_default_commit_at": "2026-12-24",
+      "repo_archived": false
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "id": "BBH-2026-1-001049",
+  "severity": 1,
+  "severity_label": "High",
+  "title": "S1 High \u2014 Sealed (ZMR-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "ZMR-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-25T04:37:19Z",
+    "unlock_after": "2027-01-01",
+    "plaintext_sha256": "7bc918fe7d4d3cfa378480b15172f868deb24b7d7ddb9972056251f5586dcf27",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "zecnero",
+    "repo": "zecnerod",
+    "url": "https://gitlab.com/zecnero/zecnerod",
+    "commit": "555283537f451f742ba244f65ff5292735c238c2",
+    "chain_type": "Shielded-by-Rule Orchard-Only Privacy PoW L1 (Zebra Fork / RandomX v2 rx/zecnero2 / ASERT aserti3-2d / Halo2 Orchard, Rust & Go)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "reported_private",
+    "disclosure_mode": "encrypted_embargo",
+    "found_at": "2026-12-25",
+    "confirmed_at": "2026-12-25",
+    "verified_at": "2026-12-25",
+    "reported_at": "2026-12-25",
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "security_email",
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
