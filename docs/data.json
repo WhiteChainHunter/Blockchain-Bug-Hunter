@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:30:36Z",
+  "generated_at": "2026-12-25T03:17:59Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 46,
@@ -23,11 +23,11 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 33,
-    "acknowledged": 38,
+    "fixed": 50,
+    "acknowledged": 33,
     "pvr_submitted": 582,
     "false_positive": 1,
-    "fixed_or_disclosed": 157,
+    "fixed_or_disclosed": 162,
     "embargoed_private": 802
   },
   "projects": [
@@ -133,10 +133,12 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/lataris-network__lataris/2026-12-22_30b7fd23/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-21",
-      "repo_pushed_at": "2026-12-21T11:10:35Z",
-      "repo_default_commit_at": "2026-12-21",
-      "repo_archived": false
+      "repo_updated_at": "2026-12-25",
+      "repo_pushed_at": "2026-12-25T02:59:44Z",
+      "repo_default_commit_at": "2026-12-25",
+      "repo_archived": false,
+      "fix_release": "v0.1.1 (patch 6)",
+      "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
     },
     {
       "org": "warthog-network",
@@ -1704,20 +1706,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -4999,20 +5003,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -5053,20 +5059,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -5107,20 +5115,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -5161,20 +5171,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -8284,20 +8296,22 @@
         "fix_phase": "P1-Chainstate-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8326,20 +8340,22 @@
         "fix_phase": "P1-Maker-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8368,20 +8384,22 @@
         "fix_phase": "P1-Mempool-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8410,20 +8428,22 @@
         "fix_phase": "P1-Wallet-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8452,20 +8472,22 @@
         "fix_phase": "P1-Miner-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -8494,20 +8516,22 @@
         "fix_phase": "P1-P2P-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11511,20 +11535,22 @@
         "fix_phase": "P2-Sync-Fix"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11553,20 +11579,22 @@
         "fix_phase": "P2-P2P-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11595,20 +11623,22 @@
         "fix_phase": "P2-P2P-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11637,20 +11667,22 @@
         "fix_phase": "P2-Pool-Hardening"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -11679,20 +11711,22 @@
         "fix_phase": "P2-Performance"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },
@@ -12630,20 +12664,22 @@
         "fix_phase": "P3-Docs-Cleanup"
       },
       "lifecycle": {
-        "status": "disclosed",
+        "status": "fixed",
         "disclosure_mode": "public_issue",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-24",
         "disclosed_at": "2026-12-22"
       },
       "upstream": {
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/20",
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+        "fix_release": "v0.1.1 (patch 6)",
+        "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
     },

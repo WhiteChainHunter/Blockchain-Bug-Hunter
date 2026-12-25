@@ -23,20 +23,22 @@
     "fix_phase": "P1-Maker-Hardening"
   },
   "lifecycle": {
-    "status": "disclosed",
+    "status": "fixed",
     "disclosure_mode": "public_issue",
     "found_at": "2026-12-22",
     "confirmed_at": "2026-12-22",
     "verified_at": "2026-12-22",
     "reported_at": "2026-12-22",
-    "fixed_at": null,
+    "fixed_at": "2026-12-24",
     "disclosed_at": "2026-12-22"
   },
   "upstream": {
     "channel": "github_issue",
     "url": "https://github.com/lataris-network/lataris/issues/18",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+    "fix_release": "v0.1.1 (patch 6)",
+    "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
   },
   "related_kill_chains": []
 }

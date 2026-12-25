@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000137",
   "severity": 1,
   "severity_label": "High",
-  "title": "S1 High \u2014 Sealed (LTR-2026)",
+  "title": "S1 High — Sealed (LTR-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -29,18 +29,18 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "acknowledged",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-22",
     "confirmed_at": "2026-12-22",
     "verified_at": "2026-12-22",
     "reported_at": "2026-12-22",
-    "fixed_at": null,
+    "fixed_at": "2026-12-24",
     "disclosed_at": null
   },
   "upstream": {
@@ -48,7 +48,9 @@
     "ghsa_id": "GHSA-45vf-gg5j-q7pq",
     "url": "https://github.com/lataris-network/lataris/security/advisories/GHSA-45vf-gg5j-q7pq",
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
+    "fix_release": "v0.1.1 (patch 6)",
+    "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
   },
   "related_kill_chains": []
 }
