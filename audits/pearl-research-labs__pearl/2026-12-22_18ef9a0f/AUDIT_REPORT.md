@@ -1,6 +1,6 @@
 # Pearl Network (`pearl-research-labs/pearl`) 10-Layer White-Box Security Audit Report
 
-> **Defensive Security & Disclosure Notice**: Purely defensive 10-layer white-box security audit of `pearl-research-labs/pearl` at pinned commit `18ef9a0f796bba988ff2ce7220854aa8ae09af6f` (`v1.6.3`). All `11` verified findings were reported privately to `pearl-research-labs/pearl` via GitHub Private Vulnerability Reporting (3 individual High advisories now closed upstream + 1 consolidated lower-priority advisory) and are published here as **AES-256-GCM sealed ciphertexts** (`PRL-2026`, 128-byte key, 7-day coordinated disclosure window unlocking `2026-12-29`).
+> **Defensive Security & Disclosure Notice**: Purely defensive 10-layer white-box security audit of `pearl-research-labs/pearl` at pinned commit `18ef9a0f796bba988ff2ce7220854aa8ae09af6f` (`v1.6.3`). All `11` verified findings were reported privately to `pearl-research-labs/pearl` via GitHub Private Vulnerability Reporting (3 individual High advisories now closed upstream + 1 consolidated lower-priority advisory) and are published here as **AES-256-GCM sealed ciphertexts** (`PRL-2026`, 128-byte key, extended 24-day coordinated disclosure window unlocking `2027-01-15`).
 
 ## Scope & Metadata
 
@@ -11,10 +11,10 @@
 | **Protocol Architecture** | ZK-PoW (Plonky2/Starky V4 FP8) + XMSS Post-Quantum + BIP 360 P2MR UTXO L1 (Go / Rust) |
 | **Audit Date** | `2026-12-22` |
 | **Upstream PVR Status** | `private-vulnerability-reporting: true` |
-| **Encryption Key ID** | `PRL-2026` (128-byte AES-256-GCM, unlocks `2026-12-29`) |
+| **Encryption Key ID** | `PRL-2026` (128-byte AES-256-GCM, unlocks `2027-01-15` (extended)) |
 | **Total Confirmed Findings** | **11** (`0 S0`, `3 S1`, `5 S2`, `2 S3`, `1 S4`) — **100% Sealed** |
 
-- **Scope / Cross-Check**: Filtered strictly to `v1.6.3` (V4 FP8) findings unfixed across all 116 open PRs (`#68`–`#598`) and 75 remote branches (7 legacy/PR-fixed items excluded). All 3 High findings (`GHSA-6rv8-mfpm-xgvw`, `GHSA-frc2-m4hq-3vq5`, `GHSA-wqv9-xq2v-333f`) were verified via real ZK-PoW regtest/unit PoCs and closed upstream on 2026-12-22; all 11 findings are sealed under `PRL-2026` (7-day embargo unlocking `2026-12-29`).
+- **Scope / Cross-Check**: Filtered strictly to `v1.6.3` (V4 FP8) findings unfixed across all 116 open PRs (`#68`–`#598`) and 75 remote branches (7 legacy/PR-fixed items excluded). All 3 High findings (`GHSA-6rv8-mfpm-xgvw`, `GHSA-frc2-m4hq-3vq5`, `GHSA-wqv9-xq2v-333f`) were verified via real ZK-PoW regtest/unit PoCs and closed upstream on 2026-12-22; all 11 findings are sealed under `PRL-2026` (extended 24-day embargo unlocking `2027-01-15`).
 
 ## Confirmed Findings Summary (All Time-Locked Encrypted)
 

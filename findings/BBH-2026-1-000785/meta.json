@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000785",
   "severity": 1,
   "severity_label": "High",
-  "title": "S1 High \u2014 Sealed (BTCQ-2026)",
+  "title": "S1 High — Sealed (BTCQ-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -29,18 +29,18 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported_private",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-23",
-    "fixed_at": null,
+    "fixed_at": "2026-12-26",
     "disclosed_at": null
   },
   "upstream": {
@@ -48,7 +48,9 @@
     "ghsa_id": null,
     "url": null,
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
+    "fix_release": "mainnet-20261226",
+    "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226"
   },
   "related_kill_chains": []
 }

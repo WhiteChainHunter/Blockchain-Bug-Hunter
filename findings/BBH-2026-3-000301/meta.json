@@ -2,7 +2,7 @@
   "id": "BBH-2026-3-000301",
   "severity": 3,
   "severity_label": "Low",
-  "title": "S3 Low \u2014 Sealed (PRL-2026)",
+  "title": "S3 Low — Sealed (PRL-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -11,9 +11,9 @@
     "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
     "cipher": "AES-256-GCM",
     "kdf": "HKDF-SHA256",
-    "disclosure_window_days": 7,
-    "sealed_at": "2026-12-22T09:29:18Z",
-    "unlock_after": "2026-12-29",
+    "disclosure_window_days": 24,
+    "sealed_at": "2026-12-26T14:24:56Z",
+    "unlock_after": "2027-01-15",
     "plaintext_sha256": "ddf8a1ccd7bbcc9687ed812c16d5b3c54dda19b562a3c41915bbeef8de74994d",
     "payload_file": "REPORT.enc.json"
   },
@@ -29,8 +29,8 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {

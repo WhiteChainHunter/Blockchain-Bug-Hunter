@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:40:38Z",
+  "generated_at": "2026-12-26T14:25:12Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 60,
@@ -23,11 +23,11 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 50,
-    "acknowledged": 33,
-    "pvr_submitted": 685,
+    "fixed": 52,
+    "acknowledged": 35,
+    "pvr_submitted": 681,
     "false_positive": 1,
-    "fixed_or_disclosed": 162,
+    "fixed_or_disclosed": 164,
     "embargoed_private": 901
   },
   "projects": [
@@ -544,10 +544,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/btcqproof__bitcoin/2026-12-23_2ae9b37c/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-21",
-      "repo_pushed_at": "2026-12-23T07:43:31Z",
-      "repo_default_commit_at": "2026-12-23",
-      "repo_archived": false
+      "repo_updated_at": "2026-12-26",
+      "repo_pushed_at": "2026-12-26T12:58:27Z",
+      "repo_default_commit_at": "2026-12-26",
+      "repo_archived": false,
+      "fix_release": "mainnet-20261226 (partial)",
+      "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226"
     },
     {
       "org": "rime-network",
@@ -6887,9 +6889,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "d47edda2686c2629cb1b141d20ac5f7996ecba1669ee6391af66b56865a1d788",
         "payload_file": "REPORT.enc.json"
       },
@@ -6941,9 +6943,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "5caffbb6571a949a79d7b501f565515559c08c9fec1f48f8ca3ac417c31284e2",
         "payload_file": "REPORT.enc.json"
       },
@@ -6995,9 +6997,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "974e2b9691d5dcf175b97461c147a5bcabda7bf0e0a2766a3785cf3c72a410b2",
         "payload_file": "REPORT.enc.json"
       },
@@ -9829,9 +9831,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "a61cd356e2716152b9d6bac90af33c75727a2a1021b789b14a9e36dd9ddcbcfb",
         "payload_file": "REPORT.enc.json"
       },
@@ -9883,9 +9885,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "00dd314be4dd8d765377997e931470999e800e13f153a23a35bf38354021d62b",
         "payload_file": "REPORT.enc.json"
       },
@@ -9937,9 +9939,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "ffad7b39a28e74281ad8625f36153fbdeb8cb6aa9e4a43d44c23ce230729f357",
         "payload_file": "REPORT.enc.json"
       },
@@ -9991,9 +9993,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "7bd5975a0205d2a73797d07653b848547238c28b0f0f76ae8c2aa126774452b1",
         "payload_file": "REPORT.enc.json"
       },
@@ -10045,9 +10047,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "fa33fcc1c741b20ac10c79075a39e404fade7a70718a7b3d952a44f80df1ef58",
         "payload_file": "REPORT.enc.json"
       },
@@ -12479,9 +12481,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "fceb401fc18adcd657c1457f022f3f97e0a9ba19096044bd979f854ad562e49a",
         "payload_file": "REPORT.enc.json"
       },
@@ -12533,9 +12535,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "ddf8a1ccd7bbcc9687ed812c16d5b3c54dda19b562a3c41915bbeef8de74994d",
         "payload_file": "REPORT.enc.json"
       },
@@ -12994,9 +12996,9 @@
         "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-22T09:29:18Z",
-        "unlock_after": "2026-12-29",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-26T14:24:56Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "85463d8780d90853b457fe93fab4bd8f9764c443714a4203c5091b1e1585f9d2",
         "payload_file": "REPORT.enc.json"
       },
@@ -38234,7 +38236,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
@@ -38247,7 +38249,9 @@
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
+        "fix_release": "mainnet-20261226 (partial)",
+        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -38288,20 +38292,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
+        "fix_release": "mainnet-20261226",
+        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -38666,20 +38672,22 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
+        "fix_release": "mainnet-20261226",
+        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226",
         "pvr_submitted": true
       },
       "related_kill_chains": []
@@ -38882,7 +38890,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
@@ -38895,7 +38903,9 @@
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
+        "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
+        "fix_release": "mainnet-20261226 (partial)",
+        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226",
         "pvr_submitted": true
       },
       "related_kill_chains": []

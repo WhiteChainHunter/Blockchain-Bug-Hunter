@@ -1,6 +1,6 @@
-# [BBH-2026-3-000300] Encrypted Security Advisory (`PRL-2026` · 7-Day Disclosure Window)
+# [BBH-2026-3-000300] Encrypted Security Advisory (`PRL-2026` · 24-Day Extended Disclosure Window)
 
-> **Time-Locked Transparent Disclosure**: This verified **S3 (Low)** finding is submitted privately to `pearl-research-labs/pearl` maintainers via GitHub Private Vulnerability Reporting with a **7-day coordinated disclosure window** (unlockable on or after **2026-12-29**). Rather than leaving an empty placeholder, the full technical advisory is published below as an authenticated **AES-256-GCM** ciphertext encrypted under a 128-byte symmetric key (`PRL-2026`) with a verifiable SHA-256 plaintext commitment. Once the 7-day window elapses (or upstream releases a patch), releasing the key transparently unlocks the exact original advisory committed on 2026-12-22.
+> **Time-Locked Transparent Disclosure**: This verified **S3 (Low)** finding is submitted privately to `pearl-research-labs/pearl` maintainers via GitHub Private Vulnerability Reporting with a **24-day extended coordinated disclosure window** (unlockable on or after **2027-01-15**). Rather than leaving an empty placeholder, the full technical advisory is published below as an authenticated **AES-256-GCM** ciphertext encrypted under a 128-byte symmetric key (`PRL-2026`) with a verifiable SHA-256 plaintext commitment. Once the extended embargo window elapses (or upstream releases a patch), releasing the key transparently unlocks the exact original advisory committed on 2026-12-22.
 
 ## Advisory Metadata
 
@@ -13,7 +13,7 @@
 | **Audit Layer(s)** | Embargoed |
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
-| **Disclosure Window** | **7 days** (Sealed `2026-12-22T09:29:18Z` -> Unlockable `2026-12-29`) |
+| **Disclosure Window** | **24 days (extended)** (Sealed `2026-12-26T14:24:56Z` -> Unlockable `2027-01-15`) |
 | **Current Status** | `reported_private` |
 | **Upstream Advisory** | [`GHSA-f3j2-653p-mx4w`](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-f3j2-653p-mx4w) |
 
@@ -39,19 +39,19 @@
   "key_fingerprint_sha256": "a4fdaad8fa74ae09dc62e3b1b83706043a13679eb4a8e7cd968ebaee0c453803",
   "cipher": "AES-256-GCM",
   "kdf": "HKDF-SHA256",
-  "sealed_at": "2026-12-22T09:29:18Z",
-  "unlock_after": "2026-12-29T08:30:00Z",
-  "disclosure_window_days": 7,
+  "sealed_at": "2026-12-26T14:24:56Z",
+  "unlock_after": "2027-01-15T00:00:00Z",
+  "disclosure_window_days": 24,
   "plaintext_bytes": 1808,
   "plaintext_sha256": "fceb401fc18adcd657c1457f022f3f97e0a9ba19096044bd979f854ad562e49a",
-  "salt_hex": "a4997a8210660ee808c78dc37cb9e10ab9cc974feee3e1fe574ba893fdf51fd5",
-  "nonce_hex": "68a6b3ff9250458b1563662a",
-  "aad": "BBH-SEAL-v1|BBH-2026-3-000300|2026-12-29T08:30:00Z|fceb401fc18adcd657c1457f022f3f97e0a9ba19096044bd979f854ad562e49a",
-  "ciphertext_b64": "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"
+  "salt_hex": "97c38ce3830893da710cc0bb79a95df08fcf6e0690c68e4f546f5233f95176c9",
+  "nonce_hex": "cfb0d0d6da5db93bd1670c1f",
+  "aad": "BBH-SEAL-v1|BBH-2026-3-000300|2027-01-15T00:00:00Z|fceb401fc18adcd657c1457f022f3f97e0a9ba19096044bd979f854ad562e49a",
+  "ciphertext_b64": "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"
 }
 ```
 
-## How to Verify & Unlock After 2026-12-29
+## How to Verify & Unlock After 2027-01-15
 
 Once the 128-byte `PRL-2026` key is published (or held locally), verify the SHA-256 commitment and decrypt directly from this repository:
 

@@ -42,7 +42,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **50** | **33** | **901** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **52** | **35** | **901** |
 
 > Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -61,7 +61,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [scruple-money/scruple](https://github.com/scruple-money/scruple) | `10c44fbd` | **8** (`S1:3`) | **8 Fixed** | [Report](./audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md) · [Fix `v0.1.1`](https://github.com/scruple-money/scruple/releases/tag/v0.1.1) |
 | [iriumlabs/irium](https://github.com/iriumlabs/irium) | `f125a779` | **33** (`S0:8 S1:12`) | Public | [Report](./audits/iriumlabs__irium/2026-12-22_f125a779/AUDIT_REPORT.md) |
 | [initia-labs/initia](https://github.com/initia-labs/initia) | `4fbd602e` | **2** (`S0:2`) | Sealed (`2026-12-29`) | [Report](./audits/initia-labs__initia/2026-12-22_4fbd602e/AUDIT_REPORT.md) |
-| [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | `18ef9a0f` | **11** (`S1:3`) | Sealed (`2026-12-29`) | [Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |
+| [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | `18ef9a0f` | **11** (`S1:3`) | Sealed (`2027-01-15`) | [Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |
 | [Tenrai-Technologies-Official/tenrai](https://github.com/Tenrai-Technologies-Official/tenrai) | `0c01efbb` | **12** (`S0:3 S1:3`) | **11 Fixed** · 1 FP | [Report](./audits/Tenrai-Technologies-Official__tenrai/2026-12-23_0c01efbb/AUDIT_REPORT.md) · [Fix `v0.1.1`](https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1) |
 | [theQRL/go-qrl](https://github.com/theQRL/go-qrl) | `7fc53750` | **14** (`S1:5`) | Sealed (`2027-01-10`) | [Report](./audits/theQRL__go-qrl/2026-12-22_7fc53750/AUDIT_REPORT.md) |
 | [ergoplatform/ergo](https://github.com/ergoplatform/ergo) | `c1a69f65` | **33** (`S0:7 S1:10`) | 17 Sealed (`2027-01-23`) | [Report](./audits/ergoplatform__ergo/2026-12-22_c1a69f65/AUDIT_REPORT.md) |
@@ -83,7 +83,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [Quantova/Quantova-Chain](https://github.com/Quantova/Quantova-Chain) | `8e5c2289` | **27** (`S1:6`) | Sealed (`2027-06-23`) | [Report](./audits/Quantova__Quantova-Chain/2026-12-22_8e5c2289/AUDIT_REPORT.md) |
 | [SilasEigen/neb](https://github.com/SilasEigen/neb) | `3950ddad` | **26** (`S0:2 S1:6`) | Sealed (`2027-01-07`) | [Report](./audits/SilasEigen__neb/2026-12-23_3950ddad/AUDIT_REPORT.md) |
 | [blocknetprivacy/core](https://github.com/blocknetprivacy/core) | `79b763a5` | **29** (`S0:4 S1:8`) | Sealed (`2027-01-07`) | [Report](./audits/blocknetprivacy__core/2026-12-23_79b763a5/AUDIT_REPORT.md) |
-| [btcqproof/bitcoin](https://github.com/btcqproof/bitcoin) | `2ae9b37c` | **15** (`S1:3`) | Sealed (`2027-01-07`) | [Report](./audits/btcqproof__bitcoin/2026-12-23_2ae9b37c/AUDIT_REPORT.md) |
+| [btcqproof/bitcoin](https://github.com/btcqproof/bitcoin) | `2ae9b37c` | **15** (`S1:3`) | **2 Fixed** · 2 Ack · Sealed (`2027-01-07`) | [Report](./audits/btcqproof__bitcoin/2026-12-23_2ae9b37c/AUDIT_REPORT.md) · [Fix `mainnet-20261226 (partial)`](https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226) |
 | [rime-network/rime](https://github.com/rime-network/rime) | `2a8a98fe` | **18** (`S1:6`) | Sealed (`2027-01-07`) | [Report](./audits/rime-network__rime/2026-12-23_2a8a98fe/AUDIT_REPORT.md) |
 | [bimbochainnetwork-gif/BimboChain-Node-Miner](https://github.com/bimbochainnetwork-gif/BimboChain-Node-Miner) | `58cdf3eb` | **18** (`S0:5 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/bimbochainnetwork-gif__BimboChain-Node-Miner/2026-12-23_58cdf3eb/AUDIT_REPORT.md) |
 | [neuralblockco/neuralblock](https://github.com/neuralblockco/neuralblock) | `c09b93f5` | **25** (`S0:6 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/neuralblockco__neuralblock/2026-12-23_c09b93f5/AUDIT_REPORT.md) |
