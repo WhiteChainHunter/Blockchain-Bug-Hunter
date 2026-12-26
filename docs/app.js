@@ -1169,6 +1169,8 @@
       sub: "Taproot · bc1p",
       mainIcon: "btc",
       address: "bc1p8xwxyeer29fykdpersm8l9m93yr8yf2jgt0trhek63w3y92f9xjqpj0l39",
+      explorerName: "Mempool",
+      explorerUrl: "https://mempool.space/address/bc1p8xwxyeer29fykdpersm8l9m93yr8yf2jgt0trhek63w3y92f9xjqpj0l39",
       note: "Native Bitcoin (Taproot / SegWit v1)",
       tokens: [{ id: "btc", label: "BTC" }],
       extraTag: "",
@@ -1184,6 +1186,8 @@
       sub: "Unified 0x Address",
       mainIcon: "eth",
       address: "0xffe8cd914ec568d144ddc9b2a8ae25662147b63d",
+      explorerName: "Blockscan",
+      explorerUrl: "https://blockscan.com/address/0xffe8cd914ec568d144ddc9b2a8ae25662147b63d",
       note: "Same address across ETH, Base, BNB Chain, Arbitrum, Optimism, Polygon & ERC-20",
       tokens: [
         { id: "eth", label: "ETH" },
@@ -1208,6 +1212,8 @@
       sub: "SOL & All SPL Tokens",
       mainIcon: "sol",
       address: "7W8nvVHTCQPF8JBzDDtdrq5SbdzL3sAQSaqKWMPbBfpQ",
+      explorerName: "Solscan",
+      explorerUrl: "https://solscan.io/account/7W8nvVHTCQPF8JBzDDtdrq5SbdzL3sAQSaqKWMPbBfpQ",
       note: "Supports SOL, USDT, USDC & all SPL tokens on Solana",
       tokens: [
         { id: "sol", label: "SOL" },
@@ -1224,6 +1230,596 @@
 
   const DONATION_MAP = Object.fromEntries(DONATIONS.map((d) => [d.id, d]));
   let activeDonateId = "btc";
+
+  const EVM_BALANCE_CHAINS = [
+    {
+      id: "eth",
+      label: "ETH",
+      native: "ETH",
+      priceKey: "eth",
+      rpcs: ["https://ethereum-rpc.publicnode.com", "https://eth.drpc.org"],
+      usdt: { addr: "0xdAC17F958D2ee523a2206206994597C13D831ec7", decimals: 6 },
+      usdc: { addr: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", decimals: 6 },
+    },
+    {
+      id: "base",
+      label: "Base",
+      native: "ETH",
+      priceKey: "eth",
+      rpcs: ["https://base-rpc.publicnode.com", "https://mainnet.base.org"],
+      usdt: { addr: "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2", decimals: 6 },
+      usdc: { addr: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", decimals: 6 },
+    },
+    {
+      id: "bnb",
+      label: "BNB",
+      native: "BNB",
+      priceKey: "bnb",
+      rpcs: ["https://bsc-rpc.publicnode.com", "https://bsc-dataseed.binance.org"],
+      usdt: { addr: "0x55d398326f99059fF775485246999027B3197955", decimals: 18 },
+      usdc: { addr: "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d", decimals: 18 },
+    },
+    {
+      id: "arb",
+      label: "ARB",
+      native: "ETH",
+      priceKey: "eth",
+      rpcs: ["https://arbitrum-one-rpc.publicnode.com", "https://arbitrum.drpc.org"],
+      usdt: { addr: "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9", decimals: 6 },
+      usdc: { addr: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831", decimals: 6 },
+    },
+    {
+      id: "op",
+      label: "OP",
+      native: "ETH",
+      priceKey: "eth",
+      rpcs: ["https://optimism-rpc.publicnode.com", "https://mainnet.optimism.io"],
+      usdt: { addr: "0x94b008aA00579c1307B0EF2c499aD98a8ce58e58", decimals: 6 },
+      usdc: { addr: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85", decimals: 6 },
+    },
+    {
+      id: "pol",
+      label: "POL",
+      native: "POL",
+      priceKey: "pol",
+      rpcs: ["https://polygon-bor-rpc.publicnode.com", "https://polygon.drpc.org"],
+      usdt: { addr: "0xc2132D05D31c914a87C6611C10748AEb04B58e8F", decimals: 6 },
+      usdc: { addr: "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359", decimals: 6 },
+    },
+  ];
+
+  // Canonical Associated Token Accounts (PDAs) for the Solana donation address
+  const SOL_ATA = {
+    usdt: "4vuvspCYyJKkFe2v3dGe6QkuhJ5xMMWNVE9Par1GNzNG",
+    usdc: "H5PKGTGpenReZNZeh5XYXdnJfEtUsj5GteBEzM1cxrCf",
+  };
+
+  const donationBalanceState = {
+    prices: null,
+    loading: false,
+    chains: {
+      btc: { status: "loading" },
+      evm: { status: "loading" },
+      sol: { status: "loading" },
+    },
+  };
+
+  async function fetchJsonWithTimeout(url, options = {}, timeoutMs = 9000) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const resp = await fetch(url, { ...options, signal: controller.signal });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      return await resp.json();
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function hexToUnits(hex, decimals) {
+    if (!hex || typeof hex !== "string" || hex === "0x") return 0;
+    try {
+      const raw = BigInt(hex);
+      if (raw === 0n) return 0;
+      const d = BigInt(decimals);
+      const base = 10n ** d;
+      const whole = raw / base;
+      const frac = raw % base;
+      const fracStr = frac.toString().padStart(decimals, "0").slice(0, 8);
+      return Number(`${whole}.${fracStr}`);
+    } catch (_) {
+      return 0;
+    }
+  }
+
+  function fmtTokenAmt(val, maxDec = 6) {
+    if (!Number.isFinite(val) || val <= 0) return "0";
+    if (val < 1 / Math.pow(10, maxDec)) return `<0.${"0".repeat(maxDec - 1)}1`;
+    const dec = val >= 1000 ? 2 : val >= 1 ? Math.min(4, maxDec) : maxDec;
+    return val.toLocaleString("en-US", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: dec,
+    });
+  }
+
+  function fmtUsd(val) {
+    if (!Number.isFinite(val)) return "—";
+    if (val > 0 && val < 0.01) return "<$0.01";
+    return `$${val.toLocaleString("en-US", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    })}`;
+  }
+
+  async function fetchSpotPrices() {
+    try {
+      const cg = await fetchJsonWithTimeout(
+        "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,binancecoin,solana,polygon-ecosystem-token&vs_currencies=usd",
+        { cache: "no-store" },
+        7000
+      );
+      if (cg && cg.bitcoin && cg.bitcoin.usd) {
+        return {
+          btc: Number(cg.bitcoin.usd) || 0,
+          eth: Number(cg.ethereum && cg.ethereum.usd) || 0,
+          bnb: Number(cg.binancecoin && cg.binancecoin.usd) || 0,
+          sol: Number(cg.solana && cg.solana.usd) || 0,
+          pol: Number(cg["polygon-ecosystem-token"] && cg["polygon-ecosystem-token"].usd) || 0,
+        };
+      }
+    } catch (_) {}
+
+    try {
+      const cb = await fetchJsonWithTimeout(
+        "https://api.coinbase.com/v2/exchange-rates?currency=USD",
+        { cache: "no-store" },
+        7000
+      );
+      const rates = cb && cb.data && cb.data.rates;
+      if (rates && rates.BTC) {
+        const inv = (k) => {
+          const r = Number(rates[k]);
+          return r > 0 ? 1 / r : 0;
+        };
+        return {
+          btc: inv("BTC"),
+          eth: inv("ETH"),
+          bnb: inv("BNB"),
+          sol: inv("SOL"),
+          pol: inv("POL") || inv("MATIC"),
+        };
+      }
+    } catch (_) {}
+
+    return null;
+  }
+
+  async function fetchBtcBalance() {
+    const addr = DONATION_MAP.btc.address;
+    const urls = [
+      { source: "Mempool", url: `https://mempool.space/api/address/${addr}` },
+      { source: "Blockstream", url: `https://blockstream.info/api/address/${addr}` },
+    ];
+    let lastErr = null;
+    for (const ep of urls) {
+      try {
+        const d = await fetchJsonWithTimeout(ep.url, { cache: "no-store" }, 9000);
+        const cs = d.chain_stats || {};
+        const ms = d.mempool_stats || {};
+        const confirmedSats = (Number(cs.funded_txo_sum) || 0) - (Number(cs.spent_txo_sum) || 0);
+        const pendingSats = (Number(ms.funded_txo_sum) || 0) - (Number(ms.spent_txo_sum) || 0);
+        const btc = Math.max(0, confirmedSats + pendingSats) / 1e8;
+        const txCount = (Number(cs.tx_count) || 0) + (Number(ms.tx_count) || 0);
+        return {
+          status: "live",
+          source: ep.source,
+          btc,
+          txCount,
+        };
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    return { status: "error", error: lastErr ? lastErr.message : "Failed" };
+  }
+
+  async function querySingleEvmChain(chain, addr) {
+    const balOfData = `0x70a08231000000000000000000000000${addr.slice(2).toLowerCase()}`;
+    const payload = [
+      { jsonrpc: "2.0", id: 1, method: "eth_getBalance", params: [addr, "latest"] },
+      { jsonrpc: "2.0", id: 2, method: "eth_call", params: [{ to: chain.usdt.addr, data: balOfData }, "latest"] },
+      { jsonrpc: "2.0", id: 3, method: "eth_call", params: [{ to: chain.usdc.addr, data: balOfData }, "latest"] },
+    ];
+    for (const rpc of chain.rpcs) {
+      try {
+        const res = await fetchJsonWithTimeout(
+          rpc,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          },
+          9000
+        );
+        if (!Array.isArray(res)) throw new Error("Unexpected RPC response");
+        const byId = Object.fromEntries(res.map((r) => [r.id, r]));
+        if (!byId[1] || byId[1].error) throw new Error("Balance RPC error");
+        return {
+          ok: true,
+          chain,
+          nativeAmt: hexToUnits(byId[1].result, 18),
+          usdtAmt: byId[2] && !byId[2].error ? hexToUnits(byId[2].result, chain.usdt.decimals) : 0,
+          usdcAmt: byId[3] && !byId[3].error ? hexToUnits(byId[3].result, chain.usdc.decimals) : 0,
+        };
+      } catch (_) {}
+    }
+    return { ok: false, chain };
+  }
+
+  async function fetchEvmBalance() {
+    const addr = DONATION_MAP.evm.address;
+    const settled = await Promise.all(EVM_BALANCE_CHAINS.map((c) => querySingleEvmChain(c, addr)));
+    const okList = settled.filter((r) => r.ok);
+    if (okList.length === 0) {
+      return { status: "error", error: "RPC unavailable" };
+    }
+    const items = [];
+    let totalEth = 0;
+    let totalBnb = 0;
+    let totalPol = 0;
+    let totalStable = 0;
+
+    for (const r of okList) {
+      if (r.nativeAmt > 0) {
+        items.push({
+          label: r.chain.label === r.chain.native ? r.chain.native : `${r.chain.label} ${r.chain.native}`,
+          amount: r.nativeAmt,
+          symbol: r.chain.native,
+          priceKey: r.chain.priceKey,
+        });
+      }
+      if (r.chain.native === "ETH") totalEth += r.nativeAmt;
+      else if (r.chain.native === "BNB") totalBnb += r.nativeAmt;
+      else if (r.chain.native === "POL") totalPol += r.nativeAmt;
+
+      if (r.usdtAmt > 0) {
+        items.push({
+          label: `${r.chain.label} USDT`,
+          amount: r.usdtAmt,
+          symbol: "USDT",
+          priceKey: "usd",
+        });
+        totalStable += r.usdtAmt;
+      }
+      if (r.usdcAmt > 0) {
+        items.push({
+          label: `${r.chain.label} USDC`,
+          amount: r.usdcAmt,
+          symbol: "USDC",
+          priceKey: "usd",
+        });
+        totalStable += r.usdcAmt;
+      }
+    }
+
+    return {
+      status: "live",
+      okCount: okList.length,
+      totalChains: EVM_BALANCE_CHAINS.length,
+      items,
+      totalEth,
+      totalBnb,
+      totalPol,
+      totalStable,
+    };
+  }
+
+  async function fetchSolBalance() {
+    const addr = DONATION_MAP.sol.address;
+    const rpcs = [
+      "https://solana-rpc.publicnode.com",
+      "https://solana.publicnode.com",
+    ];
+    const payload = {
+      jsonrpc: "2.0",
+      id: 1,
+      method: "getMultipleAccounts",
+      params: [[addr, SOL_ATA.usdt, SOL_ATA.usdc], { encoding: "jsonParsed" }],
+    };
+    let lastErr = null;
+    for (const rpc of rpcs) {
+      try {
+        const res = await fetchJsonWithTimeout(
+          rpc,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          },
+          9000
+        );
+        if (!res || res.error || !res.result || !Array.isArray(res.result.value)) {
+          throw new Error("RPC error");
+        }
+        const [solAcc, usdtAcc, usdcAcc] = res.result.value;
+        const sol = solAcc && Number.isFinite(solAcc.lamports) ? solAcc.lamports / 1e9 : 0;
+        const parseSpl = (acc) => {
+          const info = acc && acc.data && acc.data.parsed && acc.data.parsed.info;
+          const ta = info && info.tokenAmount;
+          return ta ? Number(ta.uiAmountString || ta.uiAmount || 0) : 0;
+        };
+        const usdt = parseSpl(usdtAcc);
+        const usdc = parseSpl(usdcAcc);
+        return {
+          status: "live",
+          sol,
+          usdt,
+          usdc,
+        };
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    return { status: "error", error: lastErr ? lastErr.message : "RPC unavailable" };
+  }
+
+  function computeChainUsd(chainId) {
+    const prices = donationBalanceState.prices;
+    const st = donationBalanceState.chains[chainId];
+    if (!st || st.status !== "live") return null;
+
+    if (chainId === "btc") {
+      if (st.btc === 0) return 0;
+      return prices && prices.btc ? st.btc * prices.btc : null;
+    }
+    if (chainId === "evm") {
+      const hasNative = st.totalEth > 0 || st.totalBnb > 0 || st.totalPol > 0;
+      if (!hasNative) return st.totalStable;
+      if (!prices) return null;
+      return (
+        st.totalEth * (prices.eth || 0) +
+        st.totalBnb * (prices.bnb || 0) +
+        st.totalPol * (prices.pol || 0) +
+        st.totalStable
+      );
+    }
+    if (chainId === "sol") {
+      const stable = (st.usdt || 0) + (st.usdc || 0);
+      if (st.sol === 0) return stable;
+      if (!prices || !prices.sol) return null;
+      return st.sol * prices.sol + stable;
+    }
+    return null;
+  }
+
+  function renderChainBalanceView(chainId) {
+    const st = donationBalanceState.chains[chainId];
+    if (!st || st.status === "loading") {
+      return {
+        dotClass: "",
+        usdText: "...",
+        usdPositive: false,
+        mainClass: "is-loading",
+        mainText: "Fetching on-chain...",
+        metaHtml: `<span>Querying public RPC</span>`,
+        modalText: "Fetching on-chain...",
+      };
+    }
+
+    if (st.status === "error") {
+      return {
+        dotClass: "err",
+        usdText: "—",
+        usdPositive: false,
+        mainClass: "is-err",
+        mainText: "RPC unavailable",
+        metaHtml: `<button type="button" class="bal-retry-btn" data-retry-balance="${chainId}">Retry</button>`,
+        modalText: "RPC unavailable",
+      };
+    }
+
+    const usd = computeChainUsd(chainId);
+    const usdText = usd !== null ? fmtUsd(usd) : "—";
+    const usdPositive = usd !== null && usd > 0;
+
+    if (chainId === "btc") {
+      const mainText = `${fmtTokenAmt(st.btc, 6)} BTC`;
+      const txLabel = `${st.txCount} tx`;
+      return {
+        dotClass: "live",
+        usdText,
+        usdPositive,
+        mainClass: "",
+        mainText,
+        metaHtml: `<span>${esc(st.source)} · ${txLabel}</span>`,
+        modalText: usd !== null ? `${mainText} (${usdText})` : mainText,
+      };
+    }
+
+    if (chainId === "evm") {
+      if (st.items.length === 0) {
+        const mainText = "0 ETH · 0 BNB · 0 USDT/USDC";
+        return {
+          dotClass: "live",
+          usdText,
+          usdPositive: false,
+          mainClass: "",
+          mainText,
+          metaHtml: `<span>${st.okCount}/${st.totalChains} EVM chains synced</span>`,
+          modalText: `0 (${usdText}) · ${st.okCount}/${st.totalChains} chains`,
+        };
+      }
+      const parts = [];
+      if (st.totalEth > 0) parts.push(`${fmtTokenAmt(st.totalEth, 4)} ETH`);
+      if (st.totalBnb > 0) parts.push(`${fmtTokenAmt(st.totalBnb, 4)} BNB`);
+      if (st.totalPol > 0) parts.push(`${fmtTokenAmt(st.totalPol, 2)} POL`);
+      if (st.totalStable > 0) parts.push(`${fmtTokenAmt(st.totalStable, 2)} USD₮/C`);
+      const mainText = parts.join(" · ");
+      const chips = st.items
+        .map((it) => `<span class="bal-chip">${esc(it.label)}: ${esc(fmtTokenAmt(it.amount, it.priceKey === "usd" ? 2 : 4))}</span>`)
+        .join("");
+      return {
+        dotClass: "live",
+        usdText,
+        usdPositive,
+        mainClass: "",
+        mainText,
+        metaHtml: chips,
+        modalText: usd !== null ? `${mainText} (${usdText})` : mainText,
+      };
+    }
+
+    // sol
+    const parts = [];
+    const chips = [];
+    if (st.sol > 0) {
+      parts.push(`${fmtTokenAmt(st.sol, 4)} SOL`);
+      chips.push(`<span class="bal-chip">SOL: ${esc(fmtTokenAmt(st.sol, 4))}</span>`);
+    }
+    if (st.usdt > 0) {
+      parts.push(`${fmtTokenAmt(st.usdt, 2)} USDT`);
+      chips.push(`<span class="bal-chip">USDT: ${esc(fmtTokenAmt(st.usdt, 2))}</span>`);
+    }
+    if (st.usdc > 0) {
+      parts.push(`${fmtTokenAmt(st.usdc, 2)} USDC`);
+      chips.push(`<span class="bal-chip">USDC: ${esc(fmtTokenAmt(st.usdc, 2))}</span>`);
+    }
+    const mainText = parts.length > 0 ? parts.join(" · ") : "0 SOL · 0 USDT/USDC";
+    return {
+      dotClass: "live",
+      usdText,
+      usdPositive,
+      mainClass: "",
+      mainText,
+      metaHtml: chips.length > 0 ? chips.join("") : `<span>SOL + USDT/USDC synced</span>`,
+      modalText: usd !== null ? `${mainText} (${usdText})` : mainText,
+    };
+  }
+
+  function updateDonationBalanceUI() {
+    let anyLoading = false;
+    let liveCount = 0;
+    let usdKnown = true;
+    let totalUsd = 0;
+
+    for (const d of DONATIONS) {
+      const box = document.getElementById(`donate-bal-${d.id}`);
+      const st = donationBalanceState.chains[d.id];
+      if (st && st.status === "loading") anyLoading = true;
+      if (st && st.status === "live") {
+        liveCount += 1;
+        const u = computeChainUsd(d.id);
+        if (u === null) usdKnown = false;
+        else totalUsd += u;
+      }
+
+      if (!box) continue;
+      const view = renderChainBalanceView(d.id);
+      box.innerHTML = `
+        <div class="donate-bal-top">
+          <span class="donate-bal-label"><span class="bal-dot ${view.dotClass}"></span>On-Chain Balance</span>
+          <span class="donate-bal-usd ${view.usdPositive ? "positive" : ""}">${esc(view.usdText)}</span>
+        </div>
+        <div class="donate-bal-main ${view.mainClass}">${esc(view.mainText)}</div>
+        <div class="donate-bal-meta">${view.metaHtml}</div>
+      `;
+      const retryBtn = box.querySelector("[data-retry-balance]");
+      if (retryBtn) {
+        retryBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          refreshSingleDonationBalance(d.id);
+        });
+      }
+    }
+
+    const totalChip = document.getElementById("donate-total-usd");
+    if (totalChip) {
+      if (anyLoading) {
+        totalChip.textContent = "On-Chain · Syncing...";
+        totalChip.classList.remove("is-live");
+      } else if (liveCount > 0 && usdKnown) {
+        const suffix = liveCount < DONATIONS.length ? ` (${liveCount}/${DONATIONS.length})` : "";
+        totalChip.textContent = `On-Chain · ${fmtUsd(totalUsd)}${suffix}`;
+        totalChip.classList.add("is-live");
+      } else if (liveCount > 0) {
+        totalChip.textContent = `On-Chain · ${liveCount}/${DONATIONS.length} Live`;
+        totalChip.classList.add("is-live");
+      } else {
+        totalChip.textContent = "On-Chain · Offline";
+        totalChip.classList.remove("is-live");
+      }
+    }
+
+    const refreshBtn = document.getElementById("donate-refresh");
+    if (refreshBtn) {
+      refreshBtn.classList.toggle("loading", donationBalanceState.loading);
+      refreshBtn.disabled = donationBalanceState.loading;
+    }
+
+    const modal = document.getElementById("donate-modal");
+    if (modal && !modal.classList.contains("hidden")) {
+      renderModalBalance();
+    }
+  }
+
+  function renderModalBalance() {
+    const el = document.getElementById("donate-modal-balance");
+    if (!el) return;
+    const item = DONATION_MAP[activeDonateId] || DONATIONS[0];
+    const view = renderChainBalanceView(item.id);
+    el.innerHTML = `
+      <span class="donate-modal-balance-val">
+        <span class="bal-dot ${view.dotClass}"></span>
+        <span>${esc(view.modalText)}</span>
+      </span>
+      <a href="${esc(item.explorerUrl)}" target="_blank" rel="noopener">${esc(item.explorerName)} ↗</a>
+    `;
+  }
+
+  async function refreshSingleDonationBalance(chainId) {
+    donationBalanceState.chains[chainId] = { status: "loading" };
+    updateDonationBalanceUI();
+    if (!donationBalanceState.prices) {
+      donationBalanceState.prices = await fetchSpotPrices();
+    }
+    if (chainId === "btc") donationBalanceState.chains.btc = await fetchBtcBalance();
+    else if (chainId === "evm") donationBalanceState.chains.evm = await fetchEvmBalance();
+    else if (chainId === "sol") donationBalanceState.chains.sol = await fetchSolBalance();
+    updateDonationBalanceUI();
+  }
+
+  async function refreshDonationBalances() {
+    if (donationBalanceState.loading) return;
+    donationBalanceState.loading = true;
+    donationBalanceState.chains.btc = { status: "loading" };
+    donationBalanceState.chains.evm = { status: "loading" };
+    donationBalanceState.chains.sol = { status: "loading" };
+    updateDonationBalanceUI();
+
+    const priceTask = fetchSpotPrices().then((p) => {
+      if (p) donationBalanceState.prices = p;
+      updateDonationBalanceUI();
+    });
+
+    const btcTask = fetchBtcBalance().then((r) => {
+      donationBalanceState.chains.btc = r;
+      updateDonationBalanceUI();
+    });
+
+    const evmTask = fetchEvmBalance().then((r) => {
+      donationBalanceState.chains.evm = r;
+      updateDonationBalanceUI();
+    });
+
+    const solTask = fetchSolBalance().then((r) => {
+      donationBalanceState.chains.sol = r;
+      updateDonationBalanceUI();
+    });
+
+    await Promise.allSettled([priceTask, btcTask, evmTask, solTask]);
+    donationBalanceState.loading = false;
+    updateDonationBalanceUI();
+  }
 
   async function copyText(text, btn, defaultLabel) {
     try {
@@ -1283,9 +1879,11 @@
           <span class="pill pill-neutral">${esc(item.tab)}</span>
         </div>
         <div class="token-strip">${tokenPillsHtml(item)}</div>
+        <div class="donate-balance-box" id="donate-bal-${item.id}"></div>
         <div class="donate-addr-box">${esc(item.address)}</div>
         <div class="donate-card-actions">
           <button type="button" class="donate-btn" data-copy-chain="${item.id}">Copy</button>
+          <a class="donate-btn donate-btn-scan" href="${esc(item.explorerUrl)}" target="_blank" rel="noopener" data-scan-link="${item.id}">${esc(item.explorerName)} ↗</a>
           <button type="button" class="donate-btn donate-btn-qr" data-open-donate="${item.id}">QR Code</button>
         </div>
       </article>
@@ -1296,6 +1894,12 @@
         e.stopPropagation();
         const item = DONATION_MAP[btn.getAttribute("data-copy-chain")];
         if (item) copyText(item.address, btn, "Copy");
+      });
+    });
+
+    grid.querySelectorAll("[data-scan-link]").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.stopPropagation();
       });
     });
 
@@ -1342,6 +1946,7 @@
     document.getElementById("donate-qr-box").innerHTML = qrSvgHtml(item);
     document.getElementById("donate-modal-tokens").innerHTML = tokenPillsHtml(item);
     document.getElementById("donate-modal-note").textContent = item.note;
+    renderModalBalance();
     document.getElementById("donate-modal-addr").textContent = item.address;
 
     const copyBtn = document.getElementById("donate-modal-copy");
@@ -1363,6 +1968,14 @@
 
   function wireDonation() {
     renderDonationCards();
+    refreshDonationBalances();
+
+    const refreshBtn = document.getElementById("donate-refresh");
+    if (refreshBtn) {
+      refreshBtn.addEventListener("click", () => {
+        refreshDonationBalances();
+      });
+    }
 
     document.querySelectorAll(".donate-qr-trigger[data-open-donate]").forEach((btn) => {
       btn.addEventListener("click", () => {
