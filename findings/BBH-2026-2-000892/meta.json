@@ -2,7 +2,7 @@
   "id": "BBH-2026-2-000892",
   "severity": 2,
   "severity_label": "Medium",
-  "title": "S2 Medium \u2014 Sealed (POWM-2026)",
+  "title": "S2 Medium — Sealed (POWM-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -29,13 +29,13 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
     "status": "reported_private",
-    "disclosure_mode": "encrypted_embargo",
+    "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
@@ -44,11 +44,12 @@
     "disclosed_at": null
   },
   "upstream": {
-    "channel": "github_issue",
+    "channel": "github_private_advisory",
     "ghsa_id": null,
-    "url": "https://github.com/powmachina/powmachina/issues/2",
+    "url": null,
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": null,
+    "pvr_submitted": true
   },
   "related_kill_chains": []
 }
