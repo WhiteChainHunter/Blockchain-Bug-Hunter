@@ -14,7 +14,7 @@
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | **24 days (extended)** (Sealed `2026-12-26T14:24:56Z` -> Unlockable `2027-01-15`) |
-| **Current Status** | `reported_private` |
+| **Current Status** | `acknowledged` |
 | **Upstream Advisory** | [`GHSA-frc2-m4hq-3vq5`](https://github.com/pearl-research-labs/pearl/security/advisories/GHSA-frc2-m4hq-3vq5) |
 
 ## Cryptographic Commitment & Sealed Payload

@@ -42,7 +42,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **52** | **35** | **901** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **52** | **41** | **901** |
 
 > Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -61,7 +61,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [scruple-money/scruple](https://github.com/scruple-money/scruple) | `10c44fbd` | **8** (`S1:3`) | **8 Fixed** | [Report](./audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md) · [Fix `v0.1.1`](https://github.com/scruple-money/scruple/releases/tag/v0.1.1) |
 | [iriumlabs/irium](https://github.com/iriumlabs/irium) | `f125a779` | **33** (`S0:8 S1:12`) | Public | [Report](./audits/iriumlabs__irium/2026-12-22_f125a779/AUDIT_REPORT.md) |
 | [initia-labs/initia](https://github.com/initia-labs/initia) | `4fbd602e` | **2** (`S0:2`) | Sealed (`2026-12-29`) | [Report](./audits/initia-labs__initia/2026-12-22_4fbd602e/AUDIT_REPORT.md) |
-| [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | `18ef9a0f` | **11** (`S1:3`) | Sealed (`2027-01-15`) | [Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |
+| [pearl-research-labs/pearl](https://github.com/pearl-research-labs/pearl) | `18ef9a0f` | **11** (`S1:3`) | 6 Ack · 5 Intended · Sealed (`2027-01-15`) | [Report](./audits/pearl-research-labs__pearl/2026-12-22_18ef9a0f/AUDIT_REPORT.md) |
 | [Tenrai-Technologies-Official/tenrai](https://github.com/Tenrai-Technologies-Official/tenrai) | `0c01efbb` | **12** (`S0:3 S1:3`) | **11 Fixed** · 1 FP | [Report](./audits/Tenrai-Technologies-Official__tenrai/2026-12-23_0c01efbb/AUDIT_REPORT.md) · [Fix `v0.1.1`](https://github.com/Tenrai-Technologies-Official/tenrai/releases/tag/v0.1.1) |
 | [theQRL/go-qrl](https://github.com/theQRL/go-qrl) | `7fc53750` | **14** (`S1:5`) | Sealed (`2027-01-10`) | [Report](./audits/theQRL__go-qrl/2026-12-22_7fc53750/AUDIT_REPORT.md) |
 | [ergoplatform/ergo](https://github.com/ergoplatform/ergo) | `c1a69f65` | **33** (`S0:7 S1:10`) | 17 Sealed (`2027-01-23`) | [Report](./audits/ergoplatform__ergo/2026-12-22_c1a69f65/AUDIT_REPORT.md) |
