@@ -11,9 +11,9 @@
     "key_fingerprint_sha256": "84940e697f71bc3990397b0aaec194f297b6eceb5ff6e67205c8b4db0151a70a",
     "cipher": "AES-256-GCM",
     "kdf": "HKDF-SHA256",
-    "disclosure_window_days": 15,
-    "sealed_at": "2026-12-23T11:43:20Z",
-    "unlock_after": "2027-01-07",
+    "disclosure_window_days": 67,
+    "sealed_at": "2026-12-27T12:27:35Z",
+    "unlock_after": "2027-02-28",
     "plaintext_sha256": "b15eac6e9261f43874cce5556d300134cb947bb9a8d9cfb5e409fbeb9efa48e6",
     "payload_file": "REPORT.enc.json"
   },

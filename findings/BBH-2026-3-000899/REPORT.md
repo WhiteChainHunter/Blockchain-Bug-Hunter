@@ -1,6 +1,6 @@
-# [BBH-2026-3-000899] S3 Low — Sealed (`POWM-2026` · Embargo Until 2027-01-07)
+# [BBH-2026-3-000899] S3 Low — Sealed (`POWM-2026` · Embargo Until 2027-02-28)
 
-> **Time-Locked Proof-of-Audit**: Verified **S3 (Low)** finding for `powmachina/powmachina` (`master`, commit `0e37311cdd`). Sealed strictly as a cryptographic proof-of-audit commitment with a 15-day embargo until **2027-01-07** (or earlier upon coordinated remediation). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
+> **Time-Locked Proof-of-Audit**: Verified **S3 (Low)** finding for `powmachina/powmachina` (`master`, commit `0e37311cdd`). Sealed strictly as a cryptographic proof-of-audit commitment with an extended coordinated embargo until **2027-02-28** (or earlier upon coordinated remediation). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
 
 ## Advisory Metadata
 
@@ -10,7 +10,7 @@
 | **Severity** | `S3` — **Low** |
 | **Target Repository** | [powmachina/powmachina](https://github.com/powmachina/powmachina) |
 | **Pinned Commit** | `0e37311cdd4150551aa52c894c0e45490f90a85e` (`master`) |
-| **Embargo Window** | 15 days (Sealed `2026-12-23T11:43:20Z` -> Scheduled Unlock `2027-01-07`) |
+| **Embargo Window** | 67 days (extended by maintainer request; Sealed `2026-12-27T12:27:35Z` -> Scheduled Unlock `2027-02-28`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting (coordinated via [powmachina/powmachina#2](https://github.com/powmachina/powmachina/issues/2); Advisory ID withheld during embargo) |
 | **Current Status** | `pvr_submitted` |
 
@@ -36,19 +36,19 @@
   "key_fingerprint_sha256": "44e896cd0de754e2bf474ba21d6fff018bc70ef95c93a550e58cf708e335b194",
   "cipher": "AES-256-GCM",
   "kdf": "HKDF-SHA256",
-  "sealed_at": "2026-12-23T11:43:20Z",
-  "unlock_after": "2027-01-07T00:00:00Z",
-  "disclosure_window_days": 15,
+  "sealed_at": "2026-12-27T12:27:35Z",
+  "unlock_after": "2027-02-28T00:00:00Z",
+  "disclosure_window_days": 67,
   "plaintext_bytes": 2271,
   "plaintext_sha256": "3cf9311635d36efe327bf5c8766aa324065406df89030ef994b300419a0bd51c",
-  "salt_hex": "5e0619e1834e0b34ce5ee21fce8fd096b3b6da14b8b3becf046a5bc26eb85439",
-  "nonce_hex": "17798ed24d5f82cae56aec93",
-  "aad": "BBH-SEAL-v1|BBH-2026-3-000899|2027-01-07T00:00:00Z|3cf9311635d36efe327bf5c8766aa324065406df89030ef994b300419a0bd51c",
-  "ciphertext_b64": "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"
+  "salt_hex": "9a7c110e53545e716863d23b2b70ad60616b2daa29fe0c175dab0c1c01ffab4a",
+  "nonce_hex": "a4d33ed4c04fc19d725922c5",
+  "aad": "BBH-SEAL-v1|BBH-2026-3-000899|2027-02-28T00:00:00Z|3cf9311635d36efe327bf5c8766aa324065406df89030ef994b300419a0bd51c",
+  "ciphertext_b64": "Ghu6wYB55JH+lHv+Z+yrVGzqVLU4ZQENsTYZc7XuVNco4IqiDtdfI4orfUZt3RlzYdjofd7c8VO6eT5ourMKGbD6sYBu+aQiH6SeTGu4yk/r0fDcW2+b37OMPqy4tr0PyGfKHBj5LIlonDMqHXa9IjE5PLipUoQoskVamJZtvCPJ1PV4p0pLVOZ1RsaAWY3j4+hr5jBHszK8RWY+Xy77I4d6ikIvcpaD21k64qSNOPt5RENY8c92RVJSQ/1QJqq4573yUZghmfPO1np5rUBhC9l6Ju5P8pFHqaCjVYtV0LO7ckEZsQfRHw4BBCJM3nXsnvwHJeh/6cIGcss3VvCXf2UhSDAufq/+Ix2oJ6ZN+kPk2y9uNQyl+RBiQ1bZhs3nesPFXwisXBC3OioCZ0jq52IXe1grKxSAf8HO2eEAJ2Rao43udIvtTlVAiez8L/PZgsLfeN0pjvI5UjjhcbGmBMkOWzyH7faLGtur0skT5iE4eKhTKpC8WSnsOYZTpnOcAIjaQFlp5RGt71NTl75hCEVoPIb51BZu0W0lLB6xJmm7fLs6k6qko/pRzz2F35xLYbb8NFQG2D4tJ9jr5Pc+Vt/ldB4kFpgURKxyN40VDkgGJk39h0aXQBRbCpj+e1qFeZ2CTKFSfscJW8/jDdeyUYiunOafqdbNfW+q0Lke1kvGhf7a4HL3q4D9QRJsAnizMaZfAzfD+oRHgNeP4bIVO3GQfTfX5TUrd4Apc63KUfySFKuPSl+5Jy6yC+VJUqLhcz7BBphk5WFeoe+qdb3+RFz+Mr0cNnUQ55zgkDeqat8Lmr1lTMhQ3jzWMQ3RzUwBLrvr6B/qd79FV1gw1FZ9UmMVwSICgwBmaON/W8c6d8YrkhrligPbxOW6/wFH7IGH0ejRBgQGjfX2pm7bl+/UqR5lC/PpDNa7/Qt51+JeOM3dDb7elVVvQVTSLpDJMytEVe0BApj4b7LxfwgOOH7s3BGGbKAbTT6VE8qbyulpzzcLwtrupGlVcR4DdikFnumapF3nRUYJQD3aiNHaeLrIQf0qlhQK7TlLGk87fI5FIZbR23/+ibDle/dqKVQbfD7j06mKFixph2h3Lxlu54fyFUcPPw4XjqsxnfsVuFq2+9feCYLWIPIyFQSe14C/MGW+AmXsQIu8IBtesMAWgYB7ny3GCT5W0TutmHSh+XLKk9AoYjWfiM4VItoJZxiZk2w3u71BtQptH8wQRnhNib7IHloPvf9/kmGwhE2fzsqy2ANXHBeKz+f9bYmiH8S/G/3HNVSe2X9Fy8XGW2r8UobeOz0xxbOAzRvsWTvrrHOgeXmhaK5lpg75UzYu21lUqcfiSzOAM3vHdxtufN1WrecAsNsAKkWigutEwh1KSjx/qgGcE7mOQ7RgzjYRmeqqFV4YZZr9btwDiPKW6z2yk4EUHpgNSAky6XR5HHuPe8VWvoS4l0vKqGIGaFeP5PQ9j99b795frUp6igWPmttL99Ac7dYWHksXWDldS+z5iTmBE1ZOIhM4FtBEVZ3yg/LEUDm7CUspnvOgqxH3TMZRd/U13yVtUcOWasrhml/zRB7juGikwSJloCs+7UV2PkrWu7ac29L67cntaGn9+9q+//gfbYDt8ouqBXbgP89kIW0PoL/AzEQ5oq67J5nrnVHNj26VQNkCVbYPsJt7Rc8CmLamOJuqWEm5763UYbXUvkkfX5WZrEFXXC0GquYa9docQZ1vopjKGbPtlcajpSRnystNmruFI3JSHJDD1HJpyVS6EitzWBCEiQq41zByvCv/nCUJTSzofx+l2QX9CpB04KlGEuRR3z0dvrVIVDXxXCs7IpNlAL8XsHR/tPAE3TVpVALJ2DfG+Y5bii9pfDo+VZFUnjDSEdV7dp52V4AlejGC0p3TMJax8ukTTnyLrFPrBY0ZJ4jMtGEl6xB6wBSU1sQKVaYdiWXfEq/qUJkLSdCNqxinduFZisKwUHlC4blU/HdLEvx4dUmXi+JRY5ofEbkJiN3XfAJOb+L2qfdqnZA/vLetCebmvn2Yx+IP7VwXVqVnbamtshQr8U2B8kikKrUPknbBF+Hpw6E11zmqyzATxAyH/RAdKhQVZOWHeeC4dn1/tRhKXu5TQCWrzRuIsH8xBeffhucYVzxDAQBrhgwTLQUpfy8/ErHk8lu2cHN1yyWEGkshi/kiJEfg4mE+CydrEkTErESr/Jp3V1FbZqH2Vq1gBn0lQ7phIAZDG/5JI7fbluAPU8SDuC6Slj5e0+sWh3I9A5b0RKSe3pAXkDboNUmgY9OSRfcnZw85oaMQS+hLE3EtnoJkLF12IHPBqwNk19YH/XNweKyDmy0SAXtHlLcrjiJ0En8Nod7jC5tSJHkSHa8l92n7TwYmMpDv2rvsLsiiLci5ctA9CHY+fTFSH3s1M/lu57WSX5NUyfFHINsXGm4fORkDcCvbGNitQVecVTdLb6PXCTdEv3c3AFbsgqr5XUOPBoEGrYZcz//LWORJs3kQJHPirDMmSQVO+W4WNX5Q7Uyle901gIC+0DswwHGA9muXr6cBihWLhuPE2XEy3czYs+UszVRRYOEViEUZZNgPhyc+K7pBb7erzf6WVyYi8gHbsHuP/jTEp2IpQhkTs7XnWAbL5yXg52BEwEcPBCXxXZIt0v7KMwN6V1znMTmku/9qeKJY46vbrXgFQdu/BCl8FLP134+yA1RmwFOt2X+S5YoYSb2bPbNT/j+tlHkhk3wW/oztACZvUSkPCVET8oGMQ2/qFqGEuT3r7Ir58Aas4OhxKBcYN1BIm3e+eKmqLm7KA98RPXEsh9L3QmlugyLoFogZTScsISVLk66Z8F6e3wZKPGCPpk3XD30tgmbj3u+fUPW/pmmWxPrSuncWJL563VZE++Oo8EZBpwzwfIQXtxmMGHqdUz7dotGXhb7xSnHD6RWq55B/esp8QGxSGQSZE4QYcGHuY1aLjJDs3pI8uX5ZBaEz48qUiEExtbGOWb6lSUJLu6lY3gy4Ud5MX/6LChNzU9ASv9xCTvAhZdPfmlTfqWEFqpOaq0NjWw=="
 }
 ```
 
-## How to Verify & Unlock After 2027-01-07
+## How to Verify & Unlock After 2027-02-28
 
 ```bash
 python3 tools/crypto_seal.py unlock --id BBH-2026-3-000899 --key-hex <256-hex-char-POWM-2026-key>

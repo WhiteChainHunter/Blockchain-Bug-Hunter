@@ -11,9 +11,9 @@
     "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
     "cipher": "AES-256-GCM",
     "kdf": "HKDF-SHA256",
-    "disclosure_window_days": 15,
-    "sealed_at": "2026-12-27T05:51:31Z",
-    "unlock_after": "2027-01-11",
+    "disclosure_window_days": 35,
+    "sealed_at": "2026-12-27T12:27:35Z",
+    "unlock_after": "2027-01-31",
     "plaintext_sha256": "915579dfe6336d4787a8588997c82420d1c638eb41ec1ad9dbe1d980fe0bc5b3",
     "payload_file": "REPORT.enc.json"
   },
@@ -34,7 +34,7 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "pvr_submitted",
+    "status": "acknowledged",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",

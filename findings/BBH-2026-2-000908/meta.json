@@ -11,9 +11,9 @@
     "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
     "cipher": "AES-256-GCM",
     "kdf": "HKDF-SHA256",
-    "disclosure_window_days": 15,
-    "sealed_at": "2026-12-27T05:51:31Z",
-    "unlock_after": "2027-01-11",
+    "disclosure_window_days": 35,
+    "sealed_at": "2026-12-27T12:27:35Z",
+    "unlock_after": "2027-01-31",
     "plaintext_sha256": "b13b05144e1810b3fc12b63cac0b5b00b81730f45c974e1defa54a303fefc8b3",
     "payload_file": "REPORT.enc.json"
   },
@@ -34,13 +34,13 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "acknowledged",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-27",
     "reported_at": "2026-12-23",
-    "fixed_at": null,
+    "fixed_at": "2026-12-27",
     "disclosed_at": null
   },
   "upstream": {
@@ -48,7 +48,7 @@
     "ghsa_id": null,
     "url": "https://github.com/armaxcoincore/armax-coin/pull/96",
     "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/96",
-    "fix_commit": null
+    "fix_commit": "8dcda7e624884749ad638b9881711c525332dfae"
   },
   "related_kill_chains": []
 }

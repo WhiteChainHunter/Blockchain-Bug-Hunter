@@ -1,6 +1,6 @@
 # powmachina/powmachina — Sealed Proof-of-Audit Index (`POWM-2026`)
 
-> **Time-Locked Proof-of-Audit (15-Day Embargo Until `2027-01-07`)**: Purely defensive white-box security audit of `powmachina/powmachina` (`master`, pinned commit `0e37311cdd4150551aa52c894c0e45490f90a85e`). All **25 verified findings** (`2 S0`, `7 S1`, `10 S2`, `6 S3`, `0 S4`) are sealed below as authenticated **AES-256-GCM** ciphertexts under 128-byte master key **`POWM-2026`** (fingerprint `SHA-256`: `84940e697f71bc3990397b0aaec194f297b6eceb5ff6e67205c8b4db0151a70a`). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
+> **Time-Locked Proof-of-Audit (Extended Embargo Until `2027-02-28`)**: Purely defensive white-box security audit of `powmachina/powmachina` (`master`, pinned commit `0e37311cdd4150551aa52c894c0e45490f90a85e`). All **25 verified findings** (`2 S0`, `7 S1`, `10 S2`, `6 S3`, `0 S4`) are sealed below as authenticated **AES-256-GCM** ciphertexts under 128-byte master key **`POWM-2026`** (fingerprint `SHA-256`: `84940e697f71bc3990397b0aaec194f297b6eceb5ff6e67205c8b4db0151a70a`). No vulnerability details, subsystems, layers, file paths, or symbols are exposed publicly prior to unlock.
 
 ## Scope & Metadata
 
@@ -11,11 +11,11 @@
 | **Protocol Architecture** | Dual-Lane CPU+GPU PoW L1 (RandomX v2 + MachinaHash-G DAG / Sharepool / ASERT / Finality Attestations, Go & C++/CUDA) |
 | **Audit Date** | `2026-12-23` |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting (coordinated via [powmachina/powmachina#2](https://github.com/powmachina/powmachina/issues/2); Advisory ID withheld during embargo) |
-| **Embargo Window** | 15 days — Encrypted (`POWM-2026`), scheduled unlock **`2027-01-07`** |
-| **Remediation Status** | **15 Fixed** (incl. 1 `S0`, 4 `S1`, 7 `S2`, 3 `S3`) and **2 Partially Mitigated** (`BBH-2026-1-000882`, `BBH-2026-2-000890`) on `2026-12-26` in [`8b29a060`](https://github.com/powmachina/powmachina/commit/8b29a0609f750e429fd3f45179e505cdc8af4c5c) ([`v1.0.8`](https://github.com/powmachina/powmachina/releases/tag/v1.0.8)); 8 findings remain open and all 25 dossiers stay sealed until `2027-01-07` |
+| **Embargo Window** | 67 days (extended by maintainer request for network upgrade) — Encrypted (`POWM-2026`), scheduled unlock **`2027-02-28`** |
+| **Remediation Status** | **15 Fixed** (incl. 1 `S0`, 4 `S1`, 7 `S2`, 3 `S3`) and **2 Partially Mitigated** (`BBH-2026-1-000882`, `BBH-2026-2-000890`) on `2026-12-26` in [`8b29a060`](https://github.com/powmachina/powmachina/commit/8b29a0609f750e429fd3f45179e505cdc8af4c5c) ([`v1.0.8`](https://github.com/powmachina/powmachina/releases/tag/v1.0.8)); 8 findings remain open and all 25 dossiers stay sealed until `2027-02-28` |
 | **Total Verified Findings** | **25** (`2 S0` · `7 S1` · `10 S2` · `6 S3` · `0 S4` — **all sealed**) |
 
-## Sealed Findings Index (`POWM-2026` · Unlockable `2027-01-07`)
+## Sealed Findings Index (`POWM-2026` · Unlockable `2027-02-28`)
 
 | Finding ID | Severity | Status | Plaintext SHA-256 (Prefix) | Envelope |
 | :--- | :---: | :---: | :---: | :---: |
