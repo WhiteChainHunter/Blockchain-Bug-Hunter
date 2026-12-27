@@ -34,13 +34,13 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported_private",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-23",
-    "fixed_at": null,
+    "fixed_at": "2026-12-26",
     "disclosed_at": null
   },
   "upstream": {
@@ -48,8 +48,10 @@
     "ghsa_id": null,
     "url": null,
     "fix_pr": null,
-    "fix_commit": null,
-    "pvr_submitted": true
+    "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+    "pvr_submitted": true,
+    "fix_release": "v1.0.8",
+    "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
   },
   "related_kill_chains": []
 }

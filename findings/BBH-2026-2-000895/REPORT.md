@@ -11,8 +11,8 @@
 | **Target Repository** | [powmachina/powmachina](https://github.com/powmachina/powmachina) |
 | **Pinned Commit** | `0e37311cdd4150551aa52c894c0e45490f90a85e` (`master`) |
 | **Embargo Window** | 15 days (Sealed `2026-12-23T11:43:20Z` -> Scheduled Unlock `2027-01-07`) |
-| **Disclosure Channel** | GitHub Responsible-Disclosure Notice Issue ([powmachina/powmachina#2](https://github.com/powmachina/powmachina/issues/2); PVR disabled on target repo) |
-| **Current Status** | `reported_private` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (coordinated via [powmachina/powmachina#2](https://github.com/powmachina/powmachina/issues/2); Advisory ID withheld during embargo) |
+| **Current Status** | `fixed` ([`8b29a060`](https://github.com/powmachina/powmachina/commit/8b29a0609f750e429fd3f45179e505cdc8af4c5c) · [`v1.0.8`](https://github.com/powmachina/powmachina/releases/tag/v1.0.8)) |
 
 ## Cryptographic Commitment & Sealed Payload
 

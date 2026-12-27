@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:51:31Z",
+  "generated_at": "2026-12-27T05:57:55Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 60,
@@ -23,11 +23,11 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 56,
-    "acknowledged": 42,
-    "pvr_submitted": 678,
+    "fixed": 71,
+    "acknowledged": 44,
+    "pvr_submitted": 661,
     "false_positive": 1,
-    "fixed_or_disclosed": 168,
+    "fixed_or_disclosed": 183,
     "embargoed_private": 901
   },
   "projects": [
@@ -621,10 +621,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/powmachina__powmachina/2026-12-23_0e37311c/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T19:41:27Z",
-      "repo_default_commit_at": "2026-12-22",
-      "repo_archived": false
+      "repo_updated_at": "2026-12-26",
+      "repo_pushed_at": "2026-12-26T18:01:30Z",
+      "repo_default_commit_at": "2026-12-26",
+      "repo_archived": false,
+      "fix_release": "v1.0.8",
+      "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
     },
     {
       "org": "armaxcoincore",
@@ -43223,21 +43225,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43439,21 +43443,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43493,7 +43499,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
@@ -43506,8 +43512,10 @@
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8 (partial)",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43547,21 +43555,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43601,21 +43611,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43655,21 +43667,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43709,21 +43723,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43817,21 +43833,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43871,21 +43889,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43925,7 +43945,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
@@ -43938,8 +43958,10 @@
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8 (partial)",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -43979,21 +44001,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -44033,21 +44057,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -44087,21 +44113,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -44195,21 +44223,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -44303,21 +44333,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -44357,21 +44389,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },
@@ -44465,21 +44499,23 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-26",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "8b29a0609f750e429fd3f45179e505cdc8af4c5c",
+        "pvr_submitted": true,
+        "fix_release": "v1.0.8",
+        "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
       },
       "related_kill_chains": []
     },

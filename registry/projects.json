@@ -591,10 +591,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/powmachina__powmachina/2026-12-23_0e37311c/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T19:41:27Z",
-      "repo_default_commit_at": "2026-12-22",
-      "repo_archived": false
+      "repo_updated_at": "2026-12-26",
+      "repo_pushed_at": "2026-12-26T18:01:30Z",
+      "repo_default_commit_at": "2026-12-26",
+      "repo_archived": false,
+      "fix_release": "v1.0.8",
+      "fix_release_url": "https://github.com/powmachina/powmachina/releases/tag/v1.0.8"
     },
     {
       "org": "armaxcoincore",

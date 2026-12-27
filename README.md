@@ -42,7 +42,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **56** | **42** | **901** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **71** | **44** | **901** |
 
 > Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -88,7 +88,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [bimbochainnetwork-gif/BimboChain-Node-Miner](https://github.com/bimbochainnetwork-gif/BimboChain-Node-Miner) | `58cdf3eb` | **18** (`S0:5 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/bimbochainnetwork-gif__BimboChain-Node-Miner/2026-12-23_58cdf3eb/AUDIT_REPORT.md) |
 | [neuralblockco/neuralblock](https://github.com/neuralblockco/neuralblock) | `c09b93f5` | **25** (`S0:6 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/neuralblockco__neuralblock/2026-12-23_c09b93f5/AUDIT_REPORT.md) |
 | [CrimsonLuckyLabs/Canary-Coin](https://github.com/CrimsonLuckyLabs/Canary-Coin) | `b42f5666` | **18** (`S0:4 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/CrimsonLuckyLabs__Canary-Coin/2026-12-23_b42f5666/AUDIT_REPORT.md) |
-| [powmachina/powmachina](https://github.com/powmachina/powmachina) | `0e37311c` | **25** (`S0:2 S1:7`) | Sealed (`2027-01-07`) | [Report](./audits/powmachina__powmachina/2026-12-23_0e37311c/AUDIT_REPORT.md) |
+| [powmachina/powmachina](https://github.com/powmachina/powmachina) | `0e37311c` | **25** (`S0:2 S1:7`) | **15 Fixed** · 2 Ack · Sealed (`2027-01-07`) | [Report](./audits/powmachina__powmachina/2026-12-23_0e37311c/AUDIT_REPORT.md) · [Fix `v1.0.8`](https://github.com/powmachina/powmachina/releases/tag/v1.0.8) |
 | [armaxcoincore/armax-coin](https://github.com/armaxcoincore/armax-coin) | `2e2da96a` | **13** (`S0:1 S1:3`) | **4 Fixed** · 1 Ack · Sealed (`2027-01-11`) | [Report](./audits/armaxcoincore__armax-coin/2026-12-27_2e2da96a/AUDIT_REPORT.md) |
 | [Quantus-Network/chain](https://github.com/Quantus-Network/chain) | `2415b81d` | **21** (`S1:6`) | Sealed (`2027-01-24`) | [Report](./audits/Quantus-Network__chain/2026-12-24_2415b81d/AUDIT_REPORT.md) |
 | [tensorcash/bcore](https://git.tensorcash.org/tensorcash/bcore) | `089f4030` | **30** (`S0:9 S1:13`) | Sealed (`2027-01-08`) | [Report](./audits/tensorcash__bcore/2026-12-24_089f4030/AUDIT_REPORT.md) |
