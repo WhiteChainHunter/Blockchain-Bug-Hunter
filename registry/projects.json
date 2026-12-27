@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "projects": [
     {
       "org": "lunfardo314",
@@ -597,18 +597,18 @@
       "repo_archived": false
     },
     {
-      "org": "armaxcore",
-      "repo": "armaxcoin",
-      "url": "https://github.com/armaxcore/armaxcoin",
+      "org": "armaxcoincore",
+      "repo": "armax-coin",
+      "url": "https://github.com/armaxcoincore/armax-coin",
       "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)",
-      "audited_commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+      "audited_commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
       "release_tag": "main",
       "audited_at": "2026-12-23",
       "status": "audited",
-      "audit_report_path": "audits/armaxcore__armaxcoin/2026-12-23_926fc8cc/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-13",
-      "repo_pushed_at": "2026-12-13T19:42:31Z",
-      "repo_default_commit_at": "2026-12-13",
+      "audit_report_path": "audits/armaxcoincore__armax-coin/2026-12-27_2e2da96a/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-25",
+      "repo_pushed_at": "2026-12-25T21:49:05Z",
+      "repo_default_commit_at": "2026-12-25",
       "repo_archived": false
     },
     {

@@ -81,7 +81,7 @@
     "neuralblockco/neuralblock": { ticker: "NEU", name: "NeuralBlock", icon: "./icons/neu.png" },
     "CrimsonLuckyLabs/Canary-Coin": { ticker: "CANARY", name: "Canary", icon: "./icons/canary.png" },
     "powmachina/powmachina": { ticker: "POWM", name: "PowMachina", icon: "./icons/powm.png" },
-    "armaxcore/armaxcoin": { ticker: "ARMX", name: "ArmaxCore", icon: "./icons/armx.png" },
+    "armaxcoincore/armax-coin": { ticker: "ARMX", name: "Armaxcoin", icon: "./icons/armx.png" },
     "Quantus-Network/chain": { ticker: "QTC", name: "Quantus", icon: "./icons/qtc.png" },
     "tensorcash/bcore": { ticker: "TSC", name: "TensorCash", icon: "./icons/tsc.png" },
     "super-quantum/qubitcoin": { ticker: "QBIT", name: "Qubitcoin", icon: "./icons/qbit.png" },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "findings": [
     {
       "id": "BBH-2026-0-000006",
@@ -43739,20 +43739,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "e5f68e8daa75d3ba0355823341463b30a08cea17e4b83a55c0f2decdff101b9a",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -43765,19 +43765,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -43793,20 +43794,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "42e91e8f71f81d8457ce567edcaaf6d8eb2d43cdd31075223a07f2cd485de7e9",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -43819,21 +43820,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "fixed",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
+        "verified_at": "2026-12-27",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-22",
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "upstream_pr",
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
-        "fix_pr": null,
-        "fix_commit": null
+        "url": "https://github.com/armaxcoincore/armax-coin/pull/87",
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/87",
+        "fix_commit": "52b033085b6b9d4bdb0cbd0c1efc8b80a5d87f1e"
       },
       "related_kill_chains": []
     },
@@ -43847,20 +43848,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "e687988db325fff2794e892cebb6fad370e26a3a4074ff2a80fe7305490d6fd9",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -43873,21 +43874,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "fixed",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
+        "verified_at": "2026-12-27",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-25",
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "upstream_pr",
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
-        "fix_pr": null,
-        "fix_commit": null
+        "url": "https://github.com/armaxcoincore/armax-coin/pull/92",
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/92",
+        "fix_commit": "92fe08855feca2a8fd52ea65c63911f01b005237"
       },
       "related_kill_chains": []
     },
@@ -43901,20 +43902,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "915579dfe6336d4787a8588997c82420d1c638eb41ec1ad9dbe1d980fe0bc5b3",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -43927,19 +43928,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -43955,20 +43957,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "aaa6ca0f0af9362bdbd8e0f353bb37174137ac8382572d9f4dec621fd2bd4730",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -43981,21 +43983,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "fixed",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
+        "verified_at": "2026-12-27",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-25",
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "upstream_pr",
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
-        "fix_pr": null,
-        "fix_commit": null
+        "url": "https://github.com/armaxcoincore/armax-coin/pull/93",
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/93",
+        "fix_commit": "2be4b04f165ad9909ba2062ed955ea2e9398fa50"
       },
       "related_kill_chains": []
     },
@@ -44009,20 +44011,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "b2fc59a8671e8346ea560a0a9cab4bb49e3f886f5683d89ceaf5ffba48edc345",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44035,19 +44037,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -44063,20 +44066,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "b13b05144e1810b3fc12b63cac0b5b00b81730f45c974e1defa54a303fefc8b3",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44089,20 +44092,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "acknowledged",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
+        "verified_at": "2026-12-27",
         "reported_at": "2026-12-23",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "upstream_pr",
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
-        "fix_pr": null,
+        "url": "https://github.com/armaxcoincore/armax-coin/pull/96",
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/96",
         "fix_commit": null
       },
       "related_kill_chains": []
@@ -44117,20 +44120,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "09352525a6b75884a9e8a7666846128392aa35b479a03e0bf3447beb3ce1596b",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44143,21 +44146,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "fixed",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
+        "verified_at": "2026-12-27",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-25",
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "upstream_pr",
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
-        "fix_pr": null,
-        "fix_commit": null
+        "url": "https://github.com/armaxcoincore/armax-coin/pull/93",
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/93",
+        "fix_commit": "2be4b04f165ad9909ba2062ed955ea2e9398fa50"
       },
       "related_kill_chains": []
     },
@@ -44171,20 +44174,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "c46857418be57cf1f11e5ca2182af92344abf967a29e9ef770a8cb54ffe28c10",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44197,19 +44200,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -44225,20 +44229,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "a23a99d0e9a1b7666a3b8d96e2dd8f8778d824d8f0ad741654228cd41ef2112c",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44251,19 +44255,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -44279,20 +44284,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "4bcec7e9f7ed7ed62620c278927363c0aa9b3ac6fe68d47f76c01a52163f8f86",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44305,19 +44310,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -44333,20 +44339,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "0cd91c4efc460d48854de6f10da04756f954b01b92d5fcab21989e9f6bf2c21c",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44359,19 +44365,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -44387,20 +44394,20 @@
         "sealed": true,
         "key_id": "ARMX-2026",
         "key_bytes": 128,
-        "key_fingerprint_sha256": "d1f9da3bb40e982cd993d42a4fbda5fbab67d6c16d9467f0ebfa48251103211a",
+        "key_fingerprint_sha256": "2d41ca312581992a3d02186ccf46d777bdeb56e36beac31021bc5e9765d7d137",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
         "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:21Z",
-        "unlock_after": "2027-01-07",
+        "sealed_at": "2026-12-27T05:51:31Z",
+        "unlock_after": "2027-01-11",
         "plaintext_sha256": "68b75ec4d7b3d38a617587910c5ab9d800f94f987a175f41a446383fa5210f7d",
         "payload_file": "REPORT.enc.json"
       },
       "target": {
-        "org": "armaxcore",
-        "repo": "armaxcoin",
-        "url": "https://github.com/armaxcore/armaxcoin",
-        "commit": "926fc8ccc6b1ff559f78d3bd23e2f65afe93c436",
+        "org": "armaxcoincore",
+        "repo": "armax-coin",
+        "url": "https://github.com/armaxcoincore/armax-coin",
+        "commit": "2e2da96a61ba5085aaeb4f75c590d4cdd05b8602",
         "chain_type": "Post-Quantum CPU PoW L1 (ArmaxHash v2 BLAKE2b / ASERT-AW / ML-DSA-65, Go)"
       },
       "audit": {
@@ -44413,19 +44420,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
-        "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "verified_at": "2026-12-27",
+        "reported_at": "2026-12-27",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
         "ghsa_id": null,
-        "url": "https://github.com/armaxcore/armaxcoin/issues/3",
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
