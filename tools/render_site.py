@@ -25,6 +25,7 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
     counts = {i: 0 for i in range(5)}
     fixed_only = 0
     ack_only = 0
+    disputed_only = 0
     fp_only = 0
     sealed_total = 0
     by_project: dict[tuple[str, str], list[dict]] = {}
@@ -37,6 +38,10 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
             fixed_only += 1
         elif st == "acknowledged":
             ack_only += 1
+        elif st == "disputed":
+            disputed_only += 1
+            if f["lifecycle"].get("acknowledged"):
+                ack_only += 1
         elif st == "false_positive":
             fp_only += 1
         if (f.get("encryption") or {}).get("sealed") or f.get("redacted"):
@@ -44,7 +49,12 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
         key = (f["target"]["org"], f["target"]["repo"])
         by_project.setdefault(key, []).append(f)
 
-    fp_note = f" · **{fp_only}** false positive" if fp_only > 0 else ""
+    extra_notes = []
+    if disputed_only > 0:
+        extra_notes.append(f"**{disputed_only}** upstream-disputed")
+    if fp_only > 0:
+        extra_notes.append(f"**{fp_only}** false positive")
+    fp_note = (" · " + " · ".join(extra_notes)) if extra_notes else ""
 
     lines = [
         BEGIN_MARKER,
@@ -83,6 +93,7 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
 
             p_fixed = sum(1 for x in pf if x["lifecycle"]["status"] == "fixed")
             p_ack = sum(1 for x in pf if x["lifecycle"]["status"] == "acknowledged")
+            p_disputed = sum(1 for x in pf if x["lifecycle"]["status"] == "disputed")
             p_fp = sum(1 for x in pf if x["lifecycle"]["status"] == "false_positive")
             p_wontfix = sum(1 for x in pf if x["lifecycle"]["status"] == "wontfix")
             p_sealed = [x for x in pf if (x.get("encryption") or {}).get("sealed")]
@@ -95,6 +106,8 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
                 status_parts.append(f"**{p_fixed} Fixed**")
             if p_ack:
                 status_parts.append(f"{p_ack} Ack")
+            if p_disputed:
+                status_parts.append(f"{p_disputed} Ack · Disputed")
             if p_fp:
                 status_parts.append(f"{p_fp} FP")
             if p_wontfix:
@@ -111,6 +124,8 @@ def build_readme_section(projects: list[dict], findings: list[dict]) -> str:
                     status_parts.append(f"{len(p_sealed)} Sealed (`{date_str}`)")
             elif p_redacted_unsealed:
                 status_parts.append(f"{len(p_redacted_unsealed)} Redacted")
+            elif p_disputed:
+                status_parts.append("Public")
             if not status_parts:
                 status_parts.append("Public")
 
@@ -222,7 +237,13 @@ def main() -> None:
                 1 for f in findings if f["lifecycle"]["status"] == "fixed"
             ),
             "acknowledged": sum(
-                1 for f in findings if f["lifecycle"]["status"] == "acknowledged"
+                1
+                for f in findings
+                if f["lifecycle"]["status"] == "acknowledged"
+                or (f["lifecycle"]["status"] == "disputed" and f["lifecycle"].get("acknowledged"))
+            ),
+            "disputed": sum(
+                1 for f in findings if f["lifecycle"]["status"] == "disputed"
             ),
             "pvr_submitted": sum(
                 1

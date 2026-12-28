@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:02:19Z",
+  "generated_at": "2026-12-28T14:17:45Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 60,
@@ -12,23 +12,24 @@
       "4": 39
     },
     "by_layer": {
-      "L1": 44,
-      "L2": 24,
-      "L3": 19,
+      "L1": 53,
+      "L2": 27,
+      "L3": 24,
       "L4": 29,
-      "L5": 37,
+      "L5": 43,
       "L6": 23,
       "L7": 28,
-      "L8": 28,
+      "L8": 30,
       "L9": 29,
       "L10": 29
     },
     "fixed": 77,
-    "acknowledged": 90,
-    "pvr_submitted": 670,
+    "acknowledged": 105,
+    "disputed": 15,
+    "pvr_submitted": 655,
     "false_positive": 1,
     "fixed_or_disclosed": 189,
-    "embargoed_private": 901
+    "embargoed_private": 886
   },
   "projects": [
     {
@@ -24436,10 +24437,10 @@
       "id": "BBH-2026-0-000529",
       "severity": 0,
       "severity_label": "Critical",
-      "title": "S0 Critical \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Complete KZG Commitment / DA Verification Bypass (`get_faulty_header` Self-Validation) and Arbitrary Grid Dimension Forgery in `da_block_import`",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24449,7 +24450,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "6df8753842327545aa9ec8340c94d79a408aa1a76307dc31165d93054e369fea",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24459,30 +24461,39 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L2",
+          "L3",
+          "L8"
+        ],
+        "economic_tier": "Critical-Direct",
+        "economic_category": "KZG commitment / DA verification bypass & grid dimension forgery",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Imported block header with forged extension.rows/cols",
+        "estimated_exposure": "Bypasses KZG/DA validation in da_block_import",
+        "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24490,10 +24501,10 @@
       "id": "BBH-2026-0-000530",
       "severity": 0,
       "severity_label": "Critical",
-      "title": "S0 Critical \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Pausing `Vector::send_message` via `TxPause` / `BaseCallFilter` Bypasses `failed_send_message_txs`, Committing Unbacked Bridge Transfers to `data_root` (Total Ethereum Bridge Drain)",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24503,7 +24514,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "18330ce30724a4d9ab552c167731421ba174c29ea30800f8a8df37ff8aa6429c",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24513,30 +24525,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1",
+          "L2"
+        ],
+        "economic_tier": "Critical-Direct",
+        "economic_category": "Bridge accounting / unbacked data_root commitment",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Vector::send_message paused via TxPause / BaseCallFilter",
+        "estimated_exposure": "Unbacked bridge transfers committed to data_root",
+        "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24544,10 +24564,10 @@
       "id": "BBH-2026-1-000531",
       "severity": 1,
       "severity_label": "High",
-      "title": "S1 High \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Process-Global `MEM_TMP_STORAGE` Static `RwLock` Enables Zero-Cost Remote `state_call` Block-Import DoS and Validator Authoring/Import Consensus Race",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24557,7 +24577,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "3d257985ce1ce9582456bc6cd713197fb86a67cd246c47f58b06cf950ca460c4",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24567,30 +24588,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L3",
+          "L5"
+        ],
+        "economic_tier": "High-Availability",
+        "economic_category": "Process-global static RwLock contention / import DoS",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Unauthenticated remote state_call RPC during block import",
+        "estimated_exposure": "Block-import stall and authoring/import consensus race",
+        "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24598,10 +24627,10 @@
       "id": "BBH-2026-1-000532",
       "severity": 1,
       "severity_label": "High",
-      "title": "S1 High \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`CheckBatchTransactions` Omits `Utility::as_derivative`, Enabling Permissionless O(N^2) Block-Execution DoS in `MemoryTemporaryStorage::update` and Silent Bridge Fund Stranding",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24611,7 +24640,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "0cf92bcec3c910b0c5cc8fdc395aea10cfaf8634ec46d000c63889453098dbed",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24621,30 +24651,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1",
+          "L5"
+        ],
+        "economic_tier": "High-Direct",
+        "economic_category": "Batch filter bypass / O(N^2) DoS & bridge fund stranding",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Utility::as_derivative wrapping Vector::send_message / DA calls",
+        "estimated_exposure": "O(N^2) execution DoS and silent bridge fund stranding",
+        "fix_phase": "P0-Hotfix"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24652,10 +24690,10 @@
       "id": "BBH-2026-1-000533",
       "severity": 1,
       "severity_label": "High",
-      "title": "S1 High \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Missing Once-Per-Block Guard on `DispatchClass::Mandatory` Post-Inherent `failed_send_message_txs` Enables ~1.05M-Extrinsic Overweight Block DoS",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24665,7 +24703,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "a9acc78f5453c72ffd6a00190f452c816a80bfaf239488eec261a504a16b640a",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24675,30 +24714,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1",
+          "L3"
+        ],
+        "economic_tier": "High-Availability",
+        "economic_category": "Missing once-per-block mandatory post-inherent guard",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Multiple failed_send_message_txs calls in a single block",
+        "estimated_exposure": "Overweight mandatory-dispatch block DoS",
+        "fix_phase": "P1-Hardening"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24706,10 +24753,10 @@
       "id": "BBH-2026-2-000534",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`RlpNodeCodec::decode_plan` Omits `NodeHandlePlan::Inline` Decoding for Embedded Ethereum MPT Nodes (< 32 Bytes), Breaking Valid EIP-1186 Bridge Proofs",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24719,7 +24766,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "f65a5931c00940013414e735726bfe020443d83c2c16849a18120df1bfc23b72",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24729,30 +24777,37 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L2"
+        ],
+        "economic_tier": "Medium-Direct",
+        "economic_category": "Ethereum MPT inline node decoding omission",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "EIP-1186 proof containing RLP inline child node (< 32 bytes)",
+        "estimated_exposure": "Valid Ethereum-to-Avail bridge proofs permanently rejected",
+        "fix_phase": "P1-Hardening"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24760,10 +24815,10 @@
       "id": "BBH-2026-2-000535",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`ProxyType::NonTransfer` Fails to Filter `RuntimeCall::Vector(..)`, Allowing Non-Transfer Proxies to Permanently Destroy Derivative/Committee-Account Funds",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24773,7 +24828,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "9e0a19d22f21c3035ff431fa15b7658eb762f01bced00ca5e23da79751486adf",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24783,30 +24839,37 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "Medium-Direct",
+        "economic_category": "Proxy call-filter bypass",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "ProxyType::NonTransfer invoking RuntimeCall::Vector(..)",
+        "estimated_exposure": "Non-transfer proxy can destroy derivative/committee funds",
+        "fix_phase": "P1-Hardening"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24814,10 +24877,10 @@
       "id": "BBH-2026-2-000536",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Runtime STF Does Not Enforce Presence of `Vector::failed_send_message_txs` Post-Inherent",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24827,7 +24890,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "0a100c033ea8706f3a3d50d2028ec4afe6572e80fdc143053e6636fe1d146093",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24837,30 +24901,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1",
+          "L3"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "Missing runtime post-inherent enforcement",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Block author omitting Vector::failed_send_message_txs",
+        "estimated_exposure": "STF accepts block without mandatory post-inherent accounting",
+        "fix_phase": "P1-Hardening"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24868,10 +24940,10 @@
       "id": "BBH-2026-2-000537",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`Vector::send_message` Signed via Non-`MultiAddress::Id` Locks Funds On-Chain While Silently Dropped From `bridge_root`",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24881,7 +24953,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "10509d9b734598f6aa8a76b6f17b151ef3770733548a9803054c178c4803f54a",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24891,30 +24964,37 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "Medium-Direct",
+        "economic_category": "Address resolution mismatch / silent bridge drop",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Vector::send_message signed via non-MultiAddress::Id",
+        "estimated_exposure": "Funds locked on-chain while omitted from bridge_root",
+        "fix_phase": "P1-Hardening"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24922,10 +25002,10 @@
       "id": "BBH-2026-2-000538",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`Kate::ensure_block_finalized` Only Checks Block Height, Serving Proofs for Non-Canonical / Orphaned Fork Blocks",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24935,7 +25015,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "11c48d153a322cdce77c3546c107f576e9ee47879a5d966c786f65c0e454c8d1",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24945,30 +25026,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L3",
+          "L5"
+        ],
+        "economic_tier": "Medium-Integrity",
+        "economic_category": "Non-canonical fork proof serving in Kate RPC",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Querying Kate RPC with non-canonical block hash at <= finalized height",
+        "estimated_exposure": "Serves KZG proofs for orphaned / non-canonical blocks",
+        "fix_phase": "P1-Hardening"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -24976,10 +25065,10 @@
       "id": "BBH-2026-2-000539",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Uncached Synchronous Kate RPC Computation on Tokio Async Workers + MultiProof Amplification & Shared Global Rayon Pool Starvation",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -24989,7 +25078,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "f0aebd580855d8293b11655559fdececaf399c8b37467a475a734457edd759af",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -24999,30 +25089,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L5",
+          "L8"
+        ],
+        "economic_tier": "Medium-Availability",
+        "economic_category": "Synchronous Kate RPC & Rayon thread-pool starvation",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Concurrent kate_queryMultiProof / kate_queryRows RPC calls",
+        "estimated_exposure": "Starves Tokio async workers and shared global Rayon pool",
+        "fix_phase": "P2-Defense"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -25030,10 +25128,10 @@
       "id": "BBH-2026-2-000540",
       "severity": 2,
       "severity_label": "Medium",
-      "title": "S2 Medium \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Always-Enabled `system_fetchExtrinsicsV1` Holds Global `std::sync::Mutex` Across Blocking DB I/O and ~10 MiB Hex Encoding/Clones",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -25043,7 +25141,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "49e9f96a871e6cb2d1ce3b315a4231887378e59f63d15e600e03c42a1461043b",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -25053,30 +25152,37 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L5"
+        ],
+        "economic_tier": "Medium-Availability",
+        "economic_category": "Global Mutex held across blocking DB I/O in RPC",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Concurrent system_fetchExtrinsicsV1 RPC requests",
+        "estimated_exposure": "Serializes and stalls RPC serving across blocking DB I/O",
+        "fix_phase": "P2-Defense"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -25084,10 +25190,10 @@
       "id": "BBH-2026-3-000541",
       "severity": 3,
       "severity_label": "Low",
-      "title": "S3 Low \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "Broken `pallet_vector` Benchmarks Leave `send_message_arbitrary_message` and `execute_arbitrary_message` Unscaled by Payload and Merkle Proof Size",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -25097,7 +25203,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "d837f1ebea149761a32480699e584ab77baf190cb84a9e61790a0184ff432b97",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -25107,30 +25214,38 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1",
+          "L5"
+        ],
+        "economic_tier": "Low-Economic",
+        "economic_category": "Under-weighted pallet_vector benchmarks",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Large payload / Merkle proof in arbitrary message extrinsics",
+        "estimated_exposure": "Underpriced weight scaling relative to actual execution",
+        "fix_phase": "P2-Defense"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -25138,10 +25253,10 @@
       "id": "BBH-2026-3-000542",
       "severity": 3,
       "severity_label": "Low",
-      "title": "S3 Low \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`CheckBatchTransactions` Omits `DataAvailability::submit_data` Checks in `Proxy`, `Multisig`, and `Scheduler`",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -25151,7 +25266,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "684c4a5759bb06633d5d4604365d820df1384a5daafa3abe5bcc462fbc47668f",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -25161,30 +25277,37 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "Low-Defense",
+        "economic_category": "Incomplete recursive batch filter coverage",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "DataAvailability::submit_data nested in Proxy/Multisig/Scheduler",
+        "estimated_exposure": "Inconsistent batch-transaction validation coverage",
+        "fix_phase": "P2-Defense"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },
@@ -25192,10 +25315,10 @@
       "id": "BBH-2026-4-000543",
       "severity": 4,
       "severity_label": "Info",
-      "title": "S4 Info \u2014 Sealed (AVL-2026)",
-      "redacted": true,
+      "title": "`ExecutionStateRoots` Is Not Namespaced by `origin_domain`",
+      "redacted": false,
       "encryption": {
-        "sealed": true,
+        "sealed": false,
         "key_id": "AVL-2026",
         "key_bytes": 128,
         "key_fingerprint_sha256": "d290d430176b1d9682a41ac489ce00f61fffa248a4a744d0511758cfb944c764",
@@ -25205,7 +25328,8 @@
         "sealed_at": "2026-12-23T07:22:55Z",
         "unlock_after": "2027-06-23",
         "plaintext_sha256": "447237a3eee49e641b8f4f33dee42434cd18df88457da4367df890e03c429a2a",
-        "payload_file": "REPORT.enc.json"
+        "payload_file": "REPORT.enc.json",
+        "unlocked_at": "2026-12-28"
       },
       "target": {
         "org": "availproject",
@@ -25215,30 +25339,37 @@
         "chain_type": "Modular Data Availability L1 (BABE/GRANDPA / KZG Kate Commitments / Vector Bridge, Rust)"
       },
       "audit": {
-        "layers": [],
-        "economic_tier": "Embargoed",
-        "economic_category": "Embargoed",
+        "layers": [
+          "L1"
+        ],
+        "economic_tier": "Informational",
+        "economic_category": "Latent cross-domain storage key collision",
         "mainnet_reachable": true,
-        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
-        "fix_phase": "Embargoed"
+        "trigger_threshold": "Enabling a second EVM origin_domain in pallet_vector",
+        "estimated_exposure": "ExecutionStateRoots not namespaced by origin_domain",
+        "fix_phase": "P3-Note"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "disputed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": "2026-12-28",
+        "acknowledged": true,
+        "acknowledged_at": "2026-12-28",
+        "upstream_verdict": "declined_not_live_vulnerability",
+        "upstream_response": "Upstream maintainer (@prabal-banerjee) reviewed and closed the GitHub Private Vulnerability Report on 2026-12-28, stating they do not consider any of these to be live vulnerabilities and directing disputed items to Immunefi. Unsealed and publicly disclosed early following upstream closure; retained as verified code-level findings (Ack \u00b7 Disputed, not a false-positive retraction)."
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
         "fix_commit": null,
-        "pvr_submitted": true
+        "pvr_submitted": true,
+        "closed_at": "2026-12-28"
       },
       "related_kill_chains": []
     },

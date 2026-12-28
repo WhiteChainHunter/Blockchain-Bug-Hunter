@@ -42,9 +42,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **77** | **90** | **901** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **77** | **105** | **886** |
 
-> Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
+> Browse, search, and filter all **1082 findings** (including per-commit fix links · **15** upstream-disputed · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
 ### Audited Protocols
 
@@ -71,7 +71,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [Conflux-Chain/conflux-rust](https://github.com/Conflux-Chain/conflux-rust) | `642b974a` | **37** (`S0:3 S1:8`) | Sealed (`2027-06-23`) | [Report](./audits/Conflux-Chain__conflux-rust/2026-12-22_642b974a/AUDIT_REPORT.md) |
 | [kaspanet/rusty-kaspa](https://github.com/kaspanet/rusty-kaspa) | `2607c462` | **25** (`S0:1 S1:8`) | Sealed (`2027-06-23`) | [Report](./audits/kaspanet__rusty-kaspa/2026-12-22_2607c462/AUDIT_REPORT.md) |
 | [stacks-network/stacks-core](https://github.com/stacks-network/stacks-core) | `6f78a618` | **25** (`S0:1 S1:6`) | Sealed (`2027-06-23`) | [Report](./audits/stacks-network__stacks-core/2026-12-22_6f78a618/AUDIT_REPORT.md) |
-| [availproject/avail](https://github.com/availproject/avail) | `c2501a13` | **15** (`S0:2 S1:3`) | Sealed (`2027-06-23`) | [Report](./audits/availproject__avail/2026-12-22_c2501a13/AUDIT_REPORT.md) |
+| [availproject/avail](https://github.com/availproject/avail) | `c2501a13` | **15** (`S0:2 S1:3`) | 15 Ack · Disputed · Public | [Report](./audits/availproject__avail/2026-12-22_c2501a13/AUDIT_REPORT.md) |
 | [babylonlabs-io/babylon](https://github.com/babylonlabs-io/babylon) | `174ea32c` | **16** (`S0:1 S1:2`) | Sealed (`2027-06-23`) | [Report](./audits/babylonlabs-io__babylon/2026-12-22_174ea32c/AUDIT_REPORT.md) |
 | [category-labs/monad-bft](https://github.com/category-labs/monad-bft) | `50fa9b49` | **27** (`S1:4`) | Sealed (`2027-06-23`) | [Report](./audits/category-labs__monad-bft/2026-12-22_50fa9b49/AUDIT_REPORT.md) |
 | [sei-protocol/sei-chain](https://github.com/sei-protocol/sei-chain) | `ffdd5766` | **18** (`S1:4`) | Sealed (`2027-06-23`) | [Report](./audits/sei-protocol__sei-chain/2026-12-22_ffdd5766/AUDIT_REPORT.md) |

@@ -19,6 +19,7 @@
     { code: "verified", label: "Verified", color: "#475569" },
     { code: "disclosed", label: "Disclosed", color: "#16a34a" },
     { code: "wontfix", label: "Intended", color: "#94a3b8" },
+    { code: "disputed", label: "Ack · Disputed", color: "#9333ea" },
     { code: "false_positive", label: "False Positive", color: "#78716c" },
   ];
 
@@ -288,6 +289,9 @@
     if (status === "verified") {
       return `<span class="pill pill-s3">${esc(text)}</span>`;
     }
+    if (status === "disputed") {
+      return `<span class="pill pill-disputed" title="Upstream acknowledged receipt and closed as not live vulnerabilities (not a false-positive retraction)">Ack · Disputed</span>`;
+    }
     if (status === "false_positive") {
       return `<span class="pill pill-fp">False Positive</span>`;
     }
@@ -314,7 +318,8 @@
     const s1 = s.by_severity["1"] || 0;
     const fixed = s.fixed_or_disclosed || 0;
     const fixedOnly = s.fixed ?? findings.filter((f) => f.lifecycle && f.lifecycle.status === "fixed").length;
-    const ackOnly = s.acknowledged ?? findings.filter((f) => f.lifecycle && f.lifecycle.status === "acknowledged").length;
+    const ackOnly = s.acknowledged ?? findings.filter((f) => f.lifecycle && (f.lifecycle.status === "acknowledged" || (f.lifecycle.status === "disputed" && f.lifecycle.acknowledged))).length;
+    const disputedOnly = s.disputed ?? findings.filter((f) => f.lifecycle && f.lifecycle.status === "disputed").length;
     const pvrOnly = s.pvr_submitted ?? findings.filter((f) => getEffectiveStatus(f) === "pvr_submitted").length;
     const embargo = s.embargoed_private || 0;
 
@@ -323,6 +328,7 @@
     const summaryParts = [`${s.total_projects} projects`, `${total} findings`, `${mainnetCount} mainnet`];
     if (fixedOnly > 0) summaryParts.push(`${fixedOnly} fixed`);
     if (ackOnly > 0) summaryParts.push(`${ackOnly} acknowledged`);
+    if (disputedOnly > 0) summaryParts.push(`${disputedOnly} disputed`);
     if (pvrOnly > 0) summaryParts.push(`${pvrOnly} PVR submitted`);
     document.getElementById("head-summary").textContent = summaryParts.join(" · ");
 
@@ -651,11 +657,13 @@
 
     const fixedCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "fixed").length;
     const ackCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "acknowledged").length;
+    const disputedCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "disputed").length;
     const pvrCount = pFindings.filter((f) => getEffectiveStatus(f) === "pvr_submitted").length;
     const fpCount = pFindings.filter((f) => f.lifecycle && f.lifecycle.status === "false_positive").length;
     const outcomeBadges = [
       fixedCount > 0 ? `<span class="pill pill-fixed">Fixed: ${fixedCount}</span>` : "",
       ackCount > 0 ? `<span class="pill pill-ack">Ack: ${ackCount}</span>` : "",
+      disputedCount > 0 ? `<span class="pill pill-disputed" title="Upstream reviewed and closed as not live vulnerabilities">Ack · Disputed: ${disputedCount}</span>` : "",
       pvrCount > 0 ? `<span class="pill pill-pvr">PVR: ${pvrCount}</span>` : "",
       fpCount > 0 ? `<span class="pill pill-fp">FP: ${fpCount}</span>` : "",
     ].filter(Boolean).join("");
