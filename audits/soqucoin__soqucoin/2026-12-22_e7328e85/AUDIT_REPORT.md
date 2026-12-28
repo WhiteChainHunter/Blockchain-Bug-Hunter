@@ -11,7 +11,7 @@
 | **Protocol Architecture** | Post-Quantum L1 PoW (Scrypt AuxPoW) / ML-DSA-44 / PAT / USDSOQ-BTCSOQ |
 | **Audit Date** | `2026-12-22` |
 | **Applicable Layers** | `L1`–`L10` (all 10 layers audited) |
-| **Upstream Status** | **Acknowledged** — fixes planned by maintainers (`v2.8.0` & pre-activation) |
+| **Upstream Status** | **1 Fixed** (`BBH-2026-1-000094` in [PR #219](https://github.com/soqucoin/soqucoin/pull/219) / [`1b8eb2ad`](https://github.com/soqucoin/soqucoin/commit/1b8eb2ad608e502e779eee8b31e80cd7768ad99a)) · **16 Acknowledged** — remaining fixes planned for `v2.8.0` & pre-activation |
 | **Disclosure Window** | Encrypted (`SOQ-2026`) — extended until **`2027-01-15`** pending fix release |
 | **Total Confirmed Findings** | **17** (`2 S0`, `5 S1`, `6 S2`, `3 S3`, `1 S4` — **all 17 sealed**) |
 
@@ -21,7 +21,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | [`BBH-2026-0-000092`](../../../findings/BBH-2026-0-000092/REPORT.md) | `S0` Critical | — | `acknowledged` | `3ff367445e143d51...` | [`REPORT.enc.json`](../../../findings/BBH-2026-0-000092/REPORT.enc.json) | [`GHSA-hh9f-xmjf-xqp9`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-hh9f-xmjf-xqp9) | Embargoed (Sealed) |
 | [`BBH-2026-0-000093`](../../../findings/BBH-2026-0-000093/REPORT.md) | `S0` Critical | — | `acknowledged` | `24aa25add01c8f7c...` | [`REPORT.enc.json`](../../../findings/BBH-2026-0-000093/REPORT.enc.json) | [`GHSA-4wqw-8xq3-f89x`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-4wqw-8xq3-f89x) | Embargoed (Sealed) |
-| [`BBH-2026-1-000094`](../../../findings/BBH-2026-1-000094/REPORT.md) | `S1` High | — | `acknowledged` | `408d8101e7eb859c...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000094/REPORT.enc.json) | [`GHSA-2ggm-vwvw-mp6v`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v) | Embargoed (Sealed) |
+| [`BBH-2026-1-000094`](../../../findings/BBH-2026-1-000094/REPORT.md) | `S1` High | — | `fixed` ([PR #219](https://github.com/soqucoin/soqucoin/pull/219)) | `408d8101e7eb859c...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000094/REPORT.enc.json) | [`GHSA-2ggm-vwvw-mp6v`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v) | Embargoed (Sealed) |
 | [`BBH-2026-1-000095`](../../../findings/BBH-2026-1-000095/REPORT.md) | `S1` High | — | `acknowledged` | `e1631f1f475596d6...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000095/REPORT.enc.json) | [`GHSA-2ggm-vwvw-mp6v`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v) | Embargoed (Sealed) |
 | [`BBH-2026-1-000096`](../../../findings/BBH-2026-1-000096/REPORT.md) | `S1` High | — | `acknowledged` | `3dee3b92d055ba27...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000096/REPORT.enc.json) | [`GHSA-2ggm-vwvw-mp6v`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v) | Embargoed (Sealed) |
 | [`BBH-2026-1-000097`](../../../findings/BBH-2026-1-000097/REPORT.md) | `S1` High | — | `acknowledged` | `bbce9d6420ba5c22...` | [`REPORT.enc.json`](../../../findings/BBH-2026-1-000097/REPORT.enc.json) | [`GHSA-2ggm-vwvw-mp6v`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v) | Embargoed (Sealed) |

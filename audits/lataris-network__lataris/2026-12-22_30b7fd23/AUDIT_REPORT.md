@@ -11,7 +11,7 @@
 | **Protocol Architecture** | Post-Quantum L1 PoW (RandomX-LTR + ASERT) / ML-DSA-65 / Hybrid ML-KEM-768+X25519 P2P / Atomic Swaps |
 | **Audit Date** | `2026-12-22` |
 | **Upstream PVR Status** | `private-vulnerability-reporting: true` |
-| **Remediation Status** | **All 17/17 Fixed** on `2026-12-24` in [`73312e0f`](https://github.com/lataris-network/lataris/commit/73312e0fce8bdc542b8cf843816ab3219049c616) ([`v0.1.1` patch 6](https://github.com/lataris-network/lataris/releases/tag/v0.1.1)); 5 S0/S1 dossiers remain sealed until `2026-12-29` |
+| **Remediation Status** | **All 17/17 Fixed** on `2026-12-24` in [`73312e0f`](https://github.com/lataris-network/lataris/commit/73312e0fce8bdc542b8cf843816ab3219049c616) ([`v0.1.1` patch 6](https://github.com/lataris-network/lataris/releases/tag/v0.1.1) + follow-up patch 9 [`4689780b`](https://github.com/lataris-network/lataris/commit/4689780b57e2c1b0d747beed6d03327484550749) on `2026-12-27` for `000144`/`000149`/`000150`); 5 S0/S1 dossiers remain sealed until `2026-12-29` |
 | **Total Confirmed Findings** | **17** (`1 S0`, `4 S1`, `6 S2`, `5 S3`, `1 S4`) |
 
 - **Branch / PR Cross-Check**: Filtered against docs/KNOWN_ISSUES.md (zero overlap) and 0 open PRs; LTR-10 (BBH-2026-2-000145) root-causes open Issue #14.

@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000940",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "S0 Critical \u2014 Sealed (TSC-2026)",
+  "title": "S0 Critical — Sealed (TSC-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -29,12 +29,12 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported_private",
+    "status": "acknowledged",
     "disclosure_mode": "private_email_disclosure",
     "found_at": "2026-12-24",
     "confirmed_at": "2026-12-24",

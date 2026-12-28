@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000094",
   "severity": 1,
   "severity_label": "High",
-  "title": "S1 High \u2014 Sealed (SOQ-2026)",
+  "title": "S1 High — Sealed (SOQ-2026)",
   "redacted": true,
   "target": {
     "org": "soqucoin",
@@ -16,26 +16,26 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "acknowledged",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-22",
     "confirmed_at": "2026-12-22",
     "verified_at": "2026-12-22",
     "reported_at": "2026-12-22",
-    "fixed_at": null,
+    "fixed_at": "2026-12-23",
     "disclosed_at": null
   },
   "upstream": {
     "channel": "github_private_advisory",
     "ghsa_id": "GHSA-2ggm-vwvw-mp6v",
     "url": "https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v",
-    "fix_pr": null,
-    "fix_commit": null
+    "fix_pr": "https://github.com/soqucoin/soqucoin/pull/219",
+    "fix_commit": "1b8eb2ad608e502e779eee8b31e80cd7768ad99a"
   },
   "related_kill_chains": [],
   "encryption": {

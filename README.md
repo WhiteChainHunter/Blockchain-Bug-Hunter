@@ -42,7 +42,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **72** | **50** | **901** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **73** | **79** | **901** |
 
 > Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -54,9 +54,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [Neptune-Crypto/neptune-core](https://github.com/Neptune-Crypto/neptune-core) | `ebfeacf3` | **11** (`S0:2 S1:3`) | 5 Sealed (`2026-12-29`) | [Report](./audits/Neptune-Crypto__neptune-core/2026-12-22_ebfeacf3/AUDIT_REPORT.md) |
 | [z0-Network/z0](https://github.com/z0-Network/z0) | `d3c5f231` | **30** (`S0:5 S1:10`) | Public | [Report](./audits/z0-Network__z0/2026-12-22_d3c5f231/AUDIT_REPORT.md) |
 | [ignotusnemo/parano1d](https://github.com/ignotusnemo/parano1d) | `6a483f5d` | **28** (`S0:2 S1:10`) | 2 Sealed (`2026-12-29`) | [Report](./audits/ignotusnemo__parano1d/2026-12-22_6a483f5d/AUDIT_REPORT.md) |
-| [soqucoin/soqucoin](https://github.com/soqucoin/soqucoin) | `e7328e85` | **17** (`S0:2 S1:5`) | 17 Ack · Sealed (`2027-01-15`) | [Report](./audits/soqucoin__soqucoin/2026-12-22_e7328e85/AUDIT_REPORT.md) |
+| [soqucoin/soqucoin](https://github.com/soqucoin/soqucoin) | `e7328e85` | **17** (`S0:2 S1:5`) | **1 Fixed** · 16 Ack · Sealed (`2027-01-15`) | [Report](./audits/soqucoin__soqucoin/2026-12-22_e7328e85/AUDIT_REPORT.md) |
 | [xelis-project/xelis-blockchain](https://github.com/xelis-project/xelis-blockchain) | `db59b5c2` | **27** (`S0:5 S1:9`) | 14 Sealed (`2026-12-29`) | [Report](./audits/xelis-project__xelis-blockchain/2026-12-22_db59b5c2/AUDIT_REPORT.md) |
-| [lataris-network/lataris](https://github.com/lataris-network/lataris) | `30b7fd23` | **17** (`S0:1 S1:4`) | **17 Fixed** · 5 Sealed (`2026-12-29`) | [Report](./audits/lataris-network__lataris/2026-12-22_30b7fd23/AUDIT_REPORT.md) · [Fix `v0.1.1 (patch 6)`](https://github.com/lataris-network/lataris/releases/tag/v0.1.1) |
+| [lataris-network/lataris](https://github.com/lataris-network/lataris) | `30b7fd23` | **17** (`S0:1 S1:4`) | **17 Fixed** · 5 Sealed (`2026-12-29`) | [Report](./audits/lataris-network__lataris/2026-12-22_30b7fd23/AUDIT_REPORT.md) · [Fix `v0.1.1 (patch 6 + 9)`](https://github.com/lataris-network/lataris/releases/tag/v0.1.1) |
 | [warthog-network/core](https://github.com/warthog-network/core) | `96faef49` | **26** (`S0:9 S1:7`) | 16 Ack · 16 Sealed (`2026-12-29`) | [Report](./audits/warthog-network__core/2026-12-22_96faef49/AUDIT_REPORT.md) |
 | [scruple-money/scruple](https://github.com/scruple-money/scruple) | `10c44fbd` | **8** (`S1:3`) | **8 Fixed** | [Report](./audits/scruple-money__scruple/2026-12-22_10c44fbd/AUDIT_REPORT.md) · [Fix `v0.1.1`](https://github.com/scruple-money/scruple/releases/tag/v0.1.1) |
 | [iriumlabs/irium](https://github.com/iriumlabs/irium) | `f125a779` | **33** (`S0:8 S1:12`) | Public | [Report](./audits/iriumlabs__irium/2026-12-22_f125a779/AUDIT_REPORT.md) |
@@ -91,7 +91,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [powmachina/powmachina](https://github.com/powmachina/powmachina) | `0e37311c` | **25** (`S0:2 S1:7`) | **15 Fixed** · 2 Ack · Sealed (`2027-02-28`) | [Report](./audits/powmachina__powmachina/2026-12-23_0e37311c/AUDIT_REPORT.md) · [Fix `v1.0.8`](https://github.com/powmachina/powmachina/releases/tag/v1.0.8) |
 | [armaxcoincore/armax-coin](https://github.com/armaxcoincore/armax-coin) | `2e2da96a` | **13** (`S0:1 S1:3`) | **5 Fixed** · 7 Ack · 1 Intended · Sealed (`2027-01-31`) | [Report](./audits/armaxcoincore__armax-coin/2026-12-27_2e2da96a/AUDIT_REPORT.md) |
 | [Quantus-Network/chain](https://github.com/Quantus-Network/chain) | `2415b81d` | **21** (`S1:6`) | Sealed (`2027-01-24`) | [Report](./audits/Quantus-Network__chain/2026-12-24_2415b81d/AUDIT_REPORT.md) |
-| [tensorcash/bcore](https://git.tensorcash.org/tensorcash/bcore) | `089f4030` | **30** (`S0:9 S1:13`) | Sealed (`2027-01-08`) | [Report](./audits/tensorcash__bcore/2026-12-24_089f4030/AUDIT_REPORT.md) |
+| [tensorcash/bcore](https://git.tensorcash.org/tensorcash/bcore) | `089f4030` | **30** (`S0:9 S1:13`) | 30 Ack · Sealed (`2027-01-08`) | [Report](./audits/tensorcash__bcore/2026-12-24_089f4030/AUDIT_REPORT.md) |
 | [super-quantum/qubitcoin](https://github.com/super-quantum/qubitcoin) | `6c4f95a4` | **10** (`S0:2 S1:5`) | Sealed (`2027-01-24`) | [Report](./audits/super-quantum__qubitcoin/2026-12-24_6c4f95a4/AUDIT_REPORT.md) |
 | [nexa/nexa](https://gitlab.com/nexa/nexa) | `da0262d4` | **28** (`S0:4 S1:8`) | Sealed (`2027-01-24`) | [Report](./audits/nexa__nexa/2026-12-24_da0262d4/AUDIT_REPORT.md) |
 | [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) | `5c7db929` | **19** (`S1:9`) | Sealed (`2027-01-24`) | [Report](./audits/VerusCoin__VerusCoin/2026-12-24_5c7db929/AUDIT_REPORT.md) |

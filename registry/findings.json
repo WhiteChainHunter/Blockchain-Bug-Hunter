@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "findings": [
     {
       "id": "BBH-2026-0-000006",
@@ -3512,21 +3512,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-22",
         "reported_at": "2026-12-22",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "ghsa_id": "GHSA-2ggm-vwvw-mp6v",
         "url": "https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v",
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/soqucoin/soqucoin/pull/219",
+        "fix_commit": "1b8eb2ad608e502e779eee8b31e80cd7768ad99a"
       },
       "related_kill_chains": [],
       "encryption": {
@@ -7736,8 +7736,8 @@
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/18",
         "fix_pr": null,
-        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
-        "fix_release": "v0.1.1 (patch 6)",
+        "fix_commit": "4689780b57e2c1b0d747beed6d03327484550749",
+        "fix_release": "v0.1.1 (patch 6 + patch 9)",
         "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
@@ -10935,8 +10935,8 @@
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
-        "fix_release": "v0.1.1 (patch 6)",
+        "fix_commit": "4689780b57e2c1b0d747beed6d03327484550749",
+        "fix_release": "v0.1.1 (patch 6 + patch 9)",
         "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
@@ -10979,8 +10979,8 @@
         "channel": "github_issue",
         "url": "https://github.com/lataris-network/lataris/issues/19",
         "fix_pr": null,
-        "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
-        "fix_release": "v0.1.1 (patch 6)",
+        "fix_commit": "4689780b57e2c1b0d747beed6d03327484550749",
+        "fix_release": "v0.1.1 (patch 6 + patch 9)",
         "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
       },
       "related_kill_chains": []
@@ -45643,7 +45643,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -45697,7 +45697,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -45751,7 +45751,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -45805,7 +45805,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -45859,7 +45859,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -45913,7 +45913,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -45967,7 +45967,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46021,7 +46021,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46075,7 +46075,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46129,7 +46129,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46183,7 +46183,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46237,7 +46237,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46291,7 +46291,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46345,7 +46345,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46399,7 +46399,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46453,7 +46453,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46507,7 +46507,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46561,7 +46561,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46615,7 +46615,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46669,7 +46669,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46723,7 +46723,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46777,7 +46777,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46831,7 +46831,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46885,7 +46885,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46939,7 +46939,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -46993,7 +46993,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -47047,7 +47047,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -47101,7 +47101,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -47155,7 +47155,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",
@@ -47209,7 +47209,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "private_email_disclosure",
         "found_at": "2026-12-24",
         "confirmed_at": "2026-12-24",

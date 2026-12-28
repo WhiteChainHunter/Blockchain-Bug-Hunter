@@ -14,7 +14,7 @@
 | **Mainnet Reachable** | Yes |
 | **Disclosure Channel** | Private Coordinated Disclosure (`github_private_advisory`) |
 | **Disclosure Window** | Extended pending fix (Sealed `2026-12-23T05:36:31Z` -> Unlockable `2027-01-15`) |
-| **Current Status** | `acknowledged` (awaiting upstream fix) |
+| **Current Status** | `fixed` ([PR #219](https://github.com/soqucoin/soqucoin/pull/219) · [`1b8eb2ad`](https://github.com/soqucoin/soqucoin/commit/1b8eb2ad608e502e779eee8b31e80cd7768ad99a)) |
 | **Upstream Advisory** | [`GHSA-2ggm-vwvw-mp6v`](https://github.com/soqucoin/soqucoin/security/advisories/GHSA-2ggm-vwvw-mp6v) |
 
 ## Cryptographic Commitment & Sealed Payload

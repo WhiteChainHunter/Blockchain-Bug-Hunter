@@ -36,8 +36,8 @@
     "channel": "github_issue",
     "url": "https://github.com/lataris-network/lataris/issues/18",
     "fix_pr": null,
-    "fix_commit": "73312e0fce8bdc542b8cf843816ab3219049c616",
-    "fix_release": "v0.1.1 (patch 6)",
+    "fix_commit": "4689780b57e2c1b0d747beed6d03327484550749",
+    "fix_release": "v0.1.1 (patch 6 + patch 9)",
     "fix_release_url": "https://github.com/lataris-network/lataris/releases/tag/v0.1.1"
   },
   "related_kill_chains": []
