@@ -51638,9 +51638,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "44e6b0b9037485a43018101ff66b79a5cf00f431464292e4b84620bafa3c7512",
         "payload_file": "REPORT.enc.json"
       },
@@ -51661,7 +51661,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -51692,9 +51692,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "90d7a2c591d2ba7a3997c98507f38654767092efdb12dd046608ec3e181a09de",
         "payload_file": "REPORT.enc.json"
       },
@@ -51715,7 +51715,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -51746,9 +51746,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "7bc918fe7d4d3cfa378480b15172f868deb24b7d7ddb9972056251f5586dcf27",
         "payload_file": "REPORT.enc.json"
       },
@@ -51769,7 +51769,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -51800,9 +51800,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "4e9eeacbcb40d4a1123ad3340e8401e75b1234b4a626c0682e90d8fd9c4014f7",
         "payload_file": "REPORT.enc.json"
       },
@@ -51823,7 +51823,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -51854,9 +51854,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "66c4ff2734a8cef23cf849454f942ac2fe702b160400e8211b204d3d10c87736",
         "payload_file": "REPORT.enc.json"
       },
@@ -51877,7 +51877,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -51908,9 +51908,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "1b2ee3fe6af94f8ad739371a023f7cd1c1969765a4fcd2a68c9050a401a1aca6",
         "payload_file": "REPORT.enc.json"
       },
@@ -51931,7 +51931,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -51962,9 +51962,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:19Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "761b631755b0c0e7ef7af20fba453fcd69ecc646788bdd3d09801b5ffa7c68ba",
         "payload_file": "REPORT.enc.json"
       },
@@ -51985,7 +51985,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52016,9 +52016,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "cafd25ca7745064a24ec32193f905b4dd4ac533274d6379bd4e6e4c27d5c906c",
         "payload_file": "REPORT.enc.json"
       },
@@ -52039,7 +52039,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52070,9 +52070,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "500d935b6cf1320c4c591be9dfd9a8e4046abac24bcd23a903ae878fac76aeb0",
         "payload_file": "REPORT.enc.json"
       },
@@ -52093,7 +52093,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52124,9 +52124,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "a6fa3cacd48ed1e7ad372afc2dc100266b1ee807daa92770f5bc5fa288e449d5",
         "payload_file": "REPORT.enc.json"
       },
@@ -52147,7 +52147,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52178,9 +52178,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "104cff70a9b51dc663afebb74f0c10126569d3382fbe5c878b6aaf48cc413f2b",
         "payload_file": "REPORT.enc.json"
       },
@@ -52201,7 +52201,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52232,9 +52232,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "8726084f357368cb166940e75999a1b3746caad8efa31e1a72e2c3b6c3ada12f",
         "payload_file": "REPORT.enc.json"
       },
@@ -52255,7 +52255,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52286,9 +52286,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "71412055e321d5c876305439bdb592ee6564de80b9c092f21cf50ed2789006cf",
         "payload_file": "REPORT.enc.json"
       },
@@ -52309,7 +52309,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",
@@ -52340,9 +52340,9 @@
         "key_fingerprint_sha256": "450ef43022546314b13a1e080ae9a9260a3178b952cd88ed2ca009bc90b89111",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 7,
-        "sealed_at": "2026-12-25T04:37:20Z",
-        "unlock_after": "2027-01-01",
+        "disclosure_window_days": 21,
+        "sealed_at": "2026-12-28T02:58:38Z",
+        "unlock_after": "2027-01-15",
         "plaintext_sha256": "66a4cdf1f608b2efbbad49cb02b932342e11b0e7ce9941326835cabcab8dd09d",
         "payload_file": "REPORT.enc.json"
       },
@@ -52363,7 +52363,7 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "acknowledged",
         "disclosure_mode": "encrypted_embargo",
         "found_at": "2026-12-25",
         "confirmed_at": "2026-12-25",

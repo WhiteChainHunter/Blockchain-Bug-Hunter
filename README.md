@@ -42,7 +42,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **73** | **79** | **901** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **73** | **93** | **901** |
 
 > Browse, search, and filter all **1082 findings** (including per-commit fix links · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -96,7 +96,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [nexa/nexa](https://gitlab.com/nexa/nexa) | `da0262d4` | **28** (`S0:4 S1:8`) | Sealed (`2027-01-24`) | [Report](./audits/nexa__nexa/2026-12-24_da0262d4/AUDIT_REPORT.md) |
 | [VerusCoin/VerusCoin](https://github.com/VerusCoin/VerusCoin) | `5c7db929` | **19** (`S1:9`) | Sealed (`2027-01-24`) | [Report](./audits/VerusCoin__VerusCoin/2026-12-24_5c7db929/AUDIT_REPORT.md) |
 | [gonka-ai/gonka](https://github.com/gonka-ai/gonka) | `214728f7` | **24** (`S0:5 S1:7`) | Sealed (`2027-01-24`) | [Report](./audits/gonka-ai__gonka/2026-12-24_214728f7/AUDIT_REPORT.md) |
-| [zecnero/zecnerod](https://gitlab.com/zecnero/zecnerod) | `55528353` | **14** (`S0:1 S1:3`) | Sealed (`2027-01-01`) | [Report](./audits/zecnero__zecnerod/2026-12-25_55528353/AUDIT_REPORT.md) |
+| [zecnero/zecnerod](https://gitlab.com/zecnero/zecnerod) | `55528353` | **14** (`S0:1 S1:3`) | 14 Ack · Sealed (`2027-01-15`) | [Report](./audits/zecnero__zecnerod/2026-12-25_55528353/AUDIT_REPORT.md) |
 | [ZcashFoundation/zebra](https://github.com/ZcashFoundation/zebra) | `42a0218c` | **4** (`S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/ZcashFoundation__zebra/2026-12-25_42a0218c/AUDIT_REPORT.md) |
 | [etclabscore/core-geth](https://github.com/etclabscore/core-geth) | `3d6f5039` | **5** (`S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/etclabscore__core-geth/2026-12-25_3d6f5039/AUDIT_REPORT.md) |
 | [dashpay/dash](https://github.com/dashpay/dash) | `042fd8e5` | **5** | Sealed (`2027-01-25`) | [Report](./audits/dashpay__dash/2026-12-25_042fd8e5/AUDIT_REPORT.md) |
