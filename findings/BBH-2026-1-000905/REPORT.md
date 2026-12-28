@@ -12,7 +12,7 @@
 | **Pinned Commit** | `2e2da96a61ba5085aaeb4f75c590d4cdd05b8602` (`main`) |
 | **Embargo Window** | 35 days (extended by maintainer request; Sealed `2026-12-27T12:27:35Z` -> Scheduled Unlock `2027-01-31`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting (Advisory ID withheld during embargo) |
-| **Current Status** | `acknowledged` |
+| **Current Status** | `fixed` ([PR #99](https://github.com/armaxcoincore/armax-coin/pull/99) · `64510e54`) |
 
 ## Cryptographic Commitment & Sealed Payload
 

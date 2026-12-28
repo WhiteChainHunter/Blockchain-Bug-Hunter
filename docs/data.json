@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:58:38Z",
+  "generated_at": "2026-12-28T06:02:19Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 60,
@@ -23,11 +23,11 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 73,
-    "acknowledged": 93,
-    "pvr_submitted": 653,
+    "fixed": 77,
+    "acknowledged": 90,
+    "pvr_submitted": 670,
     "false_positive": 1,
-    "fixed_or_disclosed": 185,
+    "fixed_or_disclosed": 189,
     "embargoed_private": 901
   },
   "projects": [
@@ -606,9 +606,9 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/CrimsonLuckyLabs__Canary-Coin/2026-12-23_b42f5666/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-22",
+      "repo_updated_at": "2026-12-25",
       "repo_pushed_at": "2026-12-22T17:58:10Z",
-      "repo_default_commit_at": "2026-12-22",
+      "repo_default_commit_at": "2026-12-25",
       "repo_archived": false
     },
     {
@@ -638,9 +638,9 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/armaxcoincore__armax-coin/2026-12-27_2e2da96a/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-27",
-      "repo_pushed_at": "2026-12-27T11:40:53Z",
-      "repo_default_commit_at": "2026-12-27",
+      "repo_updated_at": "2026-12-28",
+      "repo_pushed_at": "2026-12-28T04:43:38Z",
+      "repo_default_commit_at": "2026-12-28",
       "repo_archived": false
     },
     {
@@ -42271,18 +42271,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42324,18 +42325,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42377,18 +42379,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42430,20 +42433,20 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "fixed",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-23",
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
-        "fix_pr": null,
-        "fix_commit": null
+        "channel": "upstream_pr",
+        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/31",
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/31",
+        "fix_commit": "00ac00b868e124d1d5e68e292c9dffdf65467f71"
       },
       "related_kill_chains": []
     },
@@ -42483,18 +42486,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42536,18 +42540,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42589,18 +42594,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42642,18 +42648,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42695,18 +42702,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42748,18 +42756,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42801,18 +42810,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42854,18 +42864,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42907,18 +42918,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -42960,18 +42972,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -43013,18 +43026,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -43066,18 +43080,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -43119,18 +43134,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -43172,18 +43188,19 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
-        "disclosure_mode": "encrypted_embargo",
+        "status": "pvr_submitted",
+        "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
-        "reported_at": "2026-12-23",
+        "reported_at": "2026-12-28",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
-        "channel": "github_issue",
-        "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
+        "channel": "github_private_advisory",
+        "pvr_submitted": true,
+        "url": null,
         "fix_pr": null,
         "fix_commit": null
       },
@@ -44769,21 +44786,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-27",
         "reported_at": "2026-12-27",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/99",
+        "fix_commit": "64510e54fa097f403fc7d3112ec0369719352768"
       },
       "related_kill_chains": []
     },
@@ -45036,21 +45053,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-27",
         "reported_at": "2026-12-27",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/99",
+        "fix_commit": "64510e54fa097f403fc7d3112ec0369719352768"
       },
       "related_kill_chains": []
     },
@@ -45198,21 +45215,21 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-27",
         "reported_at": "2026-12-27",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/100",
+        "fix_commit": "b15dc502602c97db43fdcc0f11c871e238f50cfb"
       },
       "related_kill_chains": []
     },

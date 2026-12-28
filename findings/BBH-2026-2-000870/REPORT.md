@@ -11,8 +11,8 @@
 | **Target Repository** | [CrimsonLuckyLabs/Canary-Coin](https://github.com/CrimsonLuckyLabs/Canary-Coin) |
 | **Pinned Commit** | `b42f5666251ac38778f766480fc9024d1d063693` (`main`) |
 | **Embargo Window** | 15 days (Sealed `2026-12-23T11:43:19Z` -> Scheduled Unlock `2027-01-07`) |
-| **Disclosure Channel** | GitHub Responsible-Disclosure Notice Issue ([CrimsonLuckyLabs/Canary-Coin#30](https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30); PVR disabled on target repo) |
-| **Current Status** | `reported_private` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (coordinated via [CrimsonLuckyLabs/Canary-Coin#30](https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30); Advisory ID withheld during embargo) |
+| **Current Status** | `pvr_submitted` |
 
 ## Cryptographic Commitment & Sealed Payload
 

@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000862",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "S0 Critical \u2014 Sealed (CANARY-2026)",
+  "title": "S0 Critical — Sealed (CANARY-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -29,26 +29,26 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
-    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "trigger_threshold": "Encrypted — pending coordinated disclosure",
+    "estimated_exposure": "Encrypted — pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported_private",
-    "disclosure_mode": "encrypted_embargo",
+    "status": "fixed",
+    "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-23",
-    "fixed_at": null,
+    "fixed_at": "2026-12-23",
     "disclosed_at": null
   },
   "upstream": {
-    "channel": "github_issue",
+    "channel": "upstream_pr",
     "ghsa_id": null,
-    "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30",
-    "fix_pr": null,
-    "fix_commit": null
+    "url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/31",
+    "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/31",
+    "fix_commit": "00ac00b868e124d1d5e68e292c9dffdf65467f71"
   },
   "related_kill_chains": []
 }

@@ -34,13 +34,13 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "acknowledged",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-27",
     "reported_at": "2026-12-27",
-    "fixed_at": null,
+    "fixed_at": "2026-12-28",
     "disclosed_at": null
   },
   "upstream": {
@@ -48,8 +48,8 @@
     "pvr_submitted": true,
     "ghsa_id": null,
     "url": null,
-    "fix_pr": null,
-    "fix_commit": null
+    "fix_pr": "https://github.com/armaxcoincore/armax-coin/pull/100",
+    "fix_commit": "b15dc502602c97db43fdcc0f11c871e238f50cfb"
   },
   "related_kill_chains": []
 }
