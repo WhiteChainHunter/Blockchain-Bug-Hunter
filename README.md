@@ -42,7 +42,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **77** | **105** | **886** |
+| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **88** | **105** | **886** |
 
 > Browse, search, and filter all **1082 findings** (including per-commit fix links · **15** upstream-disputed · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
@@ -66,7 +66,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [theQRL/go-qrl](https://github.com/theQRL/go-qrl) | `7fc53750` | **14** (`S1:5`) | Sealed (`2027-01-10`) | [Report](./audits/theQRL__go-qrl/2026-12-22_7fc53750/AUDIT_REPORT.md) |
 | [ergoplatform/ergo](https://github.com/ergoplatform/ergo) | `c1a69f65` | **33** (`S0:7 S1:10`) | 17 Sealed (`2027-01-23`) | [Report](./audits/ergoplatform__ergo/2026-12-22_c1a69f65/AUDIT_REPORT.md) |
 | [alephium/alephium](https://github.com/alephium/alephium) | `29da7fe2` | **38** (`S0:6 S1:12`) | Sealed (`2027-06-23`) | [Report](./audits/alephium__alephium/2026-12-22_29da7fe2/AUDIT_REPORT.md) |
-| [nervosnetwork/ckb](https://github.com/nervosnetwork/ckb) | `81a97850` | **31** (`S0:4 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/nervosnetwork__ckb/2026-12-22_81a97850/AUDIT_REPORT.md) |
+| [nervosnetwork/ckb](https://github.com/nervosnetwork/ckb) | `81a97850` | **31** (`S0:4 S1:5`) | **11 Fixed** · Sealed (`2027-01-07`) | [Report](./audits/nervosnetwork__ckb/2026-12-22_81a97850/AUDIT_REPORT.md) · [Fix `v0.211.0`](https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0) |
 | [nockchain/nockchain](https://github.com/nockchain/nockchain) | `9caa041c` | **25** (`S0:3 S1:7`) | Sealed (`2027-06-23`) | [Report](./audits/nockchain__nockchain/2026-12-22_9caa041c/AUDIT_REPORT.md) |
 | [Conflux-Chain/conflux-rust](https://github.com/Conflux-Chain/conflux-rust) | `642b974a` | **37** (`S0:3 S1:8`) | Sealed (`2027-06-23`) | [Report](./audits/Conflux-Chain__conflux-rust/2026-12-22_642b974a/AUDIT_REPORT.md) |
 | [kaspanet/rusty-kaspa](https://github.com/kaspanet/rusty-kaspa) | `2607c462` | **25** (`S0:1 S1:8`) | Sealed (`2027-06-23`) | [Report](./audits/kaspanet__rusty-kaspa/2026-12-22_2607c462/AUDIT_REPORT.md) |

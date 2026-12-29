@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:17:45Z",
+  "generated_at": "2026-12-29T05:45:38Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 60,
@@ -23,12 +23,12 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 77,
+    "fixed": 88,
     "acknowledged": 105,
     "disputed": 15,
-    "pvr_submitted": 655,
+    "pvr_submitted": 644,
     "false_positive": 1,
-    "fixed_or_disclosed": 189,
+    "fixed_or_disclosed": 200,
     "embargoed_private": 886
   },
   "projects": [
@@ -290,10 +290,12 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/nervosnetwork__ckb/2026-12-22_81a97850/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T19:58:47Z",
+      "repo_updated_at": "2026-12-28",
+      "repo_pushed_at": "2026-12-28T14:40:01Z",
       "repo_default_commit_at": "2026-12-21",
-      "repo_archived": false
+      "repo_archived": false,
+      "fix_release": "v0.211.0",
+      "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0"
     },
     {
       "org": "nockchain",
@@ -16801,21 +16803,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "66f470a510f906d9fe4ee92cdcc70cbaad78bf90",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -16855,21 +16860,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "3d28b64022caa0692843f59e9ecac52b4536c784",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -16909,21 +16917,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "66f470a510f906d9fe4ee92cdcc70cbaad78bf90",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17071,21 +17082,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "26949643090134fe54ba8fe4f43a2a22f1b445fe",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17125,21 +17139,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "788c9d47ec61f90a353a6d828d74414255ee5f26",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17179,21 +17196,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "c19358f6893a0fd99f496922def90953d4b9522e",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17287,21 +17307,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "1e39891a2cd05f3a16d38dff30854392fcfce121",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17503,21 +17526,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "ffa04a5b361b650d1d7287be66e1f96390249299",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17665,21 +17691,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "3378caff3ac13729a737d211c47edb75eedb53e4",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17773,21 +17802,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "6d192757aa2e4f34ebdc70b522614df259d920ce",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },
@@ -17935,21 +17967,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-28",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
         "url": null,
         "fix_pr": null,
-        "fix_commit": null,
-        "pvr_submitted": true
+        "fix_commit": "49cd4145c4ade9ecf66b9f8a453a465cd2f33eec",
+        "pvr_submitted": true,
+        "fix_release": "v0.211.0",
+        "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0",
+        "fix_note": "Independently fixed on Nervos private security branch prior to our 2026-12-23 PVR and published in v0.211.0 (2026-12-28); verified against v0.211.0 source."
       },
       "related_kill_chains": []
     },

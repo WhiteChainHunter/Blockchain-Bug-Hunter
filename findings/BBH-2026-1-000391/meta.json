@@ -45,10 +45,11 @@
   },
   "upstream": {
     "channel": "github_private_advisory",
-    "ghsa_id": "GHSA-jp4v-mwm3-xx84",
-    "url": "https://github.com/nervosnetwork/ckb/security/advisories/GHSA-jp4v-mwm3-xx84",
+    "ghsa_id": null,
+    "url": null,
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": null,
+    "pvr_submitted": true
   },
   "related_kill_chains": []
 }

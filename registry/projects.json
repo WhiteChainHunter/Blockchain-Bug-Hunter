@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "projects": [
     {
       "org": "lunfardo314",
@@ -259,10 +259,12 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/nervosnetwork__ckb/2026-12-22_81a97850/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-22",
-      "repo_pushed_at": "2026-12-22T19:58:47Z",
+      "repo_updated_at": "2026-12-28",
+      "repo_pushed_at": "2026-12-28T14:40:01Z",
       "repo_default_commit_at": "2026-12-21",
-      "repo_archived": false
+      "repo_archived": false,
+      "fix_release": "v0.211.0",
+      "fix_release_url": "https://github.com/nervosnetwork/ckb/releases/tag/v0.211.0"
     },
     {
       "org": "nockchain",
@@ -724,7 +726,7 @@
       "url": "https://github.com/ZcashFoundation/zebra",
       "chain_type": "Privacy PoW L1 (Equihash 200,9 / Digishield v3 / Sapling & Orchard Halo2, Rust)",
       "audited_commit": "42a0218c6989c665aa28cce9c634e9777cbb8bc8",
-      "release_tag": "main (NU6.1–NU8)",
+      "release_tag": "main (NU6.1\u2013NU8)",
       "audited_at": "2026-12-25",
       "status": "audited",
       "audit_report_path": "audits/ZcashFoundation__zebra/2026-12-25_42a0218c/AUDIT_REPORT.md",
