@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "findings": [
     {
       "id": "BBH-2026-0-000006",
@@ -17606,21 +17606,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -17671,10 +17674,12 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": null,
+        "pvr_submitted": true,
+        "partial_mitigation_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56"
       },
       "related_kill_chains": []
     },
@@ -17714,21 +17719,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -17779,10 +17787,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -17833,10 +17842,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -17887,10 +17897,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -17941,10 +17952,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -17984,21 +17996,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -18038,21 +18053,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -18092,21 +18110,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -18157,10 +18178,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18211,10 +18233,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18254,21 +18277,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -18319,10 +18345,12 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": null,
+        "pvr_submitted": true,
+        "partial_mitigation_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56"
       },
       "related_kill_chains": []
     },
@@ -18373,10 +18401,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18416,21 +18445,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -18481,10 +18513,12 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": null,
+        "pvr_submitted": true,
+        "partial_mitigation_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56"
       },
       "related_kill_chains": []
     },
@@ -18535,10 +18569,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18589,10 +18624,12 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": null,
+        "pvr_submitted": true,
+        "partial_mitigation_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56"
       },
       "related_kill_chains": []
     },
@@ -18643,10 +18680,12 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": null,
+        "pvr_submitted": true,
+        "partial_mitigation_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56"
       },
       "related_kill_chains": []
     },
@@ -18697,10 +18736,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18740,21 +18780,24 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-22",
         "confirmed_at": "2026-12-22",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-        "fix_pr": null,
-        "fix_commit": null
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+        "fix_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56",
+        "pvr_submitted": true,
+        "fix_release": "PR #247",
+        "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
       },
       "related_kill_chains": []
     },
@@ -18805,10 +18848,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18859,10 +18903,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },
@@ -18913,10 +18958,11 @@
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-        "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+        "ghsa_id": null,
+        "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": null,
+        "pvr_submitted": true
       },
       "related_kill_chains": []
     },

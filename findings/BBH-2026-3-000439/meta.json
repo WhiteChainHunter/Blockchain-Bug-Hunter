@@ -45,10 +45,11 @@
   },
   "upstream": {
     "channel": "github_private_advisory",
-    "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-    "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
+    "ghsa_id": null,
+    "url": null,
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": null,
+    "pvr_submitted": true
   },
   "related_kill_chains": []
 }

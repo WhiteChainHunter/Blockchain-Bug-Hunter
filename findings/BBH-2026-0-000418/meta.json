@@ -45,10 +45,12 @@
   },
   "upstream": {
     "channel": "github_private_advisory",
-    "ghsa_id": "GHSA-g8wp-jqr7-gh9x",
-    "url": "https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x",
-    "fix_pr": null,
-    "fix_commit": null
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": "https://github.com/nockchain/nockchain/pull/247",
+    "fix_commit": null,
+    "pvr_submitted": true,
+    "partial_mitigation_commit": "ed87a7b6ff97775993a1d6e3393497af630a6c56"
   },
   "related_kill_chains": []
 }

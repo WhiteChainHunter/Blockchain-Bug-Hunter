@@ -11,8 +11,8 @@
 | **Target Repository** | [nockchain/nockchain](https://github.com/nockchain/nockchain) |
 | **Pinned Commit** | `9caa041cc137512645aad20bceb775932839f098` (`master`) |
 | **Embargo Window** | 182 days (Sealed `2026-12-23T07:22:55Z` -> Scheduled Unlock `2027-06-23`) |
-| **Disclosure Channel** | GitHub Private Vulnerability Reporting ([GHSA-g8wp-jqr7-gh9x](https://github.com/nockchain/nockchain/security/advisories/GHSA-g8wp-jqr7-gh9x)) |
-| **Current Status** | `reported_private` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (Private Advisory (GHSA ID withheld during embargo)) |
+| **Current Status** | `fixed` ([`PR #247`](https://github.com/nockchain/nockchain/pull/247) · [`ed87a7b6`](https://github.com/nockchain/nockchain/commit/ed87a7b6ff97775993a1d6e3393497af630a6c56)) |
 
 ## Cryptographic Commitment & Sealed Payload
 

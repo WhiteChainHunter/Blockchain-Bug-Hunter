@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "projects": [
     {
       "org": "lunfardo314",
@@ -276,10 +276,12 @@
       "audited_at": "2026-12-22",
       "status": "audited",
       "audit_report_path": "audits/nockchain__nockchain/2026-12-22_9caa041c/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-17",
-      "repo_pushed_at": "2026-12-17T18:40:16Z",
+      "repo_updated_at": "2026-12-30",
+      "repo_pushed_at": "2026-12-30T06:53:42Z",
       "repo_default_commit_at": "2026-12-16",
-      "repo_archived": false
+      "repo_archived": false,
+      "fix_release": "PR #247",
+      "fix_release_url": "https://github.com/nockchain/nockchain/pull/247"
     },
     {
       "org": "Conflux-Chain",
