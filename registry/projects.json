@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "projects": [
     {
       "org": "lunfardo314",
@@ -915,6 +915,21 @@
       "repo_updated_at": "2026-12-04",
       "repo_pushed_at": "2026-12-04T18:58:06Z",
       "repo_default_commit_at": "2026-11-16",
+      "repo_archived": false
+    },
+    {
+      "org": "Tarcoin",
+      "repo": "tarcoin",
+      "url": "https://github.com/Tarcoin/tarcoin",
+      "chain_type": "Post-Quantum UTXO PoW L1 (SHA-256d / DGWv3+EDA / TIP-0003 ML-DSA-87 / TNS / Polygon wTAR, C++/Node/Solidity)",
+      "audited_commit": "c37f9eb31053fe260e47ca627040736b97ec17b9",
+      "release_tag": "master (v2.0.0 TIP-0003)",
+      "audited_at": "2026-12-31",
+      "status": "audited",
+      "audit_report_path": "audits/Tarcoin__tarcoin/2026-12-31_c37f9eb3/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-07",
+      "repo_pushed_at": "2026-12-11T20:33:29Z",
+      "repo_default_commit_at": "2026-12-11",
       "repo_archived": false
     }
   ]

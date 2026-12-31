@@ -1,0 +1,55 @@
+{
+  "id": "BBH-2026-2-001157",
+  "severity": 2,
+  "severity_label": "Medium",
+  "title": "S2 Medium \u2014 Sealed (TAR-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "TAR-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "eb0fef4cee3499e6146f49f53773fa4e442568ecf0df3da00a8cda0231c53d04",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 7,
+    "sealed_at": "2026-12-31T03:55:09Z",
+    "unlock_after": "2027-01-07",
+    "plaintext_sha256": "89987b3813bf73342f764c09b91f1927f0c01c684f1226d399227a92c030fe9f",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "Tarcoin",
+    "repo": "tarcoin",
+    "url": "https://github.com/Tarcoin/tarcoin",
+    "commit": "c37f9eb31053fe260e47ca627040736b97ec17b9",
+    "chain_type": "Post-Quantum UTXO PoW L1 (SHA-256d / DGWv3+EDA / TIP-0003 ML-DSA-87 / TNS / Polygon wTAR, C++/Node/Solidity)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-31",
+    "confirmed_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "private_contact_pending",
+    "pvr_submitted": false,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

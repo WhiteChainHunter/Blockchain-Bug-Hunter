@@ -42,9 +42,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **1082** | **134** | **308** | **367** | **234** | **39** | **96** | **122** | **886** |
+| **61** | **1096** | **140** | **313** | **369** | **234** | **40** | **96** | **122** | **900** |
 
-> Browse, search, and filter all **1082 findings** (including per-commit fix links · **15** upstream-disputed · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
+> Browse, search, and filter all **1096 findings** (including per-commit fix links · **15** upstream-disputed · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
 ### Audited Protocols
 
@@ -110,6 +110,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [tidecoin/tidecoin](https://github.com/tidecoin/tidecoin) | `e4d42b37` | **7** (`S0:1 S1:1`) | Sealed (`2027-01-25`) | [Report](./audits/tidecoin__tidecoin/2026-12-25_e4d42b37/AUDIT_REPORT.md) |
 | [BeamMW/beam](https://github.com/BeamMW/beam) | `86a60bd5` | **6** (`S0:1 S1:4`) | Sealed (`2027-01-25`) | [Report](./audits/BeamMW__beam/2026-12-25_86a60bd5/AUDIT_REPORT.md) |
 | [HathorNetwork/hathor-core](https://github.com/HathorNetwork/hathor-core) | `4c66c73c` | **8** (`S0:4 S1:2`) | Sealed (`2027-01-25`) | [Report](./audits/HathorNetwork__hathor-core/2026-12-25_4c66c73c/AUDIT_REPORT.md) |
+| [Tarcoin/tarcoin](https://github.com/Tarcoin/tarcoin) | `c37f9eb3` | **14** (`S0:6 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/Tarcoin__tarcoin/2026-12-31_c37f9eb3/AUDIT_REPORT.md) |
 
 ### Full Findings Index
 
