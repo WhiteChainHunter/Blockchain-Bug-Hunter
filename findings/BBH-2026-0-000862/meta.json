@@ -2,7 +2,7 @@
   "id": "BBH-2026-0-000862",
   "severity": 0,
   "severity_label": "Critical",
-  "title": "S0 Critical — Sealed (CANARY-2026)",
+  "title": "S0 Critical \u2014 Sealed (CANARY-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -11,9 +11,9 @@
     "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
     "cipher": "AES-256-GCM",
     "kdf": "HKDF-SHA256",
-    "disclosure_window_days": 15,
-    "sealed_at": "2026-12-23T11:43:19Z",
-    "unlock_after": "2027-01-07",
+    "disclosure_window_days": 29,
+    "sealed_at": "2026-12-31T02:48:42Z",
+    "unlock_after": "2027-01-21",
     "plaintext_sha256": "450eb7465e3e85b06acabc9ff15a6c3c450e7e11fa761e1b4ca1ced0a904462a",
     "payload_file": "REPORT.enc.json"
   },
@@ -29,8 +29,8 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted — pending coordinated disclosure",
-    "estimated_exposure": "Encrypted — pending coordinated disclosure",
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {

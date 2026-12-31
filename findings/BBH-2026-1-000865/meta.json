@@ -2,7 +2,7 @@
   "id": "BBH-2026-1-000865",
   "severity": 1,
   "severity_label": "High",
-  "title": "S1 High — Sealed (CANARY-2026)",
+  "title": "S1 High \u2014 Sealed (CANARY-2026)",
   "redacted": true,
   "encryption": {
     "sealed": true,
@@ -11,9 +11,9 @@
     "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
     "cipher": "AES-256-GCM",
     "kdf": "HKDF-SHA256",
-    "disclosure_window_days": 15,
-    "sealed_at": "2026-12-23T11:43:19Z",
-    "unlock_after": "2027-01-07",
+    "disclosure_window_days": 24,
+    "sealed_at": "2026-12-31T02:48:42Z",
+    "unlock_after": "2027-01-21",
     "plaintext_sha256": "ef38a5f495408bad207416412ab6da73e64fb892000eba7b0c5c2eb6a03a100d",
     "payload_file": "REPORT.enc.json"
   },
@@ -29,19 +29,20 @@
     "economic_tier": "Embargoed",
     "economic_category": "Embargoed",
     "mainnet_reachable": true,
-    "trigger_threshold": "Encrypted — pending coordinated disclosure",
-    "estimated_exposure": "Encrypted — pending coordinated disclosure",
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "pvr_submitted",
+    "status": "acknowledged",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-28",
     "fixed_at": null,
-    "disclosed_at": null
+    "disclosed_at": null,
+    "acknowledged_at": "2026-12-31"
   },
   "upstream": {
     "channel": "github_private_advisory",

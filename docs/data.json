@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:20:10Z",
+  "generated_at": "2026-12-31T02:49:04Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 60,
@@ -24,9 +24,9 @@
       "L10": 29
     },
     "fixed": 96,
-    "acknowledged": 105,
+    "acknowledged": 122,
     "disputed": 15,
-    "pvr_submitted": 636,
+    "pvr_submitted": 619,
     "false_positive": 1,
     "fixed_or_disclosed": 208,
     "embargoed_private": 886
@@ -42437,9 +42437,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "04043b69e2950b350226da7e999f5fd4b4c4d0620bd31f87d04ffdf0d033209a",
         "payload_file": "REPORT.enc.json"
       },
@@ -42460,14 +42460,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42491,9 +42492,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "93a42cb2455c0f489999128a0c34bbd99928fe51128abd323c4fe7e5ddd9cd76",
         "payload_file": "REPORT.enc.json"
       },
@@ -42514,14 +42515,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42545,9 +42547,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "4909f2ffc0f6dcbf365a919d6fc98bb531c0f39f882994bb059669f5b4e77e97",
         "payload_file": "REPORT.enc.json"
       },
@@ -42568,14 +42570,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42599,9 +42602,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 29,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "450eb7465e3e85b06acabc9ff15a6c3c450e7e11fa761e1b4ca1ced0a904462a",
         "payload_file": "REPORT.enc.json"
       },
@@ -42652,9 +42655,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "1852ab14846d42203215e575bf7e95d48506a4a7073031c665776102258eb1b7",
         "payload_file": "REPORT.enc.json"
       },
@@ -42675,14 +42678,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42706,9 +42710,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "974fa8963d164a36fffe49f3012bf96dd16f24c5ee965106908f1cd967503ddc",
         "payload_file": "REPORT.enc.json"
       },
@@ -42729,14 +42733,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42760,9 +42765,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "ef38a5f495408bad207416412ab6da73e64fb892000eba7b0c5c2eb6a03a100d",
         "payload_file": "REPORT.enc.json"
       },
@@ -42783,14 +42788,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42814,9 +42820,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "062ff256fa3ea33049425adc5da120afa2c01eddf0f3c251f37177d9ddb06274",
         "payload_file": "REPORT.enc.json"
       },
@@ -42837,14 +42843,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42868,9 +42875,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "2023fe65cd23f4d2a2481e2891b62f5042503a5fa9ec00fd9b448578c2727d37",
         "payload_file": "REPORT.enc.json"
       },
@@ -42891,14 +42898,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42922,9 +42930,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "8a990f4cd752b6784099c9a73728ffc6dc31428fbad19f9a4a8f6112dc72fb66",
         "payload_file": "REPORT.enc.json"
       },
@@ -42945,14 +42953,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -42976,9 +42985,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "208bf13db39d9ed988f8d4c805fcec0f7604f9d63c0a2116f58a94109845ac61",
         "payload_file": "REPORT.enc.json"
       },
@@ -42999,14 +43008,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43030,9 +43040,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "4f954222608e02f51d5ce7436fe3703864fc5e2216ef06043c20808fa8434505",
         "payload_file": "REPORT.enc.json"
       },
@@ -43053,14 +43063,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43084,9 +43095,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "36edd3c179f5a2a9ced0c94ad7dd1b09569a784a4bb9334b8c4832703695a6af",
         "payload_file": "REPORT.enc.json"
       },
@@ -43107,14 +43118,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43138,9 +43150,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "2e6f892246e3ffbf0a9aab0809fa3e22242c32f468d582e93f9a6f7fa29302bf",
         "payload_file": "REPORT.enc.json"
       },
@@ -43161,14 +43173,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43192,9 +43205,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "fb3837f91883965d2c515a7701c5dd6563d1bc28b05243f069eb968339fb331f",
         "payload_file": "REPORT.enc.json"
       },
@@ -43215,14 +43228,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43246,9 +43260,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "9cb562b00f450156a15773cc8b0f360eb9b4e1a292cfea0f0900e3fc51b6b864",
         "payload_file": "REPORT.enc.json"
       },
@@ -43269,14 +43283,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43300,9 +43315,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "6b191c6a3893ee4ede0c42bc3880be95d6966eb3f56b84b30063790da6a16dc5",
         "payload_file": "REPORT.enc.json"
       },
@@ -43323,14 +43338,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
@@ -43354,9 +43370,9 @@
         "key_fingerprint_sha256": "a86cacb6ad3306544f58f8b95a9578603f7a4008c93e8a8ccc683741758dc630",
         "cipher": "AES-256-GCM",
         "kdf": "HKDF-SHA256",
-        "disclosure_window_days": 15,
-        "sealed_at": "2026-12-23T11:43:19Z",
-        "unlock_after": "2027-01-07",
+        "disclosure_window_days": 24,
+        "sealed_at": "2026-12-31T02:48:42Z",
+        "unlock_after": "2027-01-21",
         "plaintext_sha256": "54fcfeb33171304cb6113e77c6d406747bb3c1025887db56ef9450a7eeb04f33",
         "payload_file": "REPORT.enc.json"
       },
@@ -43377,14 +43393,15 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "pvr_submitted",
+        "status": "acknowledged",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
         "fixed_at": null,
-        "disclosed_at": null
+        "disclosed_at": null,
+        "acknowledged_at": "2026-12-31"
       },
       "upstream": {
         "channel": "github_private_advisory",
