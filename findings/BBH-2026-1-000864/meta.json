@@ -34,13 +34,13 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "acknowledged",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-28",
-    "fixed_at": null,
+    "fixed_at": "2026-12-31",
     "disclosed_at": null,
     "acknowledged_at": "2026-12-31"
   },
@@ -49,8 +49,8 @@
     "pvr_submitted": true,
     "ghsa_id": null,
     "url": null,
-    "fix_pr": null,
-    "fix_commit": null
+    "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/42",
+    "fix_commit": "8ccf64420ded03abdeace8cfdbe197b86eb48535"
   },
   "related_kill_chains": []
 }

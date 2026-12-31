@@ -34,13 +34,13 @@
     "fix_phase": "Embargoed"
   },
   "lifecycle": {
-    "status": "reported_private",
+    "status": "fixed",
     "disclosure_mode": "private_advisory",
     "found_at": "2026-12-23",
     "confirmed_at": "2026-12-23",
     "verified_at": "2026-12-23",
     "reported_at": "2026-12-23",
-    "fixed_at": null,
+    "fixed_at": "2026-12-30",
     "disclosed_at": null
   },
   "upstream": {
@@ -48,7 +48,7 @@
     "ghsa_id": null,
     "url": null,
     "fix_pr": null,
-    "fix_commit": null
+    "fix_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1"
   },
   "related_kill_chains": []
 }

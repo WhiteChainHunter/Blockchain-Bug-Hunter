@@ -518,12 +518,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/btcqproof__bitcoin/2026-12-23_2ae9b37c/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-26",
-      "repo_pushed_at": "2026-12-26T12:58:27Z",
-      "repo_default_commit_at": "2026-12-26",
+      "repo_updated_at": "2026-12-31",
+      "repo_pushed_at": "2026-12-31T06:17:00Z",
+      "repo_default_commit_at": "2026-12-31",
       "repo_archived": false,
-      "fix_release": "mainnet-20261226 (partial)",
-      "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226"
+      "fix_release": "562ed653 (partial)",
+      "fix_release_url": "https://github.com/btcqproof/bitcoin/commit/562ed6539c9ebefd0e8540a00dfb0e3b8de579d1"
     },
     {
       "org": "rime-network",
@@ -580,10 +580,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/CrimsonLuckyLabs__Canary-Coin/2026-12-23_b42f5666/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-25",
-      "repo_pushed_at": "2026-12-22T17:58:10Z",
-      "repo_default_commit_at": "2026-12-25",
-      "repo_archived": false
+      "repo_updated_at": "2026-12-31",
+      "repo_pushed_at": "2026-12-31T05:43:29Z",
+      "repo_default_commit_at": "2026-12-31",
+      "repo_archived": false,
+      "fix_release": "PR #31/#42/#44 (partial)",
+      "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44"
     },
     {
       "org": "powmachina",

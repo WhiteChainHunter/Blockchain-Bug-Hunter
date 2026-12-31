@@ -37629,9 +37629,10 @@
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
-        "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
-        "fix_release": "mainnet-20261226 (partial)",
-        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226"
+        "fix_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1",
+        "fix_release": "mainnet-20261226 + 562ed653 (partial)",
+        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226",
+        "partial_mitigation_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1"
       },
       "related_kill_chains": []
     },
@@ -37781,13 +37782,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
@@ -37795,7 +37796,7 @@
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1"
       },
       "related_kill_chains": []
     },
@@ -37943,13 +37944,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "reported_private",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-23",
-        "fixed_at": null,
+        "fixed_at": "2026-12-30",
         "disclosed_at": null
       },
       "upstream": {
@@ -37957,7 +37958,7 @@
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
-        "fix_commit": null
+        "fix_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1"
       },
       "related_kill_chains": []
     },
@@ -38283,9 +38284,10 @@
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
-        "fix_commit": "cd950e23f9e951e6511af504fb0777c0b6a47992",
-        "fix_release": "mainnet-20261226 (partial)",
-        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226"
+        "fix_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1",
+        "fix_release": "mainnet-20261226 + 562ed653 (partial)",
+        "fix_release_url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261226",
+        "partial_mitigation_commit": "562ed6539c9ebefd0e8540a00dfb0e3b8de579d1"
       },
       "related_kill_chains": []
     },
@@ -41744,8 +41746,9 @@
         "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
+        "fix_commit": null,
+        "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
       },
       "related_kill_chains": []
     },
@@ -41785,13 +41788,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2026-12-31",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -41800,8 +41803,8 @@
         "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
+        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
       },
       "related_kill_chains": []
     },
@@ -41895,13 +41898,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2026-12-31",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -41910,8 +41913,8 @@
         "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
+        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
       },
       "related_kill_chains": []
     },
@@ -41951,13 +41954,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2026-12-31",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -41966,8 +41969,8 @@
         "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/42",
+        "fix_commit": "8ccf64420ded03abdeace8cfdbe197b86eb48535"
       },
       "related_kill_chains": []
     },
@@ -42007,13 +42010,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2026-12-31",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -42022,8 +42025,8 @@
         "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
+        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
       },
       "related_kill_chains": []
     },
@@ -42078,8 +42081,9 @@
         "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
+        "fix_commit": null,
+        "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
       },
       "related_kill_chains": []
     },

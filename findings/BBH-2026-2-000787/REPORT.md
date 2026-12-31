@@ -12,7 +12,7 @@
 | **Pinned Commit** | `2ae9b37caaf8403f2c696f801a34d55f92fc02a8` (`btcq`) |
 | **Embargo Window** | 15 days (Sealed `2026-12-23T11:43:13Z` -> Scheduled Unlock `2027-01-07`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting (Advisory ID withheld during embargo) |
-| **Current Status** | `reported_private` |
+| **Current Status** | `fixed` ([`562ed653`](https://github.com/btcqproof/bitcoin/commit/562ed6539c9ebefd0e8540a00dfb0e3b8de579d1)) |
 
 ## Cryptographic Commitment & Sealed Payload
 
