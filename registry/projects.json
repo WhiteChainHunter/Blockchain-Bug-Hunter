@@ -933,6 +933,21 @@
       "repo_pushed_at": "2026-12-11T20:33:29Z",
       "repo_default_commit_at": "2026-12-11",
       "repo_archived": false
+    },
+    {
+      "org": "XDagger",
+      "repo": "xdagj",
+      "url": "https://github.com/XDagger/xdagj",
+      "chain_type": "DAG PoW L1 (RandomX rx/0 + Double-SHA256 / Block-as-Address & Account Ledger, Java/C)",
+      "audited_commit": "ac2c145711dd989e6f14cd2f39c7160aade43d50",
+      "release_tag": "master (v0.8.4)",
+      "audited_at": "2026-12-31",
+      "status": "audited",
+      "audit_report_path": "audits/XDagger__xdagj/2026-12-31_ac2c1457/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-11-28",
+      "repo_pushed_at": "2026-11-13T07:13:54Z",
+      "repo_default_commit_at": "2026-11-13",
+      "repo_archived": false
     }
   ]
 }

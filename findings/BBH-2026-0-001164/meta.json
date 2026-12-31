@@ -1,0 +1,55 @@
+{
+  "id": "BBH-2026-0-001164",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "S0 Critical \u2014 Sealed (XDAG-2026)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "XDAG-2026",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "a02ee03be59985ed79e0b58e705bf41215d264f01d37eefadc8b569327af5951",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2026-12-31T07:57:34Z",
+    "unlock_after": "2027-01-15",
+    "plaintext_sha256": "f83f077a360c3b84f8f07fe556529d4f5d1d35bd11d4f524933756d114b0b3af",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "XDagger",
+    "repo": "xdagj",
+    "url": "https://github.com/XDagger/xdagj",
+    "commit": "ac2c145711dd989e6f14cd2f39c7160aade43d50",
+    "chain_type": "DAG PoW L1 (RandomX rx/0 + Double-SHA256 / Block-as-Address & Account Ledger, Java/C)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2026-12-31",
+    "confirmed_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "private_contact_pending",
+    "pvr_submitted": false,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}

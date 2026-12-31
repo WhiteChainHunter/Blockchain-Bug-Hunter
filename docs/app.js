@@ -103,6 +103,7 @@
     "tidecoin/tidecoin": { ticker: "TDC", name: "Tidecoin", icon: "./icons/tdc.png" },
     "BeamMW/beam": { ticker: "BEAM", name: "Beam", icon: "./icons/beam.png" },
     "HathorNetwork/hathor-core": { ticker: "HTR", name: "Hathor Network", icon: "./icons/htr.png" },
+    "XDagger/xdagj": { ticker: "XDAG", name: "XDAG", icon: "./icons/xdag.png" },
   };
 
   function getProjectMeta(org, repo) {
