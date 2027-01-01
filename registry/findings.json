@@ -58808,18 +58808,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -58863,18 +58863,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -58918,18 +58918,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -58973,18 +58973,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59028,18 +59028,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59083,18 +59083,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59138,18 +59138,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59193,18 +59193,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59248,18 +59248,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59303,18 +59303,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59358,18 +59358,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59413,18 +59413,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59468,18 +59468,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59523,18 +59523,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59578,18 +59578,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59633,18 +59633,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,
@@ -59688,18 +59688,18 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
       "upstream": {
         "channel": "github_private_advisory",
-        "pvr_submitted": false,
+        "pvr_submitted": true,
         "ghsa_id": null,
         "url": null,
         "fix_pr": null,

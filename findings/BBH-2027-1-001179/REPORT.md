@@ -11,8 +11,8 @@
 | **Target Repository** | [btxchain/btx](https://github.com/btxchain/btx) |
 | **Pinned Commit** | `e03d47993a3b3e38a37db5a40d70c6adff0cb41a` (`v0.34.20`) |
 | **Embargo Window** | 7 days (Sealed `2027-01-01T14:55:43Z` -> Scheduled Unlock `2027-01-08`) |
-| **Disclosure Channel** | GitHub Private Vulnerability Reporting (submission in progress) |
-| **Current Status** | `verified` |
+| **Disclosure Channel** | GitHub Private Vulnerability Reporting (delivered `2027-01-01`; Advisory ID withheld during embargo) |
+| **Current Status** | `pvr_submitted` |
 
 ## Cryptographic Commitment & Sealed Payload
 

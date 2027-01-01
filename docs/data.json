@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:55:44Z",
+  "generated_at": "2027-01-01T14:58:29Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 63,
@@ -26,7 +26,7 @@
     "fixed": 102,
     "acknowledged": 118,
     "disputed": 15,
-    "pvr_submitted": 617,
+    "pvr_submitted": 634,
     "false_positive": 1,
     "fixed_or_disclosed": 214,
     "embargoed_private": 929
@@ -59350,12 +59350,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59404,12 +59404,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59458,12 +59458,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59512,12 +59512,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59566,12 +59566,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59620,12 +59620,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59674,12 +59674,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59728,12 +59728,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59782,12 +59782,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59836,12 +59836,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59890,12 +59890,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59944,12 +59944,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -59998,12 +59998,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -60052,12 +60052,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -60106,12 +60106,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -60160,12 +60160,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
@@ -60214,12 +60214,12 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "verified",
+        "status": "pvr_submitted",
         "disclosure_mode": "private_advisory",
         "found_at": "2027-01-01",
         "confirmed_at": "2027-01-01",
         "verified_at": "2027-01-01",
-        "reported_at": null,
+        "reported_at": "2027-01-01",
         "fixed_at": null,
         "disclosed_at": null
       },
