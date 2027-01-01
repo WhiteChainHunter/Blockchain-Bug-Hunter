@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "projects": [
     {
       "org": "lunfardo314",
@@ -947,6 +947,21 @@
       "repo_updated_at": "2026-11-28",
       "repo_pushed_at": "2026-11-13T07:13:54Z",
       "repo_default_commit_at": "2026-11-13",
+      "repo_archived": false
+    },
+    {
+      "org": "btxchain",
+      "repo": "btx",
+      "url": "https://github.com/btxchain/btx",
+      "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)",
+      "audited_commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+      "release_tag": "v0.34.20",
+      "audited_at": "2027-01-01",
+      "status": "audited",
+      "audit_report_path": "audits/btxchain__btx/2027-01-01_e03d4799/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-12-20",
+      "repo_pushed_at": "2026-12-31T08:54:08Z",
+      "repo_default_commit_at": "2026-12-30",
       "repo_archived": false
     }
   ]

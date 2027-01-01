@@ -104,6 +104,7 @@
     "BeamMW/beam": { ticker: "BEAM", name: "Beam", icon: "./icons/beam.png" },
     "HathorNetwork/hathor-core": { ticker: "HTR", name: "Hathor Network", icon: "./icons/htr.png" },
     "XDagger/xdagj": { ticker: "XDAG", name: "XDAG", icon: "./icons/xdag.png" },
+    "btxchain/btx": { ticker: "BTX", name: "BTX Chain", icon: "./icons/btx.png" },
   };
 
   function getProjectMeta(org, repo) {

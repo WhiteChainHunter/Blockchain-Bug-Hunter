@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "findings": [
     {
       "id": "BBH-2026-0-000006",
@@ -58764,6 +58764,941 @@
       },
       "upstream": {
         "channel": "private_contact_pending",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-0-001172",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "288e11dfdca6bbfed174c920d99c081748b4f9f71087a59e9d4bbcfaa5819ffd",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-0-001173",
+      "severity": 0,
+      "severity_label": "Critical",
+      "title": "S0 Critical \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "65c0ad4ec2e82099f6be4a80ba116ed8a251d90553b6f93a66dd3c9fb266b634",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001174",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "35ffc460220721efa5a7cbfa01a23ea9030f4b4e56921dd0a9498c78243e0a0d",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001175",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "e7acb63a33856546f09b986afc9cb9fb1fc393c279212e19a71f63accafe7452",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001176",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "8b96bbf4a018322d3a134bb7b7136f8dbd2e6d7c7bdee9fc3980f68cbce93473",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001177",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "ec65ae4dcf43546cea849536ff2ee8b0d70a6339d84d9a1554be3fcf2cde695a",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001178",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "059c2c0a54093c84919b078379a4f436048fa94e9bb27b93e8f2da67b7f4d45c",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001179",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "712b9f8c64b6db36321186e990298ce5757a76e6e70de81b9ac528b3c5e8e663",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-1-001180",
+      "severity": 1,
+      "severity_label": "High",
+      "title": "S1 High \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "eac33330731896fa14855f60db17bc12e3b930d0bbd1792938d9fc7aa745bd97",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001181",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "5f1a270a4e49b29e2e697a40449135184b3fcebec476779401d82ce64c6ea0e6",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001182",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "fba4dbdec6b169493b7fbae8a1c8b951e129bc702bc5c5aad586fa0400140ca7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001183",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "3d4a49509e726b5fbf0e63126ae223bc1884d426564230cc721fb18f06e2c8d7",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001184",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "773f775273f73e3d0eb437b224113ab5f503841ce7205288005e731d064682e0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001185",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "0a418dacb99f1cf054dccbc11d67b83fdaa5fb2596720f7a41efd169111b0ea0",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001186",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "9476df900385a9c715b275a8fdee1525b6b26808491da3fa33f96f9d3e6995c9",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": true,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-2-001187",
+      "severity": 2,
+      "severity_label": "Medium",
+      "title": "S2 Medium \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "1118dd12c53f1aa560298898cd08a64ee4867a81f5214043f8b682785ad54d97",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
+        "pvr_submitted": false,
+        "ghsa_id": null,
+        "url": null,
+        "fix_pr": null,
+        "fix_commit": null
+      },
+      "related_kill_chains": []
+    },
+    {
+      "id": "BBH-2027-3-001188",
+      "severity": 3,
+      "severity_label": "Low",
+      "title": "S3 Low \u2014 Sealed (BTX-2027)",
+      "redacted": true,
+      "encryption": {
+        "sealed": true,
+        "key_id": "BTX-2027",
+        "key_bytes": 128,
+        "key_fingerprint_sha256": "4d722ad477f467a2038dd277367f26f5ce5a7208c33aea69907d48b556f9f035",
+        "cipher": "AES-256-GCM",
+        "kdf": "HKDF-SHA256",
+        "disclosure_window_days": 7,
+        "sealed_at": "2027-01-01T14:55:43Z",
+        "unlock_after": "2027-01-08",
+        "plaintext_sha256": "2cc3b8b197d72e2aa1489ff4abec903bfa01d02b215002895d14188bcd2d674e",
+        "payload_file": "REPORT.enc.json"
+      },
+      "target": {
+        "org": "btxchain",
+        "repo": "btx",
+        "url": "https://github.com/btxchain/btx",
+        "commit": "e03d47993a3b3e38a37db5a40d70c6adff0cb41a",
+        "chain_type": "Post-Quantum UTXO PoW + AI Infrastructure L1 (MatMul v4.7 ENC_RC / ASERT / P2MR ML-DSA-44 & SLH-DSA-128s / CTV+CSFS / Dandelion++ / ModelNet, C++/Solidity)"
+      },
+      "audit": {
+        "layers": [],
+        "economic_tier": "Embargoed",
+        "economic_category": "Embargoed",
+        "mainnet_reachable": false,
+        "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+        "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+        "fix_phase": "Embargoed"
+      },
+      "lifecycle": {
+        "status": "verified",
+        "disclosure_mode": "private_advisory",
+        "found_at": "2027-01-01",
+        "confirmed_at": "2027-01-01",
+        "verified_at": "2027-01-01",
+        "reported_at": null,
+        "fixed_at": null,
+        "disclosed_at": null
+      },
+      "upstream": {
+        "channel": "github_private_advisory",
         "pvr_submitted": false,
         "ghsa_id": null,
         "url": null,
