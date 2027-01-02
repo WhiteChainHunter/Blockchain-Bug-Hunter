@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "projects": [
     {
       "org": "lunfardo314",
@@ -962,6 +962,21 @@
       "repo_updated_at": "2026-12-20",
       "repo_pushed_at": "2026-12-31T08:54:08Z",
       "repo_default_commit_at": "2026-12-30",
+      "repo_archived": false
+    },
+    {
+      "org": "shaicoin",
+      "repo": "shaicoin",
+      "url": "https://github.com/shaicoin/shaicoin",
+      "chain_type": "Dual-Era UTXO PoW L1 (Legacy ShaiHive Hamiltonian-Cycle V1-V6 -> Post-Fork RandomX-v2 / DiffRebound / ShaicoinExtPayload, C++20)",
+      "audited_commit": "08797d2a17cc7e4123bd59a1a1598d44a441726e",
+      "release_tag": "master (RandomX-v2)",
+      "audited_at": "2027-01-02",
+      "status": "audited",
+      "audit_report_path": "audits/shaicoin__shaicoin/2027-01-02_08797d2a/AUDIT_REPORT.md",
+      "repo_updated_at": "2026-09-15",
+      "repo_pushed_at": "2026-09-15T04:15:03Z",
+      "repo_default_commit_at": "2026-09-15",
       "repo_archived": false
     }
   ]

@@ -105,6 +105,7 @@
     "HathorNetwork/hathor-core": { ticker: "HTR", name: "Hathor Network", icon: "./icons/htr.png" },
     "XDagger/xdagj": { ticker: "XDAG", name: "XDAG", icon: "./icons/xdag.png" },
     "btxchain/btx": { ticker: "BTX", name: "BTX Chain", icon: "./icons/btx.png" },
+    "shaicoin/shaicoin": { ticker: "SHAI", name: "Shaicoin", icon: "./icons/shai.png" },
   };
 
   function getProjectMeta(org, repo) {

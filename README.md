@@ -42,9 +42,9 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 
 | Projects | Findings | `S0` Critical | `S1` High | `S2` Medium | `S3` Low | `S4` Info | Fixed | Acknowledged | Sealed |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **63** | **1125** | **147** | **326** | **377** | **235** | **40** | **102** | **118** | **929** |
+| **64** | **1138** | **149** | **332** | **381** | **236** | **40** | **102** | **118** | **942** |
 
-> Browse, search, and filter all **1125 findings** (including per-commit fix links · **15** upstream-disputed · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
+> Browse, search, and filter all **1138 findings** (including per-commit fix links · **15** upstream-disputed · **1** false positive) on the **[Live Observatory](https://whitechainhunter.github.io/Blockchain-Bug-Hunter/)** or in [`registry/findings.json`](./registry/findings.json).
 
 ### Audited Protocols
 
@@ -113,6 +113,7 @@ Our **8-Layer (`L1`–`L8`)** audit covers ledger state transitions and value co
 | [Tarcoin/tarcoin](https://github.com/Tarcoin/tarcoin) | `c37f9eb3` | **14** (`S0:6 S1:5`) | Sealed (`2027-01-07`) | [Report](./audits/Tarcoin__tarcoin/2026-12-31_c37f9eb3/AUDIT_REPORT.md) |
 | [XDagger/xdagj](https://github.com/XDagger/xdagj) | `ac2c1457` | **12** (`S0:5 S1:6`) | Sealed (`2027-01-15`) | [Report](./audits/XDagger__xdagj/2026-12-31_ac2c1457/AUDIT_REPORT.md) |
 | [btxchain/btx](https://github.com/btxchain/btx) | `e03d4799` | **17** (`S0:2 S1:7`) | Sealed (`2027-01-08`) | [Report](./audits/btxchain__btx/2027-01-01_e03d4799/AUDIT_REPORT.md) |
+| [shaicoin/shaicoin](https://github.com/shaicoin/shaicoin) | `08797d2a` | **13** (`S0:2 S1:6`) | Sealed (`2027-01-17`) | [Report](./audits/shaicoin__shaicoin/2027-01-02_08797d2a/AUDIT_REPORT.md) |
 
 ### Full Findings Index
 

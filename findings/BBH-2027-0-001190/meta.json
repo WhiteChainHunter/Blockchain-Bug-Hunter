@@ -1,0 +1,55 @@
+{
+  "id": "BBH-2027-0-001190",
+  "severity": 0,
+  "severity_label": "Critical",
+  "title": "S0 Critical \u2014 Sealed (SHAI-2027)",
+  "redacted": true,
+  "encryption": {
+    "sealed": true,
+    "key_id": "SHAI-2027",
+    "key_bytes": 128,
+    "key_fingerprint_sha256": "7dfdb380c336eef312c81b072c4b116721c8d65785155ff837532b2435795907",
+    "cipher": "AES-256-GCM",
+    "kdf": "HKDF-SHA256",
+    "disclosure_window_days": 15,
+    "sealed_at": "2027-01-02T04:40:41Z",
+    "unlock_after": "2027-01-17",
+    "plaintext_sha256": "845c7374bcd96f1704dd92d2ef4a62bb9b6c185360d20248738dbba98012fc75",
+    "payload_file": "REPORT.enc.json"
+  },
+  "target": {
+    "org": "shaicoin",
+    "repo": "shaicoin",
+    "url": "https://github.com/shaicoin/shaicoin",
+    "commit": "08797d2a17cc7e4123bd59a1a1598d44a441726e",
+    "chain_type": "Dual-Era UTXO PoW L1 (Legacy ShaiHive Hamiltonian-Cycle V1-V6 -> Post-Fork RandomX-v2 / DiffRebound / ShaicoinExtPayload, C++20)"
+  },
+  "audit": {
+    "layers": [],
+    "economic_tier": "Embargoed",
+    "economic_category": "Embargoed",
+    "mainnet_reachable": true,
+    "trigger_threshold": "Encrypted \u2014 pending coordinated disclosure",
+    "estimated_exposure": "Encrypted \u2014 pending coordinated disclosure",
+    "fix_phase": "Embargoed"
+  },
+  "lifecycle": {
+    "status": "verified",
+    "disclosure_mode": "private_advisory",
+    "found_at": "2027-01-02",
+    "confirmed_at": "2027-01-02",
+    "verified_at": "2027-01-02",
+    "reported_at": null,
+    "fixed_at": null,
+    "disclosed_at": null
+  },
+  "upstream": {
+    "channel": "private_contact_pending",
+    "pvr_submitted": false,
+    "ghsa_id": null,
+    "url": null,
+    "fix_pr": null,
+    "fix_commit": null
+  },
+  "related_kill_chains": []
+}
