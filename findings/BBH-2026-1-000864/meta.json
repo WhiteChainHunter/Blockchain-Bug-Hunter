@@ -50,7 +50,9 @@
     "ghsa_id": null,
     "url": null,
     "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/42",
-    "fix_commit": "8ccf64420ded03abdeace8cfdbe197b86eb48535"
+    "fix_commit": "8ccf64420ded03abdeace8cfdbe197b86eb48535",
+    "fix_release": "v0.2.4",
+    "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
   },
   "related_kill_chains": []
 }

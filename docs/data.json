@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:40:41Z",
+  "generated_at": "2027-01-02T04:41:22Z",
   "repository": "WhiteChainHunter/Blockchain-Bug-Hunter",
   "stats": {
     "total_projects": 64,
@@ -23,12 +23,12 @@
       "L9": 29,
       "L10": 29
     },
-    "fixed": 102,
-    "acknowledged": 118,
+    "fixed": 108,
+    "acknowledged": 112,
     "disputed": 15,
     "pvr_submitted": 634,
     "false_positive": 1,
-    "fixed_or_disclosed": 214,
+    "fixed_or_disclosed": 220,
     "embargoed_private": 942
   },
   "projects": [
@@ -611,12 +611,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/CrimsonLuckyLabs__Canary-Coin/2026-12-23_b42f5666/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-31",
-      "repo_pushed_at": "2026-12-31T05:43:29Z",
-      "repo_default_commit_at": "2026-12-31",
+      "repo_updated_at": "2027-01-02",
+      "repo_pushed_at": "2027-01-02T04:20:46Z",
+      "repo_default_commit_at": "2027-01-01",
       "repo_archived": false,
-      "fix_release": "PR #31/#42/#44 (partial)",
-      "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44"
+      "fix_release": "v0.2.4",
+      "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
     },
     {
       "org": "powmachina",
@@ -42538,8 +42538,11 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": null,
+        "partial_mitigation_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4 (partial)",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42595,7 +42598,9 @@
         "url": null,
         "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
         "fix_commit": null,
-        "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
+        "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82",
+        "fix_release": "v0.2.4 (partial)",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42650,7 +42655,9 @@
         "pvr_submitted": true,
         "url": null,
         "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
-        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
+        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42758,7 +42765,9 @@
         "pvr_submitted": true,
         "url": null,
         "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
-        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
+        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42813,7 +42822,9 @@
         "pvr_submitted": true,
         "url": null,
         "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/42",
-        "fix_commit": "8ccf64420ded03abdeace8cfdbe197b86eb48535"
+        "fix_commit": "8ccf64420ded03abdeace8cfdbe197b86eb48535",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42868,7 +42879,9 @@
         "pvr_submitted": true,
         "url": null,
         "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
-        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
+        "fix_commit": "962574c3fceae262acfed3c81642bb9b8e83af82",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42924,7 +42937,9 @@
         "url": null,
         "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
         "fix_commit": null,
-        "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
+        "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82",
+        "fix_release": "v0.2.4 (partial)",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -42964,13 +42979,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2027-01-01",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -42978,8 +42993,10 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43033,8 +43050,11 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": null,
+        "partial_mitigation_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4 (partial)",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43074,13 +43094,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2027-01-01",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -43088,8 +43108,10 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43143,8 +43165,11 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": null,
+        "partial_mitigation_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4 (partial)",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43184,13 +43209,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2027-01-01",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -43198,8 +43223,10 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43253,8 +43280,11 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": null,
+        "partial_mitigation_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4 (partial)",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43294,13 +43324,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2026-12-31",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -43308,8 +43338,10 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/46",
+        "fix_commit": "a6904818eb4a04fb443c4f7dcb2741bc81e0dd40",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43349,13 +43381,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2027-01-01",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -43363,8 +43395,10 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },
@@ -43404,13 +43438,13 @@
         "fix_phase": "Embargoed"
       },
       "lifecycle": {
-        "status": "acknowledged",
+        "status": "fixed",
         "disclosure_mode": "private_advisory",
         "found_at": "2026-12-23",
         "confirmed_at": "2026-12-23",
         "verified_at": "2026-12-23",
         "reported_at": "2026-12-28",
-        "fixed_at": null,
+        "fixed_at": "2027-01-01",
         "disclosed_at": null,
         "acknowledged_at": "2026-12-31"
       },
@@ -43418,8 +43452,10 @@
         "channel": "github_private_advisory",
         "pvr_submitted": true,
         "url": null,
-        "fix_pr": null,
-        "fix_commit": null
+        "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/47",
+        "fix_commit": "426b28c58d0279005cbc81161412473859cb7dbc",
+        "fix_release": "v0.2.4",
+        "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
       },
       "related_kill_chains": []
     },

@@ -12,7 +12,7 @@
 | **Pinned Commit** | `b42f5666251ac38778f766480fc9024d1d063693` (`main`) |
 | **Embargo Window** | 15 days (Sealed `2026-12-23T11:43:19Z` -> Scheduled Unlock `2027-01-21`) |
 | **Disclosure Channel** | GitHub Private Vulnerability Reporting (coordinated via [CrimsonLuckyLabs/Canary-Coin#30](https://github.com/CrimsonLuckyLabs/Canary-Coin/issues/30); Advisory ID withheld during embargo) |
-| **Current Status** | `acknowledged` |
+| **Current Status** | `fixed` ([`v0.2.4`](https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4) · [`PR #46`](https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/46) · [`a6904818`](https://github.com/CrimsonLuckyLabs/Canary-Coin/commit/a6904818eb4a04fb443c4f7dcb2741bc81e0dd40)) |
 
 ## Cryptographic Commitment & Sealed Payload
 

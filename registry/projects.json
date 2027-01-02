@@ -580,12 +580,12 @@
       "audited_at": "2026-12-23",
       "status": "audited",
       "audit_report_path": "audits/CrimsonLuckyLabs__Canary-Coin/2026-12-23_b42f5666/AUDIT_REPORT.md",
-      "repo_updated_at": "2026-12-31",
-      "repo_pushed_at": "2026-12-31T05:43:29Z",
-      "repo_default_commit_at": "2026-12-31",
+      "repo_updated_at": "2027-01-02",
+      "repo_pushed_at": "2027-01-02T04:20:46Z",
+      "repo_default_commit_at": "2027-01-01",
       "repo_archived": false,
-      "fix_release": "PR #31/#42/#44 (partial)",
-      "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44"
+      "fix_release": "v0.2.4",
+      "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
     },
     {
       "org": "powmachina",

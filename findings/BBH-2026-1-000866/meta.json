@@ -51,7 +51,9 @@
     "url": null,
     "fix_pr": "https://github.com/CrimsonLuckyLabs/Canary-Coin/pull/44",
     "fix_commit": null,
-    "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82"
+    "partial_mitigation_commit": "962574c3fceae262acfed3c81642bb9b8e83af82",
+    "fix_release": "v0.2.4 (partial)",
+    "fix_release_url": "https://github.com/CrimsonLuckyLabs/Canary-Coin/releases/tag/v0.2.4"
   },
   "related_kill_chains": []
 }
